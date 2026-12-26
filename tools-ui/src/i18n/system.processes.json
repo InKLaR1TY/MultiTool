@@ -1,0 +1,4 @@
+{
+  "ru": {"title": "Процессы", "name": "Имя", "cpu": "ЦП", "memory": "Память", "path": "Файл", "show": "Показывать", "all": "Все", "apps": "С окнами", "search": "Имя, PID или путь", "empty": "Ничего не найдено", "total": "Процессов: {count}, ЦП {cpu} %"},
+  "en": {"title": "Processes", "name": "Name", "cpu": "CPU", "memory": "Memory", "path": "File", "show": "Show", "all": "All", "apps": "With windows", "search": "Name, PID or path", "empty": "Nothing found", "total": "Processes: {count}, CPU {cpu}%"}
+}

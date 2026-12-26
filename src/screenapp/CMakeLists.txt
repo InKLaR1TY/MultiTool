@@ -1,0 +1,10 @@
+add_library(mt_surface STATIC surface.cpp surface.h)
+target_include_directories(mt_surface PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/..")
+target_link_libraries(mt_surface PUBLIC mt_screen mt_palette_core PRIVATE d2d1 dwrite ole32 user32)
+
+file(GLOB sources CONFIGURE_DEPENDS "*.cpp" "*.h")
+list(REMOVE_ITEM sources "${CMAKE_CURRENT_SOURCE_DIR}/surface.cpp")
+add_executable(mt-screen WIN32 ${sources} "${mt_app_resource}")
+target_include_directories(mt-screen PRIVATE "${PROJECT_SOURCE_DIR}/assets/icons" "${CMAKE_CURRENT_SOURCE_DIR}/..")
+target_link_libraries(mt-screen PRIVATE mt_surface mt_screen mt_palette_core mt_convert mt_ocr d2d1 dwrite dwmapi gdi32 ole32 shell32 user32)
+add_dependencies(mt-screen mt_assets)

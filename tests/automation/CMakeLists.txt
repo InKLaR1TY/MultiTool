@@ -1,0 +1,6 @@
+add_executable(mt_test_probe probe/main.cpp)
+file(GLOB sources CONFIGURE_DEPENDS "*.cpp" "*.h")
+mt_register_test(automation "${sources}" mt_automation)
+target_link_libraries(mt_test_automation PRIVATE mt_text)
+add_dependencies(mt_test_automation mt_test_probe)
+set_tests_properties(automation PROPERTIES ENVIRONMENT "MULTITOOL_DATA_DIR=${CMAKE_CURRENT_BINARY_DIR}/isolated-data")

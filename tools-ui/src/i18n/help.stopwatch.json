@@ -1,0 +1,12 @@
+{
+  "ru": {
+    "start": "Старт", "pause": "Пауза", "resume": "Продолжить", "lap": "Круг", "reset": "Сброс", "copy": "Копировать круги",
+    "laps": "Круги", "number": "№", "time": "Время круга", "total": "Всего", "none": "Кругов пока нет", "elapsed": "Прошло времени",
+    "keys": "Пробел: старт и пауза. L: круг."
+  },
+  "en": {
+    "start": "Start", "pause": "Pause", "resume": "Resume", "lap": "Lap", "reset": "Reset", "copy": "Copy laps",
+    "laps": "Laps", "number": "No.", "time": "Lap time", "total": "Total", "none": "No laps yet", "elapsed": "Elapsed time",
+    "keys": "Space: start and pause. L: lap."
+  }
+}

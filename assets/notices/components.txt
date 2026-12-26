@@ -1,0 +1,12 @@
+Components shipped with MultiTool
+
+MultiTool                multitool.txt (MIT)
+Microsoft WebView2       webview2.txt (BSD-style)
+Layout dictionaries      layout-words.txt
+qpdf                     apache-2.0.txt (Apache License 2.0), https://github.com/qpdf/qpdf
+resvg                    apache-2.0.txt (Apache License 2.0 or MIT), https://github.com/linebender/resvg
+PDFium                   engines/pdfium/<version>/LICENSE and licenses
+ImageMagick              engines/imagemagick/<version>/LICENSE.txt and NOTICE.txt
+7-Zip Extra              engines/7zip-extra/<version>/License.txt (LGPL-2.1-or-later, BSD), https://github.com/ip7z/7zip
+
+The light installer does not contain qpdf, resvg, PDFium, ImageMagick and 7-Zip Extra.

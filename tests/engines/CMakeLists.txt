@@ -1,0 +1,5 @@
+file(GLOB sources CONFIGURE_DEPENDS "*.cpp" "*.h")
+mt_register_test(engines "${sources}" mt_engines)
+target_compile_definitions(mt_test_engines PRIVATE MT_ENGINE_PACKS=L"${PROJECT_SOURCE_DIR}/docs/engine-packs.json")
+set_tests_properties(engines PROPERTIES ENVIRONMENT "MULTITOOL_DATA_DIR=${CMAKE_CURRENT_BINARY_DIR}/isolated-data")
+add_dependencies(mt_test_engines mt_assets)

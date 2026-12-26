@@ -1,0 +1,16 @@
+{
+  "ru": {
+    "amount": "Сумма", "from": "Из", "to": "В", "swap": "Поменять местами", "copy": "Копировать", "copy.one": "Копировать значение", "refresh": "Обновить", "ruble": "Российский рубль",
+    "loading": "Загружаются курсы…", "all": "Сумма во всех валютах",
+    "date": "Курс Банка России на {date}.", "source": "Курсы загружаются с сайта www.cbr.ru сами не чаще раза в день. Введённая сумма никуда не отправляется.",
+    "old": "Не удалось загрузить новые курсы, показаны сохранённые от {date}.",
+    "network": "Не удалось загрузить курсы. Проверьте интернет и повторите.", "answer": "Банк России прислал непонятный ответ. Попробуйте позже.", "bad": "Введите сумму: число или выражение, например 1500 или 99,9*3."
+  },
+  "en": {
+    "amount": "Amount", "from": "From", "to": "To", "swap": "Swap", "copy": "Copy", "copy.one": "Copy value", "refresh": "Update", "ruble": "Russian ruble",
+    "loading": "Loading rates…", "all": "Amount in all currencies",
+    "date": "Bank of Russia rate for {date}.", "source": "Rates are downloaded from www.cbr.ru by themselves at most once a day. The amount you type is not sent anywhere.",
+    "old": "New rates could not be downloaded. The saved ones from {date} are shown.",
+    "network": "The rates could not be downloaded. Check the internet connection and try again.", "answer": "The Bank of Russia sent an unexpected answer. Try again later.", "bad": "Enter an amount: a number or an expression, for example 1500 or 99.9*3."
+  }
+}

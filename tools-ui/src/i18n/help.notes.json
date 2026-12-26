@@ -1,0 +1,22 @@
+{
+  "ru": {
+    "new": "Новая", "search": "Найти в заметках", "notes": "Заметки", "trash": "Корзина", "trash.count": "Корзина ({count})", "text": "Текст заметки",
+    "placeholder": "Пишите здесь. Первая строка станет заголовком.", "empty.title": "Пустая заметка", "none": "Заметок пока нет", "none.found": "Ничего не нашлось", "none.trash": "Корзина пуста",
+    "pick": "Выберите заметку слева", "saved": "Сохранено", "waiting": "Сохраняется…", "failed": "Не сохранено", "count": "Знаков: {count}",
+    "delete": "В корзину", "restore": "Восстановить", "export": "Сохранить в файл…", "export_all": "Выгрузить все…", "exported.one": "Выгружена {n} заметка", "exported.few": "Выгружено {n} заметки", "exported.many": "Выгружено {n} заметок", "show": "Показать",
+    "purge": "Очистить корзину", "purge.title": "Очистить корзину заметок?", "purge.text": "Заметки переместятся в Корзину Windows. Оттуда их можно вернуть, пока она не очищена.", "purge.confirm": "Очистить",
+    "deleted": "Заметка в корзине", "undo": "Вернуть", "file": "Текстовый файл", "file.name": "Заметка",
+    "conflict": "Эту заметку изменили в другом окне. Ваш текст ещё не сохранён.", "gone": "Эту заметку удалили в другом окне. Ваш текст ещё не сохранён.",
+    "keep": "Сохранить мой текст отдельно", "take": "Открыть другую версию"
+  },
+  "en": {
+    "new": "New", "search": "Search notes", "notes": "Notes", "trash": "Trash", "trash.count": "Trash ({count})", "text": "Note text",
+    "placeholder": "Write here. The first line becomes the title.", "empty.title": "Empty note", "none": "No notes yet", "none.found": "Nothing found", "none.trash": "The trash is empty",
+    "pick": "Choose a note on the left", "saved": "Saved", "waiting": "Saving…", "failed": "Not saved", "count": "Characters: {count}",
+    "delete": "Move to trash", "restore": "Restore", "export": "Save to a file…", "export_all": "Export all…", "exported.one": "{n} note exported", "exported.few": "{n} notes exported", "exported.many": "{n} notes exported", "show": "Show",
+    "purge": "Empty trash", "purge.title": "Empty the notes trash?", "purge.text": "The notes will move to the Windows Recycle Bin. You can restore them from there until it is emptied.", "purge.confirm": "Empty",
+    "deleted": "The note is in the trash", "undo": "Restore", "file": "Text file", "file.name": "Note",
+    "conflict": "This note was changed in another window. Your text is not saved yet.", "gone": "This note was deleted in another window. Your text is not saved yet.",
+    "keep": "Save my text separately", "take": "Open the other version"
+  }
+}

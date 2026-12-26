@@ -1,0 +1,8 @@
+{
+  "ru": {"password": "Пароль", "again": "Ещё раз", "reveal": "Показать пароль", "mismatch": "Пароли не совпадают", "recycle": "После проверки результата отправить исходные файлы в Корзину", "run": "Зашифровать", "done": "Зашифровано файлов: {n}.", "recycled": "Исходных в Корзине: {n}. Пока она не очищена, их можно прочитать.",
+    "note": "Рядом появится файл .mtenc, его открывает «Расшифровать» в MultiTool. Пароль нигде не сохраняется: если его забыть, содержимое не вернуть. Имя файла не скрывается.",
+    "file.encrypt.error.folder": "Папку сначала упакуйте в архив, затем зашифруйте архив"},
+  "en": {"password": "Password", "again": "Once more", "reveal": "Show the password", "mismatch": "The passwords differ", "recycle": "After checking the result, send the source files to the Recycle Bin", "run": "Encrypt", "done": "Files encrypted: {n}.", "recycled": "Sources in the Recycle Bin: {n}. They stay readable until it is emptied.",
+    "note": "An .mtenc file appears; Decrypt in MultiTool opens it. The password is not stored anywhere: if you forget it, the contents cannot be recovered. The file name is not hidden.",
+    "file.encrypt.error.folder": "Pack the folder into an archive first, then encrypt the archive"}
+}

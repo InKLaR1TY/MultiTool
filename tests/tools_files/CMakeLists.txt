@@ -1,0 +1,7 @@
+file(GLOB sources CONFIGURE_DEPENDS "*.cpp" "*.h")
+mt_register_test(tools_files "${sources}" mt_tools_files)
+set_tests_properties(tools_files PROPERTIES ENVIRONMENT "MULTITOOL_DATA_DIR=${CMAKE_CURRENT_BINARY_DIR}/isolated-data")
+set_tests_properties(tools_files PROPERTIES TIMEOUT 120)
+add_executable(file_holder WIN32 holder/main.cpp)
+target_link_libraries(file_holder PRIVATE shell32)
+add_dependencies(mt_test_tools_files file_holder)

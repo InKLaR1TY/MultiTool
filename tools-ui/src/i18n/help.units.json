@@ -1,0 +1,12 @@
+{
+  "ru": {
+    "phrase": "Что перевести", "placeholder": "Например: 5 миль в км, 100 F в C, 1 ГБ в МиБ", "from": "Из", "to": "В", "group": "Величина", "swap": "Поменять местами", "copy": "Копировать", "copy.one": "Копировать значение",
+    "all": "Во всех единицах", "unknown": "Не получилось разобрать. Напишите число и единицу, например «5 миль в км».", "mismatch": "Эти единицы измеряют разное. Выберите единицы одной величины.", "impossible": "Для такого значения перевода нет.",
+    "length": "Длина", "mass": "Масса", "temperature": "Температура", "area": "Площадь", "volume": "Объём", "speed": "Скорость", "time": "Время", "data": "Данные", "pressure": "Давление", "energy": "Энергия", "power": "Мощность", "angle": "Угол", "fuel": "Расход топлива"
+  },
+  "en": {
+    "phrase": "What to convert", "placeholder": "For example: 5 miles in km, 100 F in C, 1 GB in MiB", "from": "From", "to": "To", "group": "Quantity", "swap": "Swap", "copy": "Copy", "copy.one": "Copy value",
+    "all": "In all units", "unknown": "This could not be read. Write a number and a unit, for example “5 miles in km”.", "mismatch": "These units measure different things. Choose units of one quantity.", "impossible": "There is no conversion for this value.",
+    "length": "Length", "mass": "Mass", "temperature": "Temperature", "area": "Area", "volume": "Volume", "speed": "Speed", "time": "Time", "data": "Data", "pressure": "Pressure", "energy": "Energy", "power": "Power", "angle": "Angle", "fuel": "Fuel consumption"
+  }
+}

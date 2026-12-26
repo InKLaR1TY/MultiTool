@@ -1,0 +1,20 @@
+{
+  "ru": {
+    "color": "Цвет", "background": "Фон", "placeholder": "#7C4DFF, rgb(124 77 255), hsl, hsv, oklch, cmyk или имя", "pick": "Выбрать: {name}", "swap": "Поменять местами", "values": "Записи цвета",
+    "format.hex": "HEX", "format.rgb": "RGB", "format.hsl": "HSL", "format.hsv": "HSV", "format.oklch": "OKLCH", "format.cmyk": "CMYK", "format.name": "Имя CSS", "nearest": "Ближайшее имя",
+    "contrast": "Контраст", "sample": "Пример текста на этом фоне", "large": "Крупный текст", "ratio": "{n} : 1", "level.aa": "AA, обычный текст", "level.aaa": "AAA, обычный текст", "level.big": "AA, крупный текст и значки", "passes": "проходит", "fails": "не проходит, нужно {n}",
+    "fix": "Подобрать цвет для {n}", "fix.none": "На этом фоне такой контраст получить нельзя.",
+    "shades": "Оттенки", "harmony": "Сочетания", "harmony.complement": "Дополнительный", "harmony.analogous": "Соседние", "harmony.triad": "Триада", "harmony.split": "Разделённый", "harmony.square": "Квадрат", "copy.list": "Копировать все",
+    "take": "{color}: взять как основной цвет", "clipped": "Такой цвет на обычном экране не показать, взят ближайший из sRGB.", "cmyk.note": "CMYK посчитан без профиля печати: в типографии цвет будет другим.",
+    "error.blank": "Введите цвет.", "error.unknown": "Не похоже на цвет. Пример: #7C4DFF или hsl(256 100% 65%).", "error.number": "В скобках должны быть числа.", "error.count": "Неверное количество чисел в скобках."
+  },
+  "en": {
+    "color": "Color", "background": "Background", "placeholder": "#7C4DFF, rgb(124 77 255), hsl, hsv, oklch, cmyk or a name", "pick": "Choose: {name}", "swap": "Swap", "values": "Color forms",
+    "format.hex": "HEX", "format.rgb": "RGB", "format.hsl": "HSL", "format.hsv": "HSV", "format.oklch": "OKLCH", "format.cmyk": "CMYK", "format.name": "CSS name", "nearest": "Nearest name",
+    "contrast": "Contrast", "sample": "Sample text on this background", "large": "Large text", "ratio": "{n} : 1", "level.aa": "AA, normal text", "level.aaa": "AAA, normal text", "level.big": "AA, large text and icons", "passes": "passes", "fails": "fails, {n} is required",
+    "fix": "Find a color for {n}", "fix.none": "This contrast cannot be reached on this background.",
+    "shades": "Shades", "harmony": "Harmony", "harmony.complement": "Complementary", "harmony.analogous": "Analogous", "harmony.triad": "Triad", "harmony.split": "Split", "harmony.square": "Square", "copy.list": "Copy all",
+    "take": "{color}: use as the main color", "clipped": "An ordinary screen cannot show this color, the nearest one in sRGB is used.", "cmyk.note": "CMYK is computed without a print profile: a printing house will get another color.",
+    "error.blank": "Enter a color.", "error.unknown": "This does not look like a color. Example: #7C4DFF or hsl(256 100% 65%).", "error.number": "There must be numbers in the brackets.", "error.count": "Wrong count of numbers in the brackets."
+  }
+}

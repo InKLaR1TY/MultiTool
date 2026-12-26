@@ -1,0 +1,16 @@
+{
+  "ru": {
+    "find": "Искать", "smallest": "Не меньше", "any": "Любой размер", "empty": "И пустые файлы", "rule": "Оставить", "rule.newest": "Самый новый", "rule.oldest": "Самый старый", "rule.shortest": "С коротким путём", "rule.none": "Отмечу вручную",
+    "group": "Группа", "list": "Одинаковые файлы", "none": "Одинаковых файлов нет. Проверено: {n}",
+    "found": "Групп: {groups}. Отмечено {count}, {size}", "links": "Жёстких ссылок не учтено: {n}", "last": "В каждой группе должна остаться хотя бы одна копия",
+    "start": "Файлы сравниваются по содержимому, имена не важны",
+    "file.duplicates.error.no_copy": "Не осталось проверенной копии, файл оставлен на месте", "file.duplicates.error.same": "Это тот же самый файл, он оставлен на месте"
+  },
+  "en": {
+    "find": "Search", "smallest": "At least", "any": "Any size", "empty": "Empty files too", "rule": "Keep", "rule.newest": "The newest", "rule.oldest": "The oldest", "rule.shortest": "The shortest path", "rule.none": "I will tick myself",
+    "group": "Group", "list": "Identical files", "none": "No identical files. Checked: {n}",
+    "found": "Groups: {groups}. Ticked {count}, {size}", "links": "Hard links left out: {n}", "last": "Every group must keep at least one copy",
+    "start": "Files are compared by content, names do not matter",
+    "file.duplicates.error.no_copy": "No checked copy is left, the file stays in place", "file.duplicates.error.same": "This is the very same file, it stays in place"
+  }
+}

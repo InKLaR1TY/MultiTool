@@ -1,0 +1,16 @@
+{
+  "error.fonts.invalid": "The font container or table data is invalid.",
+  "error.fonts.checksum": "A font checksum does not match.",
+  "error.fonts.unsupported": "This font flavor or outline conversion is unsupported.",
+  "error.fonts.woff2": "WOFF2 requires a separate font engine.",
+  "error.fonts.face": "The requested font face does not exist.",
+  "error.fonts.limit": "The font exceeds a size or count limit.",
+  "error.fonts.io": "The font or output file could not be read or written.",
+  "error.fonts.cancelled": "Font processing was cancelled.",
+  "notice.fonts.embedding": "The font reports embedding permission flags (OS/2 fsType).",
+  "notice.fonts.embedding_unknown": "The font does not report embedding permissions.",
+  "notice.fonts.woff_extras": "The WOFF file contains auxiliary metadata or private data. Converting it drops those blocks.",
+  "notice.fonts.signature_removed": "Repackaging removes the original digital signature.",
+  "notice.fonts.cmap_unsupported": "Cyrillic coverage could not be determined from the available Unicode character maps.",
+  "notice.fonts.preview_no_embedding": "This specimen omits embedded font data because embedding is restricted or unspecified."
+}

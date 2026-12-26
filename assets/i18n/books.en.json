@@ -1,0 +1,16 @@
+{
+  "error.documents.not_fb2": "The file is not a readable FictionBook document.",
+  "error.documents.not_epub": "The file is not a readable EPUB book.",
+  "error.documents.fb2_multiple": "The archive contains several FictionBook files. Open one book at a time.",
+  "error.documents.book_encrypted": "The book contains encrypted or rights-managed resources.",
+  "error.documents.book_limit": "The book exceeds the size or structure limit.",
+  "error.documents.book_io": "The book could not be read or saved.",
+  "notice.documents.epub_spine": "A missing, repeated or unsupported entry in the EPUB reading order was skipped.",
+  "notice.documents.book_link": "A link with a missing or unsupported destination could not be preserved.",
+  "notice.documents.book_metadata": "Some book metadata could not be preserved.",
+  "notice.documents.book_picture_type": "A picture in an unsupported format could not be preserved.",
+  "notice.documents.book_characters": "Some invalid characters in the book were replaced.",
+  "notice.documents.book_layout": "Some book formatting or layout could not be preserved.",
+  "notice.documents.book_poem": "Additional poem headings, credits or dates were flattened to text.",
+  "notice.documents.book_note": "A reference to a missing note could not be preserved."
+}

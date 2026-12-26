@@ -1,0 +1,11 @@
+{
+  "name": "multitool-tools-ui",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node ../studio-ui/node_modules/vite/bin/vite.js",
+    "build": "node ../studio-ui/node_modules/typescript/bin/tsc --noEmit && node ../studio-ui/node_modules/vite/bin/vite.js build",
+    "test": "node ../studio-ui/node_modules/vitest/vitest.mjs run"
+  }
+}

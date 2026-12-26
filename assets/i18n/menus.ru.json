@@ -1,0 +1,15 @@
+{
+  "action.palette.input": "Ввод",
+  "action.palette.calc": "Вычислить",
+  "menu.recent": "Недавние",
+  "menu.pinned": "Избранное",
+  "action.app.settings": "Настройки",
+  "menu.clean": "Чистка",
+  "menu.misc": "Прочее",
+  "action.tray.actions": "Действия",
+  "action.app.pause": "Пауза",
+  "action.app.tasks": "Задачи",
+  "action.app.quit": "Выход",
+  "action.app.resume": "Продолжить",
+  "menu.no_jobs": "Нет задач"
+}

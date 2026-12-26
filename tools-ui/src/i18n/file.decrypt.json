@@ -1,0 +1,10 @@
+{
+  "ru": {"password": "Пароль", "reveal": "Показать пароль", "type": "Зашифрованные файлы", "run": "Расшифровать", "done": "Расшифровано файлов: {n}.",
+    "note": "Файл появится, только если он цел до последнего байта. Уже имеющиеся файлы не заменяются.",
+    "file.decrypt.error.password": "Пароль не подходит", "file.decrypt.error.damaged": "Файл повреждён или обрезан, расшифровать его нельзя", "file.decrypt.error.format": "Это не файл .mtenc, созданный MultiTool", "file.decrypt.error.version": "Файл создан более новой версией MultiTool. Обновите программу.",
+    "file.decrypt.error.folder": "Выберите файлы, а не папку"},
+  "en": {"password": "Password", "reveal": "Show the password", "type": "Encrypted files", "run": "Decrypt", "done": "Files decrypted: {n}.",
+    "note": "The file appears only if it is intact to the last byte. Existing files are not replaced.",
+    "file.decrypt.error.password": "The password does not fit", "file.decrypt.error.damaged": "The file is damaged or cut short and cannot be decrypted", "file.decrypt.error.format": "This is not an .mtenc file made by MultiTool", "file.decrypt.error.version": "The file was made by a newer version of MultiTool. Update the program.",
+    "file.decrypt.error.folder": "Choose files, not a folder"}
+}

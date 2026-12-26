@@ -1,0 +1,8 @@
+MT_TOOL(addAlarms)
+MT_TOOL(addTimer)
+MT_TOOL(addPomodoro)
+MT_TOOL(addReminders)
+MT_TOOL(addNotes)
+MT_TOOL(addCurrency)
+MT_TOOL(addQr)
+MT_TOOL(addSnippets)

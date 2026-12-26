@@ -1,0 +1,7 @@
+add_executable(mt_test_pdf pdf_tests.cpp)
+target_link_libraries(mt_test_pdf PRIVATE mt_pdf)
+add_dependencies(mt_test_suite mt_test_pdf)
+foreach(engine IN ITEMS pdfium qpdf)
+    add_test(NAME pdf_${engine} COMMAND mt_test_pdf ${engine})
+    set_tests_properties(pdf_${engine} PROPERTIES SKIP_RETURN_CODE 77 TIMEOUT 60)
+endforeach()

@@ -1,0 +1,20 @@
+{
+  "ru": {
+    "tabs": "Что выбрать", "numbers": "Числа", "dice": "Кубики", "coin": "Монета", "list": "Список",
+    "from": "От", "to": "До", "count": "Сколько", "unique": "Без повторов", "sort": "По возрастанию", "sides": "Граней", "dice.count": "Кубиков", "coins": "Монет",
+    "make": "Выбрать", "roll": "Бросить", "copy": "Копировать", "sum": "Сумма: {sum}", "heads": "Орёл", "tails": "Решка", "coins.sum": "Орлов: {heads}, решек: {tails}",
+    "items": "Варианты, по одному на строке", "items.placeholder": "Анна\nБорис\nВера", "pick": "Выбрать", "shuffle": "Перемешать", "teams": "На команды", "pick.count": "Сколько выбрать", "team.count": "Команд", "team": "Команда {n}", "mode": "Что сделать",
+    "items.count": "Вариантов: {count}", "empty": "Результат появится здесь", "note": "Случайные числа берутся из генератора Windows для криптографии, у всех вариантов равные шансы.",
+    "bad": "Введите целые числа.", "order": "Число «От» должно быть не больше числа «До».", "limit": "Можно выбрать от 1 до {limit}.", "few": "В этом промежутке меньше разных чисел. Уменьшите количество или разрешите повторы.",
+    "no.items": "Введите хотя бы один вариант.", "few.items": "Вариантов меньше: {count}."
+  },
+  "en": {
+    "tabs": "What to pick", "numbers": "Numbers", "dice": "Dice", "coin": "Coin", "list": "List",
+    "from": "From", "to": "To", "count": "How many", "unique": "No repeats", "sort": "Ascending", "sides": "Sides", "dice.count": "Dice", "coins": "Coins",
+    "make": "Pick", "roll": "Throw", "copy": "Copy", "sum": "Sum: {sum}", "heads": "Heads", "tails": "Tails", "coins.sum": "Heads: {heads}, tails: {tails}",
+    "items": "Options, one per line", "items.placeholder": "Anna\nBoris\nVera", "pick": "Pick", "shuffle": "Shuffle", "teams": "Into teams", "pick.count": "How many to pick", "team.count": "Teams", "team": "Team {n}", "mode": "What to do",
+    "items.count": "Options: {count}", "empty": "The result will appear here", "note": "Random numbers come from the Windows cryptographic generator, and all options have equal chances.",
+    "bad": "Enter whole numbers.", "order": "“From” must not be greater than “To”.", "limit": "You can pick from 1 to {limit}.", "few": "There are fewer different numbers in this range. Lower the count or allow repeats.",
+    "no.items": "Enter at least one option.", "few.items": "There are fewer options: {count}."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "error.convert.input": "The file cannot be read or its format is unsupported.",
+  "error.convert.route": "This conversion is unavailable for the detected format.",
+  "error.convert.engine_missing": "FFmpeg was not found.",
+  "error.convert.engine_launch": "Could not start or monitor FFmpeg.",
+  "error.convert.ffmpeg": "FFmpeg exited with code %1",
+  "error.convert.timeout": "FFmpeg exceeded the one-hour limit.",
+  "error.convert.wic": "Windows Imaging could not convert the file.",
+  "error.convert.output": "Could not save the converted file.",
+  "error.convert.empty": "Conversion produced an empty file.",
+  "error.convert.hash": "Could not calculate the file hash.",
+  "error.convert.terminal": "Could not open a terminal in this folder.",
+  "error.convert.unexpected": "An unexpected conversion error occurred."
+}
+

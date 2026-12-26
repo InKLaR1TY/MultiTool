@@ -1,0 +1,8 @@
+{
+  "ru": {"size": "Размер части", "custom": "Свой размер", "amount": "Число", "amount.error": "Число больше нуля", "unit": "Единица", "mail": "{size}, для почты", "fat": "4 ГБ, для FAT32", "dvd": "4,7 ГБ, DVD", "cd": "700 МБ, CD",
+    "checksum": "Добавить файл контрольной суммы .sha256", "checksum.help": "По нему сборка заметит повреждение и потерянные последние части", "run": "Разбить", "plan": "Частей: {n}", "plan.one": "Файл меньше части, разбивать нечего", "plan.many": "Частей больше 9999, увеличьте размер", "done": "Готово, частей: {n}",
+    "file.split.error.small": "Файл меньше одной части, разбивать нечего.", "file.split.error.many": "Получится больше 9999 частей. Увеличьте размер части."},
+  "en": {"size": "Part size", "custom": "Custom", "amount": "Amount", "amount.error": "A number above zero", "unit": "Unit", "mail": "{size}, for mail", "fat": "4 GB, for FAT32", "dvd": "4.7 GB, DVD", "cd": "700 MB, CD",
+    "checksum": "Add a .sha256 checksum file", "checksum.help": "Joining then notices damage and lost last parts", "run": "Split", "plan": "Parts: {n}", "plan.one": "The file is smaller than a part, nothing to split", "plan.many": "More than 9999 parts, choose a larger size", "done": "Done, parts: {n}",
+    "file.split.error.small": "The file is smaller than one part, nothing to split.", "file.split.error.many": "That makes more than 9999 parts. Choose a larger part size."}
+}

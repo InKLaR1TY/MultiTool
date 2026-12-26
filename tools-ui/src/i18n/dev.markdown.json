@@ -1,0 +1,22 @@
+{
+  "ru": {
+    "source": "Текст Markdown", "preview": "Просмотр", "placeholder": "# Заголовок\n\nТекст, **жирный**, *курсив*, [ссылка](https://example.com)", "view": "Показать", "view.both": "Рядом", "view.text": "Текст", "view.preview": "Просмотр",
+    "open": "Открыть", "save": "Сохранить", "save.as": "Сохранить как", "save.html": "Сохранить HTML", "copy.html": "Копировать HTML", "type.markdown": "Файлы Markdown", "type.html": "Страница HTML", "untitled": "Без имени", "changed": "{name}, не сохранено",
+    "saved": "Сохранено: {name}", "saved.utf8": "Сохранено в UTF-8: в прежней кодировке нет части знаков.", "counts": "Слов: {words}, знаков: {letters}", "picture": "Картинка: {alt}", "picture.none": "без описания", "picture.title": "{url}\nКартинки с диска и из сети в просмотре не загружаются.", "empty": "Здесь появится результат.",
+    "discard.title": "Открыть другой текст?", "discard.text": "Черновик записать не удалось, поэтому последние изменения пропадут.", "discard.confirm": "Открыть без сохранения", "conflict.title": "Файл изменился на диске", "conflict.text": "Его изменила другая программа. Записать поверх ваш текст?", "conflict.confirm": "Записать поверх",
+    "error.large": "Файл больше 5 МБ. Откройте файл поменьше.", "error.binary": "Это не текстовый файл.",
+    "drafts": "Несохранённые тексты: {n}", "drafts.same": "У этого файла есть несохранённая версия.", "drafts.show": "Показать", "drafts.hide": "Скрыть", "drafts.open": "Открыть", "drafts.remove": "Удалить", "drafts.remove.title": "Удалить черновик?", "drafts.remove.text": "Несохранённый текст «{name}» пропадёт без возможности вернуть.",
+    "draft.busy": "Этот черновик открыт в другом окне.", "draft.gone": "Черновик не найден.", "draft.large": "Текст больше 15 МБ, черновик не записан. Сохраните текст в файл.", "draft.failed": "Не удалось записать черновик. Сохраните текст в файл.",
+    "damaged": "Часть байтов не удалось прочитать как текст, они заменены знаком �. Исходный файл не изменится: «Сохранить» предложит новый файл.", "mixed.title": "Концы строк станут одинаковыми", "mixed.text": "В файле разные концы строк. После сохранения все строки будут заканчиваться на {kind}."
+  },
+  "en": {
+    "source": "Markdown text", "preview": "Preview", "placeholder": "# Heading\n\nText, **bold**, *italic*, [link](https://example.com)", "view": "Show", "view.both": "Side by side", "view.text": "Text", "view.preview": "Preview",
+    "open": "Open", "save": "Save", "save.as": "Save as", "save.html": "Save HTML", "copy.html": "Copy HTML", "type.markdown": "Markdown files", "type.html": "HTML page", "untitled": "Untitled", "changed": "{name}, not saved",
+    "saved": "Saved: {name}", "saved.utf8": "Saved as UTF-8: the previous encoding lacks some characters.", "counts": "Words: {words}, characters: {letters}", "picture": "Picture: {alt}", "picture.none": "no description", "picture.title": "{url}\nPictures from the disk and the network are not loaded in the preview.", "empty": "The result will appear here.",
+    "discard.title": "Open another text?", "discard.text": "The draft could not be stored, so the latest changes will be lost.", "discard.confirm": "Open without saving", "conflict.title": "The file has changed on disk", "conflict.text": "Another program changed it. Overwrite it with your text?", "conflict.confirm": "Overwrite",
+    "error.large": "The file is larger than 5 MB. Open a smaller one.", "error.binary": "This is not a text file.",
+    "drafts": "Unsaved texts: {n}", "drafts.same": "This file has an unsaved version.", "drafts.show": "Show", "drafts.hide": "Hide", "drafts.open": "Open", "drafts.remove": "Delete", "drafts.remove.title": "Delete the draft?", "drafts.remove.text": "The unsaved text “{name}” will be lost and cannot be restored.",
+    "draft.busy": "This draft is open in another window.", "draft.gone": "The draft was not found.", "draft.large": "The text is larger than 15 MB, so its draft is not stored. Save the text to a file.", "draft.failed": "The draft could not be stored. Save the text to a file.",
+    "damaged": "Some bytes could not be read as text and are shown as �. The original file stays as it is: Save will offer a new file.", "mixed.title": "Line endings will become the same", "mixed.text": "The file has different line endings. After saving, every line will end with {kind}."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ru": {
+    "view": "Вид", "view.format": "С отступами", "view.minify": "Сжать", "indent": "Отступ", "indent.2": "2 пробела", "indent.4": "4 пробела", "indent.tab": "Табуляция",
+    "comments": "Комментарии", "placeholder": "Вставьте XML, SVG или другую разметку на его основе", "source": "XML", "show": "Показать место ошибки",
+    "place": "Строка {line}, столбец {column}. {text}", "valid": "Ошибок нет",
+    "elements.one": "{n} элемент", "elements.few": "{n} элемента", "elements.many": "{n} элементов",
+    "attributes.one": "{n} атрибут", "attributes.few": "{n} атрибута", "attributes.many": "{n} атрибутов",
+    "depth.one": "{n} уровень", "depth.few": "{n} уровня", "depth.many": "{n} уровней",
+    "error.comment": "Комментарий не закрыт.", "error.comment_dashes": "Внутри комментария нельзя писать два дефиса подряд.", "error.cdata": "Раздел CDATA не закрыт.",
+    "error.cdata_end": "Последовательность ]]> нельзя писать в тексте. Замените её на ]]&gt;.", "error.instruction": "Инструкция <? не закрыта.", "error.doctype": "Объявление DOCTYPE не закрыто или стоит не на своём месте.",
+    "error.declaration": "Объявление <?xml должно быть в самом начале, без пробелов перед ним.", "error.ampersand": "Знак & в тексте пишется как &amp;.", "error.entity": "Неизвестное обозначение &{found};. Без DOCTYPE есть только amp, lt, gt, quot и apos.",
+    "error.character": "Этот символ в XML не допускается.", "error.tag_name": "После < нужно имя элемента. Сам знак < в тексте пишется как &lt;.", "error.tag_end": "Тег «{found}» не закрыт знаком >.",
+    "error.attribute_name": "Неверное имя атрибута.", "error.attribute_gap": "Между атрибутами нужен пробел.", "error.attribute_twice": "Атрибут «{found}» указан дважды.", "error.attribute_value": "У атрибута «{found}» нет значения.",
+    "error.attribute_quote": "Значение атрибута «{found}» нужно взять в кавычки.", "error.attribute_end": "Значение атрибута «{found}» не закрыто кавычкой.", "error.attribute_less": "В значении атрибута знак < пишется как &lt;.",
+    "error.close_other": "Здесь ожидается закрывающий тег {found}.", "error.close_extra": "Закрывающий тег «{found}» без открывающего.", "error.not_closed": "Элемент «{found}» не закрыт.",
+    "error.second_root": "Второй корневой элемент. В документе он должен быть один.", "error.no_root": "Нет корневого элемента.", "error.outside": "Текст перед корневым элементом.", "error.outside_after": "Текст после корневого элемента.",
+    "error.deep": "Слишком глубокая вложенность: больше 1000 уровней."
+  },
+  "en": {
+    "view": "View", "view.format": "Indented", "view.minify": "Minified", "indent": "Indent", "indent.2": "2 spaces", "indent.4": "4 spaces", "indent.tab": "Tab",
+    "comments": "Comments", "placeholder": "Paste XML, SVG or other markup based on it", "source": "XML", "show": "Show the error",
+    "place": "Line {line}, column {column}. {text}", "valid": "No errors",
+    "elements.one": "{n} element", "elements.few": "{n} elements", "elements.many": "{n} elements",
+    "attributes.one": "{n} attribute", "attributes.few": "{n} attributes", "attributes.many": "{n} attributes",
+    "depth.one": "{n} level", "depth.few": "{n} levels", "depth.many": "{n} levels",
+    "error.comment": "The comment is not closed.", "error.comment_dashes": "Two hyphens in a row are not allowed inside a comment.", "error.cdata": "The CDATA section is not closed.",
+    "error.cdata_end": "The sequence ]]> is not allowed in text. Write ]]&gt; instead.", "error.instruction": "The <? instruction is not closed.", "error.doctype": "DOCTYPE is not closed or is in the wrong place.",
+    "error.declaration": "The <?xml declaration must be at the very start with no spaces before it.", "error.ampersand": "Write & in text as &amp;.", "error.entity": "Unknown entity &{found};. Without a DOCTYPE only amp, lt, gt, quot and apos exist.",
+    "error.character": "This character is not allowed in XML.", "error.tag_name": "An element name is expected after <. Write < in text as &lt;.", "error.tag_end": "The tag “{found}” is not closed with >.",
+    "error.attribute_name": "Wrong attribute name.", "error.attribute_gap": "A space is required between attributes.", "error.attribute_twice": "The attribute “{found}” is repeated.", "error.attribute_value": "The attribute “{found}” has no value.",
+    "error.attribute_quote": "Put the value of “{found}” in quotes.", "error.attribute_end": "The value of “{found}” has no closing quote.", "error.attribute_less": "Write < in an attribute value as &lt;.",
+    "error.close_other": "The closing tag {found} is expected here.", "error.close_extra": "The closing tag “{found}” has no opening tag.", "error.not_closed": "The element “{found}” is not closed.",
+    "error.second_root": "A second root element. A document must have only one.", "error.no_root": "There is no root element.", "error.outside": "Text before the root element.", "error.outside_after": "Text after the root element.",
+    "error.deep": "Nesting is too deep: more than 1000 levels."
+  }
+}

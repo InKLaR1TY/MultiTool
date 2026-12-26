@@ -1,0 +1,18 @@
+{
+  "ru": {
+    "input": "Время", "placeholder": "Например: 1700000000, 2024-03-05T10:00:00Z, 05.03.2024 10:00", "now": "Сейчас", "zone": "Часовой пояс", "unit": "Единица числа", "unit.auto": "Определить", "unit.s": "Секунды", "unit.ms": "Миллисекунды", "unit.us": "Микросекунды", "unit.ns": "Наносекунды",
+    "current": "Поле пустое: показано текущее время.", "form.s": "Секунды Unix", "form.ms": "Миллисекунды Unix", "form.us": "Микросекунды Unix", "form.ns": "Наносекунды Unix", "form.iso": "ISO 8601 со смещением", "form.wall": "Время в выбранном поясе", "form.date": "Дата, полночь в выбранном поясе", "form.mail": "Дата из почты или HTTP",
+    "gap": "В этот день часы переводят вперёд, такого времени нет. Взято время после перевода.", "overlap": "В этот день часы переводят назад, такое время бывает дважды. Взято первое.", "result": "Значения",
+    "row.s": "Секунды", "row.ms": "Миллисекунды", "row.us": "Микросекунды", "row.utc": "ISO, UTC", "row.zone": "ISO, пояс", "row.mail": "RFC 2822", "row.text": "Словами", "row.relative": "Относительно", "row.week": "День и неделя", "week": "{day}-й день года, {week}-я неделя {year}",
+    "second": "Разница с другим временем", "second.placeholder": "Второе время в любой форме", "difference": "Разница", "later": "Второе позже на {text}", "earlier": "Второе раньше на {text}", "same": "Это один и тот же момент", "seconds": "{n} с",
+    "error.unknown": "Не похоже на время. Подойдут число Unix, ISO 8601, ДД.ММ.ГГГГ ЧЧ:ММ.", "error.date": "Такой даты нет.", "error.clock": "Такого времени суток нет.", "error.offset": "Неверное смещение от UTC.", "error.range": "Слишком далёкая дата.", "error.slash": "Дата с косой чертой неоднозначна: непонятно, где день, а где месяц. Запишите 2024-03-05 или 05.03.2024."
+  },
+  "en": {
+    "input": "Time", "placeholder": "For example: 1700000000, 2024-03-05T10:00:00Z, 2024-03-05 10:00", "now": "Now", "zone": "Time zone", "unit": "Number unit", "unit.auto": "Detect", "unit.s": "Seconds", "unit.ms": "Milliseconds", "unit.us": "Microseconds", "unit.ns": "Nanoseconds",
+    "current": "The field is empty: the current time is shown.", "form.s": "Unix seconds", "form.ms": "Unix milliseconds", "form.us": "Unix microseconds", "form.ns": "Unix nanoseconds", "form.iso": "ISO 8601 with an offset", "form.wall": "Time in the chosen zone", "form.date": "Date, midnight in the chosen zone", "form.mail": "Date from mail or HTTP",
+    "gap": "Clocks go forward on this day, there is no such time. The time after the change is used.", "overlap": "Clocks go back on this day, this time happens twice. The first one is used.", "result": "Values",
+    "row.s": "Seconds", "row.ms": "Milliseconds", "row.us": "Microseconds", "row.utc": "ISO, UTC", "row.zone": "ISO, zone", "row.mail": "RFC 2822", "row.text": "In words", "row.relative": "Relative", "row.week": "Day and week", "week": "day {day} of the year, week {week} of {year}",
+    "second": "Difference from another time", "second.placeholder": "The second time in any form", "difference": "Difference", "later": "The second is later by {text}", "earlier": "The second is earlier by {text}", "same": "It is the same moment", "seconds": "{n} s",
+    "error.unknown": "This does not look like a time. Use a Unix number, ISO 8601 or DD.MM.YYYY HH:MM.", "error.date": "There is no such date.", "error.clock": "There is no such time of day.", "error.offset": "Wrong offset from UTC.", "error.range": "The date is too far away.", "error.slash": "A date with slashes is ambiguous: the day and the month cannot be told apart. Write 2024-03-05 or 05.03.2024."
+  }
+}

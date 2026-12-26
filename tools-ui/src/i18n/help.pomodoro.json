@@ -1,0 +1,20 @@
+{
+  "ru": {
+    "work": "Работа", "short": "Короткий перерыв", "long": "Длинный перерыв", "start": "Старт", "pause": "Пауза", "resume": "Продолжить", "skip": "Пропустить", "reset": "Сначала",
+    "until": "До {time}", "waiting": "Нажмите «Старт», когда будете готовы", "paused": "На паузе",
+    "cycle": "До длинного перерыва: {left}", "today": "Сегодня: {count}", "set": "Сделано в подходе: {done} из {every}",
+    "minutes.work": "Работа, мин", "minutes.short": "Короткий, мин", "minutes.long": "Длинный, мин", "every": "Длинный после", "auto": "Начинать следующий этап сразу",
+    "range": "От 1 до {high}", "keys": "Пробел: старт и пауза. Отсчёт идёт и при закрытом окне, сигнал покажет MultiTool.",
+    "offline": "MultiTool не запущен: сигнал появится только после его запуска.",
+    "damaged": "Файл с таймерами был повреждён. Его копия лежит в папке данных: {file}. Начат новый список.", "damaged.hide": "Скрыть"
+  },
+  "en": {
+    "work": "Work", "short": "Short break", "long": "Long break", "start": "Start", "pause": "Pause", "resume": "Resume", "skip": "Skip", "reset": "Start over",
+    "until": "Until {time}", "waiting": "Press Start when you are ready", "paused": "Paused",
+    "cycle": "Until the long break: {left}", "today": "Today: {count}", "set": "Done in this set: {done} of {every}",
+    "minutes.work": "Work, min", "minutes.short": "Short break, min", "minutes.long": "Long break, min", "every": "Long break after", "auto": "Start the next stage at once",
+    "range": "From 1 to {high}", "keys": "Space: start and pause. The countdown continues when this window is closed, MultiTool shows the signal.",
+    "offline": "MultiTool is not running: the signal will appear only after it starts.",
+    "damaged": "The file with timers was damaged. Its copy is in the data folder: {file}. A new list was started.", "damaged.hide": "Hide"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "ru": {
+    "window": "Окно", "window.none": "Открытых окон нет", "refresh": "Обновить", "display": "Монитор", "gap": "Отступ", "back": "Вернуть на место",
+    "hint": "Выберите окно и щёлкните место, куда его поставить.", "fixed": "Окно не меняет размер или не может стать таким маленьким: оно поставлено как можно ближе.",
+    "columns": "Столбцы", "rows": "Строки", "own": "Своя сетка", "own.hint": "Проведите мышью по нужным клеткам. С клавиатуры: стрелки, Shift со стрелками, Enter.",
+    "cell": "Столбец {column}, строка {row}",
+    "layout.halves": "Половины", "layout.rows": "Верх и низ", "layout.thirds": "Трети", "layout.quarters": "Четверти",
+    "layout.wide_left": "2/3 и 1/3", "layout.wide_right": "1/3 и 2/3", "layout.centre": "По центру", "layout.full": "Весь экран",
+    "zone.display_gone": "Этот монитор уже отключён. Обновите список окон."
+  },
+  "en": {
+    "window": "Window", "window.none": "There are no open windows", "refresh": "Refresh", "display": "Display", "gap": "Gap", "back": "Put back",
+    "hint": "Choose a window and click the place for it.", "fixed": "The window cannot be resized or made this small, so it was placed as close as possible.",
+    "columns": "Columns", "rows": "Rows", "own": "Own grid", "own.hint": "Drag over the cells you need. With the keyboard: arrows, Shift with arrows, Enter.",
+    "cell": "Column {column}, row {row}",
+    "layout.halves": "Halves", "layout.rows": "Top and bottom", "layout.thirds": "Thirds", "layout.quarters": "Quarters",
+    "layout.wide_left": "2/3 and 1/3", "layout.wide_right": "1/3 and 2/3", "layout.centre": "Centre", "layout.full": "Whole screen",
+    "zone.display_gone": "This display is no longer connected. Refresh the window list."
+  }
+}

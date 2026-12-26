@@ -1,0 +1,6 @@
+{
+  "ru": {"find": "Искать", "leftovers": "Считать пустыми папки, где только desktop.ini, Thumbs.db или .DS_Store", "list": "Пустые папки", "nested": "Пустых внутри", "none": "Пустых папок нет", "ticked": "Отмечено: {n}", "all": "Отметить все", "clear": "Снять все",
+    "ask": "Отправить пустые папки в Корзину: {n}?", "ask.text": "Перед удалением каждая папка проверяется ещё раз.", "done": "В Корзину отправлено папок: {n}", "file.empty_folders.error.filled": "В папке уже что-то есть, она оставлена на месте", "modified": "Изменена"},
+  "en": {"find": "Search", "leftovers": "Treat folders with only desktop.ini, Thumbs.db or .DS_Store as empty", "list": "Empty folders", "nested": "Empty inside", "none": "No empty folders", "ticked": "Ticked: {n}", "all": "Tick all", "clear": "Untick all",
+    "ask": "Send empty folders to the Recycle Bin: {n}?", "ask.text": "Every folder is checked again before that.", "done": "Folders sent to the Recycle Bin: {n}", "file.empty_folders.error.filled": "The folder is not empty any more, it stays in place", "modified": "Modified"}
+}

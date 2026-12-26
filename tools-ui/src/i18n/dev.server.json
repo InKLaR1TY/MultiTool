@@ -1,0 +1,16 @@
+{
+  "ru": {
+    "folder": "Папка", "choose": "Выбрать папку", "none": "Папка не выбрана", "port": "Порт", "listing": "Показывать список файлов", "lan": "Доступ из локальной сети", "start": "Запустить", "stop": "Остановить", "browse": "Открыть в браузере",
+    "lan.title": "Открыть папку для локальной сети?", "lan.text": "Любой, кто подключён к той же сети, сможет скачать все файлы из этой папки без пароля и без шифрования. Включайте только в сети, которой доверяете.", "lan.confirm": "Открыть для сети",
+    "lan.note": "Папка доступна всем в локальной сети. Если с другого устройства адрес не открывается, разрешите доступ в запросе брандмауэра Windows.", "note": "Отдаются только файлы этой папки. Скрытые файлы, ссылки и имена, начинающиеся с точки, не отдаются. Сервер остановится, когда вы закроете окно.",
+    "addresses": "Адреса", "address.local": "Этот компьютер", "address.lan": "Локальная сеть", "log": "Запросы", "log.empty": "Запросов пока нет.", "time": "Время", "client": "Кто", "method": "Метод", "path": "Путь", "status": "Ответ", "size": "Размер", "clear": "Очистить", "total": "Запросов: {n}", "running": "Сервер работает, порт {n}", "stopped": "Сервер остановлен",
+    "error.folder": "Эту папку отдавать нельзя. Выберите обычную папку на своём диске: не весь диск, не папку Windows, не ссылку и не сетевую папку.", "error.port": "Порт должен быть числом от 1 до 65535.", "error.busy": "Порт занят или запрещён. Укажите другой.", "error.browser": "Не удалось открыть браузер. Скопируйте адрес и откройте его сами."
+  },
+  "en": {
+    "folder": "Folder", "choose": "Choose a folder", "none": "No folder chosen", "port": "Port", "listing": "Show the list of files", "lan": "Access from the local network", "start": "Start", "stop": "Stop", "browse": "Open in the browser",
+    "lan.title": "Open the folder to the local network?", "lan.text": "Anyone on the same network will be able to download every file in this folder, without a password and without encryption. Turn it on only in a network you trust.", "lan.confirm": "Open to the network",
+    "lan.note": "The folder is open to everyone on the local network. If the address does not open on another device, allow access in the Windows firewall prompt.", "note": "Only files of this folder are served. Hidden files, links and names starting with a dot are not. The server stops when you close the window.",
+    "addresses": "Addresses", "address.local": "This computer", "address.lan": "Local network", "log": "Requests", "log.empty": "No requests yet.", "time": "Time", "client": "Client", "method": "Method", "path": "Path", "status": "Status", "size": "Size", "clear": "Clear", "total": "Requests: {n}", "running": "The server is running, port {n}", "stopped": "The server is stopped",
+    "error.folder": "This folder cannot be served. Choose an ordinary folder on your disk: not a whole disk, not the Windows folder, not a link and not a network folder.", "error.port": "The port must be a number from 1 to 65535.", "error.busy": "The port is busy or not allowed. Choose another one.", "error.browser": "Could not open the browser. Copy the address and open it yourself."
+  }
+}

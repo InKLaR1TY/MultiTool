@@ -1,0 +1,24 @@
+{
+  "ru": {
+    "expression": "Выражение cron", "placeholder": "Минута час день месяц день недели, например: 0 9 * * 1-5", "zone": "Часовой пояс", "builder": "Составить", "copy": "Копировать",
+    "build.minutes": "Каждые несколько минут", "build.hourly": "Каждый час", "build.daily": "Каждый день", "build.weekly": "По дням недели", "build.monthly": "Раз в месяц", "build.own": "Своё выражение",
+    "every": "Раз в, мин", "minute": "Минута", "time": "Время", "days": "Дни", "date": "Число", "day.1": "Пн", "day.2": "Вт", "day.3": "Ср", "day.4": "Чт", "day.5": "Пт", "day.6": "Сб", "day.0": "Вс",
+    "runs": "Ближайшие запуски", "number": "№", "when": "Когда", "left": "Через", "note": "Примечание", "repeat": "Повтор часа при переводе часов", "never": "Такой даты не бывает: запусков не будет.", "last": "Больше запусков в ближайшие 60 лет нет.", "reboot": "Время не вычисляется: запуск происходит при старте системы.",
+    "skipped": "Время {times} пропускается: в этот день часы переводят вперёд. Одни планировщики пропустят запуск, другие сдвинут.", "either": "Указаны и число, и день недели: запуск будет, когда подходит хотя бы одно из них.", "seconds": "Первое поле: секунды. Обычный cron в Linux их не знает.",
+    "short": "Число {n} есть не в каждом месяце: в коротких месяцах запуска не будет.",
+    "field.second": "Секунды", "field.minute": "Минуты", "field.hour": "Часы", "field.day": "Число", "field.month": "Месяц", "field.weekday": "День недели",
+    "error.blank": "Введите выражение или составьте его ниже.", "error.count": "Нужно 5 полей (или 6 с секундами), а здесь {found}.", "error.year": "Поле года (7 полей) бывает только в Quartz и здесь не поддерживается.", "error.macro": "Неизвестное сокращение {found}. Есть @hourly, @daily, @weekly, @monthly, @yearly, @reboot.",
+    "error.value": "{field}: непонятное значение «{found}».", "error.range": "{field}: значение {found} выходит за границы.", "error.order": "{field}: в промежутке «{found}» начало больше конца.", "error.step": "{field}: неверный шаг в «{found}».", "error.empty": "{field}: лишняя запятая в «{found}».", "error.quartz": "{field}: знаки L, W и # есть только в Quartz, обычный cron их не понимает."
+  },
+  "en": {
+    "expression": "Cron expression", "placeholder": "Minute hour day month weekday, for example: 0 9 * * 1-5", "zone": "Time zone", "builder": "Build", "copy": "Copy",
+    "build.minutes": "Every few minutes", "build.hourly": "Every hour", "build.daily": "Every day", "build.weekly": "On days of the week", "build.monthly": "Once a month", "build.own": "Own expression",
+    "every": "Every, min", "minute": "Minute", "time": "Time", "days": "Days", "date": "Day", "day.1": "Mon", "day.2": "Tue", "day.3": "Wed", "day.4": "Thu", "day.5": "Fri", "day.6": "Sat", "day.0": "Sun",
+    "runs": "Next runs", "number": "No.", "when": "When", "left": "In", "note": "Note", "repeat": "The hour repeats as clocks go back", "never": "There is no such date: it will never run.", "last": "No more runs in the next 60 years.", "reboot": "The time cannot be computed: it runs when the system starts.",
+    "skipped": "The time {times} is skipped: clocks go forward on that day. Some schedulers miss the run, others shift it.", "either": "Both a day and a weekday are given: it runs when either of them fits.", "seconds": "The first field is seconds. The usual Linux cron does not have it.",
+    "short": "Not every month has day {n}: it will not run in short months.",
+    "field.second": "Seconds", "field.minute": "Minutes", "field.hour": "Hours", "field.day": "Day", "field.month": "Month", "field.weekday": "Weekday",
+    "error.blank": "Enter an expression or build one below.", "error.count": "5 fields are required (or 6 with seconds), but there are {found}.", "error.year": "The year field (7 fields) exists only in Quartz and is not supported here.", "error.macro": "Unknown shortcut {found}. There are @hourly, @daily, @weekly, @monthly, @yearly, @reboot.",
+    "error.value": "{field}: cannot read “{found}”.", "error.range": "{field}: {found} is out of range.", "error.order": "{field}: the range “{found}” starts after its end.", "error.step": "{field}: wrong step in “{found}”.", "error.empty": "{field}: extra comma in “{found}”.", "error.quartz": "{field}: L, W and # exist only in Quartz, the usual cron does not know them."
+  }
+}

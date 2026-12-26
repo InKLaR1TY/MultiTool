@@ -1,0 +1,15 @@
+{
+  "error.convert.input": "Файл не читается или его формат не поддерживается.",
+  "error.convert.route": "Для обнаруженного формата это преобразование недоступно.",
+  "error.convert.engine_missing": "FFmpeg не найден.",
+  "error.convert.engine_launch": "Не удалось запустить FFmpeg или получить его состояние.",
+  "error.convert.ffmpeg": "FFmpeg завершился с кодом %1",
+  "error.convert.timeout": "FFmpeg превысил ограничение в один час.",
+  "error.convert.wic": "Windows Imaging не удалось преобразовать файл.",
+  "error.convert.output": "Не удалось сохранить преобразованный файл.",
+  "error.convert.empty": "Преобразование создало пустой файл.",
+  "error.convert.hash": "Не удалось вычислить хеш файла.",
+  "error.convert.terminal": "Не удалось открыть терминал в этой папке.",
+  "error.convert.unexpected": "При преобразовании произошла непредвиденная ошибка."
+}
+

@@ -1,0 +1,8 @@
+{
+  "ru": {"choose": "Выберите диск или папку", "drive": "{path} свободно {free} из {total}", "rescan": "Обновить", "up": "На уровень выше", "trail": "Путь", "list": "Содержимое по размеру", "share": "Доля", "allocated": "На диске", "files": "Файлов",
+    "total": "{size}, {files}, папок: {folders}", "free": "Свободно {free} из {total}", "others": "Ещё {n}, {size}", "hint": "Enter или двойной щелчок открывает папку, Backspace возвращает назад", "empty": "Папка пуста", "cloud": "в облаке",
+    "file.disk.error.place": "Сетевые места и ссылки не просматриваются. Выберите папку на этом компьютере.", "file.disk.error.scan": "Сначала просмотрите папку."},
+  "en": {"choose": "Choose a disk or a folder", "drive": "{path} {free} free of {total}", "rescan": "Refresh", "up": "One level up", "trail": "Path", "list": "Contents by size", "share": "Share", "allocated": "On disk", "files": "Files",
+    "total": "{size}, {files}, folders: {folders}", "free": "{free} free of {total}", "others": "{n} more, {size}", "hint": "Enter or double click opens a folder, Backspace goes back", "empty": "The folder is empty", "cloud": "in the cloud",
+    "file.disk.error.place": "Network places and links are not scanned. Choose a folder on this computer.", "file.disk.error.scan": "Scan a folder first."}
+}

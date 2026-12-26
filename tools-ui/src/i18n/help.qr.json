@@ -1,0 +1,24 @@
+{
+  "ru": {
+    "kind": "Что закодировать", "text": "Текст или ссылка", "wifi": "Wi-Fi", "contact": "Контакт", "mail": "Письмо",
+    "text.label": "Текст", "text.placeholder": "Текст или адрес страницы",
+    "wifi.name": "Название сети", "wifi.password": "Пароль", "wifi.show": "Показать пароль", "wifi.security": "Защита", "wifi.wpa": "WPA, WPA2, WPA3", "wifi.wep": "WEP", "wifi.open": "Без пароля", "wifi.hidden": "Скрытая сеть", "wifi.note": "Пароль нигде не сохраняется. Его сможет узнать каждый, кто отсканирует код.",
+    "first": "Имя", "last": "Фамилия", "company": "Компания", "position": "Должность", "phone": "Телефон", "email": "Почта", "site": "Сайт", "address": "Адрес",
+    "mail.to": "Кому", "mail.subject": "Тема", "mail.text": "Текст письма",
+    "level": "Защита от повреждений", "level.L": "Низкая, 7%", "level.M": "Средняя, 15%", "level.Q": "Повышенная, 25%", "level.H": "Высокая, 30%", "size": "Размер", "size.value": "{n} × {n}", "margin": "Поля", "margin.4": "Обычные", "margin.2": "Узкие", "margin.0": "Без полей",
+    "dark": "Цвет кода", "light": "Цвет фона", "preview": "QR-код", "empty": "Заполните поля, и здесь появится код",
+    "copy": "Копировать картинку", "copied": "Картинка скопирована", "png": "Сохранить PNG…", "svg": "Сохранить SVG…", "png.type": "Картинка PNG", "svg.type": "Картинка SVG", "file": "QR-код", "saved": "Сохранено: {path}", "show": "Показать",
+    "qr.too_long": "Столько данных не помещается в код. Сократите текст или уменьшите защиту от повреждений.", "contrast": "Телефон может не прочитать такой код: цвет кода должен быть заметно темнее фона.", "narrow": "Без полей код читается хуже, особенно на цветном фоне."
+  },
+  "en": {
+    "kind": "What to encode", "text": "Text or link", "wifi": "Wi-Fi", "contact": "Contact", "mail": "Email",
+    "text.label": "Text", "text.placeholder": "Text or a page address",
+    "wifi.name": "Network name", "wifi.password": "Password", "wifi.show": "Show password", "wifi.security": "Security", "wifi.wpa": "WPA, WPA2, WPA3", "wifi.wep": "WEP", "wifi.open": "No password", "wifi.hidden": "Hidden network", "wifi.note": "The password is not saved anywhere. Anyone who scans the code can learn it.",
+    "first": "First name", "last": "Last name", "company": "Company", "position": "Job title", "phone": "Phone", "email": "Email", "site": "Website", "address": "Address",
+    "mail.to": "To", "mail.subject": "Subject", "mail.text": "Message",
+    "level": "Damage protection", "level.L": "Low, 7%", "level.M": "Medium, 15%", "level.Q": "Raised, 25%", "level.H": "High, 30%", "size": "Size", "size.value": "{n} × {n}", "margin": "Margins", "margin.4": "Normal", "margin.2": "Narrow", "margin.0": "None",
+    "dark": "Code colour", "light": "Background colour", "preview": "QR code", "empty": "Fill in the fields and the code will appear here",
+    "copy": "Copy picture", "copied": "The picture is copied", "png": "Save PNG…", "svg": "Save SVG…", "png.type": "PNG picture", "svg.type": "SVG picture", "file": "QR code", "saved": "Saved: {path}", "show": "Show",
+    "qr.too_long": "This much data does not fit in a code. Shorten the text or lower the damage protection.", "contrast": "A phone may not read this code: the code colour must be clearly darker than the background.", "narrow": "Without margins the code is harder to read, especially on a coloured background."
+  }
+}

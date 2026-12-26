@@ -1,0 +1,987 @@
+{
+ "version": 1,
+ "files": [
+  "mt-core.exe",
+  "mt-palette.exe",
+  "mt-studio.exe",
+  "mt-shell.exe",
+  "mt.exe",
+  "modules/mt-automation.dll",
+  "modules/mt-menu.dll",
+  "assets",
+  "studio-ui"
+ ],
+ "setup": [
+  "mt-setup.exe"
+ ],
+ "groups": [
+  {
+   "id": "text",
+   "items": [
+    "text.layout",
+    "text.upper",
+    "text.lower",
+    "text.title",
+    "text.sentence",
+    "text.invert",
+    "text.camel",
+    "text.snake",
+    "text.kebab",
+    "text.translit",
+    "text.slug",
+    "text.trim",
+    "text.join_lines",
+    "text.typography",
+    "text.plain_paste",
+    "text.sort",
+    "text.unique",
+    "text.reverse",
+    "text.number",
+    "text.count",
+    "text.diff",
+    "text.extract_urls",
+    "text.extract_emails",
+    "text.extract_phones",
+    "text.extract_numbers",
+    "text.regex_test",
+    "text.number_words",
+    "text.money_words",
+    "text.lorem",
+    "text.search_web"
+   ]
+  },
+  {
+   "id": "convert",
+   "files": [
+    "mt-worker.exe"
+   ],
+   "items": [
+    {
+     "id": "convert.documents",
+     "actions": [
+      "convert.documents",
+      "file.convert"
+     ]
+    },
+    {
+     "id": "convert.pdf",
+     "engines": [
+      "pdfium"
+     ],
+     "actions": [
+      "convert.pdf",
+      "file.convert"
+     ]
+    },
+    {
+     "id": "convert.books",
+     "actions": [
+      "convert.books",
+      "file.convert"
+     ]
+    },
+    {
+     "id": "convert.tables",
+     "actions": [
+      "convert.tables",
+      "file.convert"
+     ]
+    },
+    {
+     "id": "convert.images",
+     "actions": [
+      "convert.images",
+      "file.convert"
+     ]
+    },
+    {
+     "id": "convert.pictures",
+     "engines": [
+      "imagemagick",
+      "resvg"
+     ],
+     "actions": [
+      "convert.pictures",
+      "file.convert"
+     ]
+    },
+    {
+     "id": "convert.media",
+     "engines": [
+      "ffmpeg"
+     ],
+     "actions": [
+      "convert.media",
+      "file.convert"
+     ]
+    },
+    {
+     "id": "convert.archives",
+     "engines": [
+      "7zip-extra"
+     ],
+     "actions": [
+      "convert.archives",
+      "file.convert"
+     ]
+    },
+    {
+     "id": "convert.data",
+     "actions": [
+      "convert.data",
+      "file.convert"
+     ]
+    },
+    {
+     "id": "convert.subtitles",
+     "actions": [
+      "convert.subtitles",
+      "file.convert"
+     ]
+    },
+    {
+     "id": "convert.models",
+     "actions": [
+      "convert.models",
+      "file.convert"
+     ]
+    },
+    {
+     "id": "convert.fonts",
+     "actions": [
+      "convert.fonts",
+      "file.convert"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pdf",
+   "files": [
+    "mt-worker.exe"
+   ],
+   "items": [
+    {
+     "id": "pdf.merge",
+     "engines": [
+      "pdfium"
+     ]
+    },
+    {
+     "id": "pdf.pictures",
+     "engines": [
+      "pdfium"
+     ]
+    },
+    {
+     "id": "pdf.split",
+     "engines": [
+      "pdfium"
+     ]
+    },
+    {
+     "id": "pdf.extract",
+     "engines": [
+      "pdfium"
+     ]
+    },
+    {
+     "id": "pdf.rotate",
+     "engines": [
+      "pdfium"
+     ]
+    },
+    {
+     "id": "pdf.compress",
+     "engines": [
+      "pdfium",
+      "qpdf"
+     ]
+    },
+    {
+     "id": "pdf.images",
+     "engines": [
+      "pdfium"
+     ]
+    },
+    {
+     "id": "pdf.watermark",
+     "engines": [
+      "pdfium"
+     ]
+    },
+    {
+     "id": "pdf.number",
+     "engines": [
+      "pdfium"
+     ]
+    },
+    {
+     "id": "pdf.protect",
+     "engines": [
+      "qpdf"
+     ]
+    },
+    {
+     "id": "pdf.unprotect",
+     "engines": [
+      "qpdf"
+     ]
+    },
+    {
+     "id": "pdf.repair",
+     "engines": [
+      "qpdf"
+     ]
+    },
+    {
+     "id": "pdf.ocr",
+     "engines": [
+      "pdfium"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "image",
+   "files": [
+    "mt-worker.exe"
+   ],
+   "items": [
+    {
+     "id": "image.resize",
+     "engines": [
+      "imagemagick"
+     ]
+    },
+    {
+     "id": "image.compress",
+     "engines": [
+      "imagemagick"
+     ]
+    },
+    {
+     "id": "image.rotate",
+     "engines": [
+      "imagemagick"
+     ]
+    },
+    {
+     "id": "image.crop",
+     "engines": [
+      "imagemagick"
+     ]
+    },
+    {
+     "id": "image.clean",
+     "engines": [
+      "imagemagick"
+     ]
+    },
+    {
+     "id": "image.watermark",
+     "engines": [
+      "imagemagick"
+     ]
+    },
+    {
+     "id": "image.join",
+     "engines": [
+      "imagemagick"
+     ]
+    },
+    {
+     "id": "image.text",
+     "engines": [
+      "imagemagick"
+     ]
+    },
+    {
+     "id": "image.background",
+     "optional": [
+      "u2netp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "files": [
+    "mt-worker.exe"
+   ],
+   "items": [
+    {
+     "id": "video.compress",
+     "engines": [
+      "ffmpeg"
+     ]
+    },
+    {
+     "id": "video.trim",
+     "engines": [
+      "ffmpeg"
+     ]
+    },
+    {
+     "id": "video.mute",
+     "engines": [
+      "ffmpeg"
+     ]
+    },
+    {
+     "id": "video.speed",
+     "engines": [
+      "ffmpeg"
+     ]
+    },
+    {
+     "id": "video.frames",
+     "engines": [
+      "ffmpeg"
+     ]
+    },
+    {
+     "id": "video.rotate",
+     "engines": [
+      "ffmpeg"
+     ]
+    },
+    {
+     "id": "video.join",
+     "engines": [
+      "ffmpeg"
+     ]
+    },
+    {
+     "id": "video.subtitles",
+     "engines": [
+      "ffmpeg"
+     ]
+    },
+    {
+     "id": "audio.normalize",
+     "engines": [
+      "ffmpeg"
+     ]
+    },
+    {
+     "id": "audio.trim",
+     "engines": [
+      "ffmpeg"
+     ]
+    },
+    {
+     "id": "audio.speed",
+     "engines": [
+      "ffmpeg"
+     ]
+    },
+    {
+     "id": "media.transcribe",
+     "engines": [
+      "ffmpeg"
+     ],
+     "optional": [
+      "whisper-cpp",
+      "whisper-tiny",
+      "whisper-base",
+      "whisper-small",
+      "whisper-large-v3-turbo-q5_0"
+     ]
+    },
+    {
+     "id": "media.download",
+     "engines": [
+      "ffmpeg"
+     ],
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-automation.dll",
+      "tools-ui/tool/media.download.js"
+     ],
+     "optional": [
+      "yt-dlp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archive",
+   "files": [
+    "mt-worker.exe"
+   ],
+   "items": [
+    {
+     "id": "archive.extract",
+     "engines": [
+      "7zip-extra"
+     ]
+    },
+    {
+     "id": "archive.create",
+     "engines": [
+      "7zip-extra"
+     ]
+    },
+    {
+     "id": "archive.lock",
+     "engines": [
+      "7zip-extra"
+     ]
+    },
+    {
+     "id": "archive.test",
+     "engines": [
+      "7zip-extra"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "screen",
+   "files": [
+    "mt-screen.exe"
+   ],
+   "items": [
+    "screen.region",
+    "screen.window",
+    "screen.full",
+    "screen.scroll",
+    "screen.text",
+    "screen.code",
+    "screen.color",
+    "screen.ruler",
+    "screen.lens",
+    {
+     "id": "screen.record",
+     "engines": [
+      "ffmpeg"
+     ]
+    },
+    "screen.pin"
+   ]
+  },
+  {
+   "id": "clip",
+   "files": [
+    "mt-clip.exe"
+   ],
+   "items": [
+    {
+     "id": "clip.history",
+     "actions": [
+      "clip.history",
+      "clip.pause",
+      "clip.clear"
+     ]
+    },
+    "clip.next"
+   ]
+  },
+  {
+   "id": "files",
+   "items": [
+    "file.copy_path",
+    "file.copy_name",
+    "file.hash",
+    "file.open_terminal",
+    {
+     "id": "file.rename",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.rename.js"
+     ]
+    },
+    {
+     "id": "file.duplicates",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.duplicates.js"
+     ]
+    },
+    {
+     "id": "file.large",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.large.js"
+     ]
+    },
+    {
+     "id": "file.empty_folders",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.empty_folders.js"
+     ]
+    },
+    {
+     "id": "file.disk",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.disk.js"
+     ]
+    },
+    {
+     "id": "file.verify",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.verify.js"
+     ]
+    },
+    {
+     "id": "file.split",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.split.js"
+     ]
+    },
+    {
+     "id": "file.join",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.join.js"
+     ]
+    },
+    {
+     "id": "file.dates",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.dates.js"
+     ]
+    },
+    {
+     "id": "file.lockers",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.lockers.js"
+     ]
+    },
+    {
+     "id": "file.paths",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.paths.js"
+     ]
+    },
+    {
+     "id": "file.listing",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.listing.js"
+     ]
+    },
+    {
+     "id": "file.sort",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.sort.js"
+     ]
+    },
+    {
+     "id": "file.rules",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.rules.js"
+     ]
+    },
+    {
+     "id": "file.encrypt",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.encrypt.js"
+     ]
+    },
+    {
+     "id": "file.decrypt",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.decrypt.js"
+     ]
+    },
+    {
+     "id": "file.clean_temp",
+     "files": [
+      "mt-tools.exe",
+      "tools-ui/index.html",
+      "tools-ui/assets",
+      "modules/mt-files.dll",
+      "tools-ui/tool/file.clean_temp.js"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "system",
+   "files": [
+    "mt-tools.exe",
+    "tools-ui/index.html",
+    "tools-ui/assets",
+    "modules/mt-system.dll"
+   ],
+   "items": [
+    "window.topmost",
+    {
+     "id": "window.opacity",
+     "files": [
+      "tools-ui/tool/window.opacity.js"
+     ]
+    },
+    {
+     "id": "window.zone",
+     "files": [
+      "tools-ui/tool/window.zone.js"
+     ]
+    },
+    "window.monitor",
+    "system.awake",
+    {
+     "id": "system.shutdown",
+     "files": [
+      "tools-ui/tool/system.shutdown.js"
+     ]
+    },
+    {
+     "id": "system.audio",
+     "files": [
+      "tools-ui/tool/system.audio.js"
+     ]
+    },
+    {
+     "id": "system.volume",
+     "files": [
+      "tools-ui/tool/system.volume.js"
+     ]
+    },
+    "system.mic_mute",
+    {
+     "id": "system.processes",
+     "files": [
+      "tools-ui/tool/system.processes.js"
+     ]
+    },
+    {
+     "id": "system.ports",
+     "files": [
+      "tools-ui/tool/system.ports.js"
+     ]
+    },
+    {
+     "id": "system.startup",
+     "files": [
+      "tools-ui/tool/system.startup.js"
+     ]
+    },
+    {
+     "id": "system.environment",
+     "files": [
+      "tools-ui/tool/system.environment.js"
+     ]
+    },
+    {
+     "id": "system.hosts",
+     "files": [
+      "tools-ui/tool/system.hosts.js"
+     ]
+    },
+    {
+     "id": "system.info",
+     "files": [
+      "tools-ui/tool/system.info.js"
+     ]
+    },
+    {
+     "id": "system.network",
+     "files": [
+      "tools-ui/tool/system.network.js"
+     ]
+    },
+    {
+     "id": "system.wifi",
+     "files": [
+      "tools-ui/tool/system.wifi.js"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "files": [
+    "mt-tools.exe",
+    "tools-ui/index.html",
+    "tools-ui/assets",
+    "modules/mt-dev.dll"
+   ],
+   "items": [
+    {
+     "id": "dev.json",
+     "files": [
+      "tools-ui/tool/dev.json.js"
+     ]
+    },
+    {
+     "id": "dev.xml",
+     "files": [
+      "tools-ui/tool/dev.xml.js"
+     ]
+    },
+    {
+     "id": "dev.sql",
+     "files": [
+      "tools-ui/tool/dev.sql.js"
+     ]
+    },
+    {
+     "id": "dev.encode",
+     "files": [
+      "tools-ui/tool/dev.encode.js"
+     ]
+    },
+    {
+     "id": "dev.jwt",
+     "files": [
+      "tools-ui/tool/dev.jwt.js"
+     ]
+    },
+    {
+     "id": "dev.uuid",
+     "files": [
+      "tools-ui/tool/dev.uuid.js"
+     ]
+    },
+    {
+     "id": "dev.password",
+     "files": [
+      "tools-ui/tool/dev.password.js"
+     ]
+    },
+    {
+     "id": "dev.hash",
+     "files": [
+      "tools-ui/tool/dev.hash.js"
+     ]
+    },
+    {
+     "id": "dev.time",
+     "files": [
+      "tools-ui/tool/dev.time.js"
+     ]
+    },
+    {
+     "id": "dev.cron",
+     "files": [
+      "tools-ui/tool/dev.cron.js"
+     ]
+    },
+    {
+     "id": "dev.radix",
+     "files": [
+      "tools-ui/tool/dev.radix.js"
+     ]
+    },
+    {
+     "id": "dev.color",
+     "files": [
+      "tools-ui/tool/dev.color.js"
+     ]
+    },
+    {
+     "id": "dev.markdown",
+     "files": [
+      "tools-ui/tool/dev.markdown.js"
+     ]
+    },
+    {
+     "id": "dev.server",
+     "files": [
+      "tools-ui/tool/dev.server.js"
+     ]
+    },
+    {
+     "id": "dev.http",
+     "files": [
+      "tools-ui/tool/dev.http.js"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "helpers",
+   "files": [
+    "mt-tools.exe",
+    "tools-ui/index.html",
+    "tools-ui/assets",
+    "modules/mt-helpers.dll"
+   ],
+   "items": [
+    {
+     "id": "help.calc",
+     "files": [
+      "tools-ui/tool/help.calc.js"
+     ]
+    },
+    {
+     "id": "help.units",
+     "files": [
+      "tools-ui/tool/help.units.js"
+     ]
+    },
+    {
+     "id": "help.currency",
+     "files": [
+      "tools-ui/tool/help.currency.js"
+     ]
+    },
+    {
+     "id": "help.dates",
+     "files": [
+      "tools-ui/tool/help.dates.js"
+     ]
+    },
+    {
+     "id": "help.timer",
+     "files": [
+      "tools-ui/tool/help.timer.js"
+     ]
+    },
+    {
+     "id": "help.stopwatch",
+     "files": [
+      "tools-ui/tool/help.stopwatch.js"
+     ]
+    },
+    {
+     "id": "help.pomodoro",
+     "files": [
+      "tools-ui/tool/help.pomodoro.js"
+     ]
+    },
+    {
+     "id": "help.reminders",
+     "files": [
+      "tools-ui/tool/help.reminders.js"
+     ]
+    },
+    {
+     "id": "help.notes",
+     "files": [
+      "tools-ui/tool/help.notes.js"
+     ]
+    },
+    {
+     "id": "help.qr",
+     "files": [
+      "tools-ui/tool/help.qr.js"
+     ]
+    },
+    {
+     "id": "help.random",
+     "files": [
+      "tools-ui/tool/help.random.js"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "snippets",
+   "files": [
+    "mt-tools.exe",
+    "tools-ui/index.html",
+    "tools-ui/assets",
+    "modules/mt-helpers.dll"
+   ],
+   "items": [
+    {
+     "id": "text.snippets",
+     "files": [
+      "tools-ui/tool/text.snippets.js"
+     ]
+    },
+    {
+     "id": "text.snippet_add",
+     "files": [
+      "tools-ui/tool/text.snippet_add.js"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "auto",
+   "files": [
+    "mt-tools.exe",
+    "tools-ui/index.html",
+    "tools-ui/assets",
+    "modules/mt-automation.dll"
+   ],
+   "items": [
+    {
+     "id": "auto.chains",
+     "files": [
+      "tools-ui/tool/auto.chains.js"
+     ]
+    },
+    {
+     "id": "auto.commands",
+     "files": [
+      "tools-ui/tool/auto.commands.js"
+     ]
+    },
+    {
+     "id": "auto.triggers",
+     "files": [
+      "tools-ui/tool/auto.triggers.js"
+     ]
+    },
+    "text.autolayout"
+   ]
+  }
+ ]
+}

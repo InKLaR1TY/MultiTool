@@ -1,0 +1,16 @@
+{
+  "ru": {
+    "title": "Сведения о компьютере", "copy": "Копировать всё", "refresh": "Обновить", "hint": "Без серийных номеров и имени компьютера",
+    "edition": "Выпуск", "version": "Версия и сборка", "uptime": "Работает без перезагрузки", "days": "{n} д", "hours": "{n} ч", "minutes": "{n} мин",
+    "hardware": "Устройство", "processor": "Процессор", "cores": "Ядра / потоки", "graphics": "Видеокарта", "screen": "Экран", "hertz": "Гц", "memory": "Оперативная память", "memory.free": "Свободно памяти",
+    "storage": "Диски", "disk": "Накопитель", "volume": "свободно {free} из {size}", "battery": "Батарея", "charge": "Заряд", "plugged": "от сети", "unplugged": "от батареи", "left": "Хватит примерно на",
+    "health": "Состояние", "capacity": "{full} из {designed} Вт·ч", "cycles": "Циклы заряда", "board": "Плата и BIOS", "model": "Модель", "motherboard": "Материнская плата"
+  },
+  "en": {
+    "title": "About this computer", "copy": "Copy all", "refresh": "Refresh", "hint": "Without serial numbers and the computer name",
+    "edition": "Edition", "version": "Version and build", "uptime": "Running without a restart", "days": "{n} d", "hours": "{n} h", "minutes": "{n} min",
+    "hardware": "Hardware", "processor": "Processor", "cores": "Cores / threads", "graphics": "Graphics", "screen": "Display", "hertz": "Hz", "memory": "Memory", "memory.free": "Free memory",
+    "storage": "Storage", "disk": "Drive", "volume": "{free} free of {size}", "battery": "Battery", "charge": "Charge", "plugged": "plugged in", "unplugged": "on battery", "left": "Lasts about",
+    "health": "Health", "capacity": "{full} of {designed} Wh", "cycles": "Charge cycles", "board": "Board and BIOS", "model": "Model", "motherboard": "Motherboard"
+  }
+}

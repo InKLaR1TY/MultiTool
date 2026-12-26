@@ -1,0 +1,28 @@
+{
+  "ru": {
+    "title": "Переменные среды", "scope": "Чьи переменные", "user": "Мои", "machine": "Общие для компьютера", "search": "Найти", "empty": "Ничего не найдено",
+    "name": "Имя", "value": "Значение", "add": "Добавить", "edit": "Изменить", "remove": "Удалить", "undo": "Отменить последнее", "save": "Сохранить", "next": "Дальше",
+    "saved": "Сохранено", "undone": "Возвращено", "order": "Меняется только порядок или запись строк", "taken": "Переменная с таким именем уже есть.", "wrong.value": "Введите значение.",
+    "reveal": "Показать значение", "conceal": "Скрыть значение", "copy": "Копировать", "expand": "Подставлять переменные вида %ИМЯ% (сейчас это обычный текст)",
+    "hint": "Открытые программы увидят изменения после перезапуска. Прежние значения хранятся в зашифрованном виде, их можно вернуть.",
+    "add.user": "Новая переменная (моя)", "add.machine": "Новая переменная (общая)", "ask.change": "Изменить {name}?", "ask.remove": "Удалить {name}?", "ask.undo": "Вернуть прежнее значение {name}?",
+    "ask.user": "Изменение можно будет отменить.", "ask.machine": "Изменение касается всех пользователей компьютера. Windows спросит разрешение администратора.",
+    "missing": "Папки нет", "again": "Повтор", "up": "Выше", "down": "Ниже", "add.folder": "Добавить папку", "add.line": "Добавить строку", "tidy": "Убрать лишние",
+    "environment.changed": "Значение уже изменила другая программа. Откройте функцию снова и повторите.", "environment.name": "Имя не может быть пустым, содержать «=» или пробелы по краям.",
+    "environment.long": "Значение длиннее 32767 символов, Windows такое не принимает.", "environment.kept": "Эта переменная нужна Windows: её нельзя удалить или сделать пустой.",
+    "environment.registry": "Не удалось изменить реестр.", "environment.journal": "Не удалось сохранить прежнее значение, поэтому ничего не изменено.", "environment.no_undo": "Отменять нечего."
+  },
+  "en": {
+    "title": "Environment variables", "scope": "Whose variables", "user": "Mine", "machine": "For the whole computer", "search": "Find", "empty": "Nothing found",
+    "name": "Name", "value": "Value", "add": "Add", "edit": "Edit", "remove": "Delete", "undo": "Undo the last change", "save": "Save", "next": "Next",
+    "saved": "Saved", "undone": "Restored", "order": "Only the order or spelling of lines changes", "taken": "A variable with this name already exists.", "wrong.value": "Enter a value.",
+    "reveal": "Show the value", "conceal": "Hide the value", "copy": "Copy", "expand": "Substitute variables such as %NAME% (now it is plain text)",
+    "hint": "Open programs see the changes after a restart. Previous values are kept encrypted and can be restored.",
+    "add.user": "New variable (mine)", "add.machine": "New variable (whole computer)", "ask.change": "Change {name}?", "ask.remove": "Delete {name}?", "ask.undo": "Restore the previous value of {name}?",
+    "ask.user": "The change can be undone.", "ask.machine": "The change affects all users of the computer. Windows will ask for administrator permission.",
+    "missing": "No such folder", "again": "Repeated", "up": "Up", "down": "Down", "add.folder": "Add a folder", "add.line": "Add a line", "tidy": "Remove useless",
+    "environment.changed": "Another program has already changed the value. Open the function again and repeat.", "environment.name": "The name cannot be empty, contain “=” or have spaces at the ends.",
+    "environment.long": "The value is longer than 32767 characters, Windows does not accept it.", "environment.kept": "Windows needs this variable: it cannot be deleted or emptied.",
+    "environment.registry": "Could not change the registry.", "environment.journal": "Could not keep the previous value, so nothing was changed.", "environment.no_undo": "There is nothing to undo."
+  }
+}

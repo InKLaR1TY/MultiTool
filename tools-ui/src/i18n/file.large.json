@@ -1,0 +1,6 @@
+{
+  "ru": {"find": "Искать", "count": "Показать", "count.n": "{n} самых больших", "smallest": "Не меньше", "any": "Любой размер", "older": "Не менялись", "older.any": "Неважно", "older.month": "Больше месяца", "older.half": "Больше полугода", "older.year": "Больше года", "older.three": "Больше трёх лет",
+    "kind": "Тип", "list": "Большие файлы", "scanned": "Просмотрено: {count}, {size}", "ticked": "Отмечено: {count}, {size}", "start": "Нажмите «Искать»", "cloud": "в облаке"},
+  "en": {"find": "Search", "count": "Show", "count.n": "{n} largest", "smallest": "At least", "any": "Any size", "older": "Not changed", "older.any": "Any time", "older.month": "Over a month", "older.half": "Over half a year", "older.year": "Over a year", "older.three": "Over three years",
+    "kind": "Type", "list": "Large files", "scanned": "Checked: {count}, {size}", "ticked": "Ticked: {count}, {size}", "start": "Press Search", "cloud": "in the cloud"}
+}

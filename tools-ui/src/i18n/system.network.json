@@ -1,0 +1,26 @@
+{
+  "ru": {
+    "view": "Раздел", "view.adapters": "Подключения", "view.ping": "Пинг", "view.dns": "DNS", "view.address": "Внешний адрес", "refresh": "Обновить", "no_adapters": "Сетевых подключений нет",
+    "kind.wifi": "Wi-Fi", "kind.ethernet": "Ethernet", "kind.tunnel": "Туннель или VPN", "kind.other": "Другое", "up": "работает", "down": "отключено", "gigabit": "Гбит/с", "megabit": "Мбит/с",
+    "gateway": "Шлюз", "settings": "Настройка", "automatic": "Автоматически (DHCP)", "manual": "Вручную",
+    "host": "Адрес или имя сайта", "ping": "Проверить", "answers": "Адрес: {address}", "time": "{n} мс", "lost": "Нет ответа", "silent": "Ответов нет. Сервер может быть доступен, но не отвечать на пинг.",
+    "summary": "Самый быстрый {low} мс, в среднем {middle} мс, самый долгий {high} мс. Потеряно {lost} из {count}.",
+    "type": "Запись", "value": "Значение", "ttl": "Живёт, с", "lookup": "Найти", "records": "Записи DNS", "records.empty": "Введите имя и выберите вид записи", "no_records": "Таких записей у этого имени нет",
+    "dns.hint": "Двойной щелчок копирует значение. Для записи PTR введите IP-адрес.", "flush": "Очистить кэш DNS", "flushed": "Кэш DNS очищен",
+    "address.note": "По кнопке MultiTool обратится к сайту ipify.org (api.ipify.org и api6.ipify.org): он видит ваш внешний адрес и возвращает его. Больше ничего не отправляется.", "ask": "Узнать внешний адрес",
+    "network.host": "Введите имя сайта или IP-адрес без лишних знаков.", "network.not_found": "Такое имя не найдено. Проверьте написание и подключение к интернету.", "network.address": "Для записи PTR нужен IP-адрес.",
+    "network.dns": "Сервер DNS не ответил.", "network.offline": "Сайт ipify.org не ответил. Проверьте подключение к интернету.", "network.flush": "Не удалось очистить кэш DNS."
+  },
+  "en": {
+    "view": "Section", "view.adapters": "Connections", "view.ping": "Ping", "view.dns": "DNS", "view.address": "Public address", "refresh": "Refresh", "no_adapters": "There are no network connections",
+    "kind.wifi": "Wi-Fi", "kind.ethernet": "Ethernet", "kind.tunnel": "Tunnel or VPN", "kind.other": "Other", "up": "working", "down": "disconnected", "gigabit": "Gbps", "megabit": "Mbps",
+    "gateway": "Gateway", "settings": "Setup", "automatic": "Automatic (DHCP)", "manual": "Manual",
+    "host": "Address or site name", "ping": "Check", "answers": "Address: {address}", "time": "{n} ms", "lost": "No answer", "silent": "No answers. The server may be working but not answering pings.",
+    "summary": "Fastest {low} ms, average {middle} ms, slowest {high} ms. Lost {lost} of {count}.",
+    "type": "Record", "value": "Value", "ttl": "TTL, s", "lookup": "Look up", "records": "DNS records", "records.empty": "Enter a name and choose a record type", "no_records": "This name has no such records",
+    "dns.hint": "Double click copies the value. For a PTR record enter an IP address.", "flush": "Clear the DNS cache", "flushed": "The DNS cache is cleared",
+    "address.note": "The button makes MultiTool contact ipify.org (api.ipify.org and api6.ipify.org): the site sees your public address and returns it. Nothing else is sent.", "ask": "Get the public address",
+    "network.host": "Enter a site name or an IP address without extra characters.", "network.not_found": "This name was not found. Check the spelling and the internet connection.", "network.address": "A PTR record needs an IP address.",
+    "network.dns": "The DNS server did not answer.", "network.offline": "ipify.org did not answer. Check the internet connection.", "network.flush": "Could not clear the DNS cache."
+  }
+}

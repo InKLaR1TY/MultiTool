@@ -1,0 +1,32 @@
+{
+  "ru": {
+    "phrase": "Что и когда напомнить", "phrase.hint": "завтра в 9 позвонить в банк", "add": "Добавить", "new": "Подробно…",
+    "examples": "Например: через 20 минут, завтра в 9, в пятницу в 18:30, каждый день в 10:00",
+    "unclear": "Не понятно, когда напомнить. Добавьте время: через 20 минут, завтра в 9.",
+    "nothing": "О чём напомнить? Добавьте текст.",
+    "upcoming": "Предстоящие", "past": "Прошедшие", "none": "Напоминаний нет", "none.past": "Прошедших напоминаний нет",
+    "when": "Когда", "text": "Текст", "repeat": "Повтор", "date": "Дата", "time": "Время",
+    "none.repeat": "Не повторять", "daily": "Каждый день", "weekdays": "По будням", "weekly": "Каждую неделю", "monthly": "Каждый месяц", "yearly": "Каждый год",
+    "edit": "Изменить", "edit.title": "Напоминание", "save": "Сохранить", "delete": "Удалить", "deleted": "Удалено: {text}", "undo": "Вернуть",
+    "later": "Ещё через 10 минут",
+    "passed": "Это время уже прошло. Укажите будущее время.", "gone": "Это напоминание уже удалено.",
+    "note": "Напоминания приходят и при закрытом окне. Пропущенное, пока компьютер был выключен, MultiTool покажет после включения.",
+    "offline": "MultiTool не запущен: напоминания появятся только после его запуска.",
+    "damaged": "Файл с напоминаниями был повреждён. Его копия лежит в папке данных: {file}. Начат новый список.", "damaged.hide": "Скрыть"
+  },
+  "en": {
+    "phrase": "What and when to remind", "phrase.hint": "tomorrow at 9 call the bank", "add": "Add", "new": "Details…",
+    "examples": "For example: in 20 minutes, tomorrow at 9, on Friday at 18:30, every day at 10:00",
+    "unclear": "It is not clear when to remind. Add a time: in 20 minutes, tomorrow at 9.",
+    "nothing": "Remind about what? Add some text.",
+    "upcoming": "Upcoming", "past": "Past", "none": "No reminders", "none.past": "No past reminders",
+    "when": "When", "text": "Text", "repeat": "Repeat", "date": "Date", "time": "Time",
+    "none.repeat": "Do not repeat", "daily": "Every day", "weekdays": "On weekdays", "weekly": "Every week", "monthly": "Every month", "yearly": "Every year",
+    "edit": "Edit", "edit.title": "Reminder", "save": "Save", "delete": "Delete", "deleted": "Deleted: {text}", "undo": "Restore",
+    "later": "In 10 more minutes",
+    "passed": "This time has already passed. Choose a time in the future.", "gone": "This reminder has already been deleted.",
+    "note": "Reminders come even when this window is closed. What was missed while the computer was off is shown after it starts.",
+    "offline": "MultiTool is not running: reminders will appear only after it starts.",
+    "damaged": "The file with reminders was damaged. Its copy is in the data folder: {file}. A new list was started.", "damaged.hide": "Hide"
+  }
+}

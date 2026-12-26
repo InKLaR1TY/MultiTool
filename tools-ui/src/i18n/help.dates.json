@@ -1,0 +1,28 @@
+{
+  "ru": {
+    "tabs": "Раздел", "between": "Между датами", "shift": "Прибавить", "about": "О дате", "world": "Время в мире",
+    "from": "С", "to": "По", "date": "Дата", "today": "Сегодня", "swap": "Поменять местами", "inclusive": "Считать последний день",
+    "bad": "Введите дату от 0001 до 9999 года.", "range": "Получилась дата за пределами 0001–9999 годов.", "copy": "Копировать",
+    "calendar": "По календарю", "days": "Всего дней", "weeks": "Неделями", "working": "Рабочих дней", "weekend": "Выходных дней", "working.note": "Рабочие дни — с понедельника по пятницу, праздники не учитываются.",
+    "back": "Вторая дата раньше первой.",
+    "add": "Прибавить", "subtract": "Отнять", "sign": "Действие", "unit.years": "Лет", "unit.months": "Месяцев", "unit.weeks": "Недель", "unit.days": "Дней", "unit.working": "Рабочих дней", "result": "Получится",
+    "weekday": "День недели", "week": "Неделя года", "week.value": "{week}-я неделя {year} года", "week.iso": "Недели по ISO 8601: начинаются в понедельник.", "year.day": "День года", "year.value": "{day} из {total}", "relative": "Относительно сегодня",
+    "age": "Возраст", "birthday": "Следующий день рождения", "ago": "{text} назад", "ahead": "через {text}", "same": "сегодня",
+    "day.one": "{n} день", "day.few": "{n} дня", "day.many": "{n} дней", "week.one": "{n} неделя", "week.few": "{n} недели", "week.many": "{n} недель", "month.one": "{n} месяц", "month.few": "{n} месяца", "month.many": "{n} месяцев", "year.one": "{n} год", "year.few": "{n} года", "year.many": "{n} лет",
+    "when": "Время", "now": "Сейчас", "zone": "Город или часовой пояс", "zone.add": "Добавить", "zone.remove": "Убрать {name}", "zone.own": "{name}, здесь", "hours": "Часы дня", "meeting": "Удобное для всех время, 9:00–18:00", "meeting.none": "Часов, когда у всех рабочее время, в этот день нет.", "meeting.one": "Добавьте ещё один город, чтобы подобрать время встречи.",
+    "legend": "Выделены рабочие часы, 9:00–18:00. Нажмите на час, чтобы выбрать его."
+  },
+  "en": {
+    "tabs": "Section", "between": "Between dates", "shift": "Add", "about": "About a date", "world": "World time",
+    "from": "From", "to": "To", "date": "Date", "today": "Today", "swap": "Swap", "inclusive": "Count the last day",
+    "bad": "Enter a date between years 0001 and 9999.", "range": "The result is outside years 0001–9999.", "copy": "Copy",
+    "calendar": "By the calendar", "days": "Days in total", "weeks": "In weeks", "working": "Working days", "weekend": "Weekend days", "working.note": "Working days are Monday to Friday. Public holidays are not taken into account.",
+    "back": "The second date is before the first one.",
+    "add": "Add", "subtract": "Subtract", "sign": "Operation", "unit.years": "Years", "unit.months": "Months", "unit.weeks": "Weeks", "unit.days": "Days", "unit.working": "Working days", "result": "Result",
+    "weekday": "Day of the week", "week": "Week of the year", "week.value": "Week {week} of {year}", "week.iso": "ISO 8601 weeks, starting on Monday.", "year.day": "Day of the year", "year.value": "{day} of {total}", "relative": "Compared to today",
+    "age": "Age", "birthday": "Next birthday", "ago": "{text} ago", "ahead": "in {text}", "same": "today",
+    "day.one": "{n} day", "day.few": "{n} days", "day.many": "{n} days", "week.one": "{n} week", "week.few": "{n} weeks", "week.many": "{n} weeks", "month.one": "{n} month", "month.few": "{n} months", "month.many": "{n} months", "year.one": "{n} year", "year.few": "{n} years", "year.many": "{n} years",
+    "when": "Time", "now": "Now", "zone": "City or time zone", "zone.add": "Add", "zone.remove": "Remove {name}", "zone.own": "{name}, here", "hours": "Hours of the day", "meeting": "Good for everyone, 9:00–18:00", "meeting.none": "There is no hour on this day when everyone is at work.", "meeting.one": "Add one more city to find a meeting time.",
+    "legend": "Working hours, 9:00–18:00, are highlighted. Press an hour to choose it."
+  }
+}

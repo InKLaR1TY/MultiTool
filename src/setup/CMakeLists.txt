@@ -1,0 +1,13 @@
+file(GLOB sources CONFIGURE_DEPENDS "*.cpp" "*.h")
+list(REMOVE_ITEM sources "${CMAKE_CURRENT_SOURCE_DIR}/main.cpp" "${CMAKE_CURRENT_SOURCE_DIR}/window.cpp" "${CMAKE_CURRENT_SOURCE_DIR}/window.h")
+add_library(mt_setup STATIC ${sources})
+target_include_directories(mt_setup PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/..")
+target_link_libraries(mt_setup PUBLIC mt_archive mt_engines mt_formats mt_shellmenu mt_shared PRIVATE bcrypt winhttp ole32 shell32 user32 advapi32 uuid)
+
+if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/main.cpp")
+    add_executable(mt-setup WIN32 main.cpp window.cpp window.h "${mt_app_resource}")
+    target_include_directories(mt-setup PRIVATE "${PROJECT_SOURCE_DIR}/assets/icons")
+    target_link_libraries(mt-setup PRIVATE mt_setup mt_palette_core comctl32 shell32 ole32 dwmapi shcore gdi32 uxtheme)
+    target_compile_definitions(mt-setup PRIVATE MT_VERSION="${PROJECT_VERSION}")
+    add_dependencies(mt-setup mt_assets)
+endif()

@@ -1,0 +1,22 @@
+{
+  "ru": {
+    "title": "Программы, которые запускаются с Windows", "search": "Найти", "refresh": "Обновить", "empty": "Ничего не найдено", "enabled": "Вкл.", "yes": "Включена", "no": "Выключена",
+    "program": "Программа", "source": "Откуда", "command": "Команда", "missing": "Файла нет",
+    "source.user": "Мой реестр", "source.machine": "Общий реестр", "source.machine32": "Общий реестр (32 бита)", "source.folder": "Моя папка автозагрузки", "source.common": "Общая папка автозагрузки",
+    "ask.on": "Включить запуск «{name}»?", "ask.off": "Выключить запуск «{name}»?", "ask.on.text": "Программа будет запускаться при входе в Windows.",
+    "ask.off.text": "Программа останется на компьютере, запись не удаляется: включить её можно в любой момент.", "ask.machine": "Это касается всех пользователей, Windows спросит разрешение администратора.",
+    "on": "Включить", "off": "Выключить",
+    "hint": "Переключатели те же, что в Диспетчере задач. Приложения из Microsoft Store, службы и задания Планировщика здесь не показаны.",
+    "startup.gone": "Этой записи уже нет. Обновите список.", "startup.registry": "Не удалось изменить реестр."
+  },
+  "en": {
+    "title": "Programs that start with Windows", "search": "Find", "refresh": "Refresh", "empty": "Nothing found", "enabled": "On", "yes": "On", "no": "Off",
+    "program": "Program", "source": "From", "command": "Command", "missing": "No such file",
+    "source.user": "My registry", "source.machine": "Common registry", "source.machine32": "Common registry (32-bit)", "source.folder": "My startup folder", "source.common": "Common startup folder",
+    "ask.on": "Turn on the start of “{name}”?", "ask.off": "Turn off the start of “{name}”?", "ask.on.text": "The program will start when you sign in to Windows.",
+    "ask.off.text": "The program stays on the computer and the entry is not deleted: you can turn it on at any time.", "ask.machine": "This affects all users, Windows will ask for administrator permission.",
+    "on": "Turn on", "off": "Turn off",
+    "hint": "These are the same switches as in Task Manager. Microsoft Store apps, services and Task Scheduler tasks are not shown here.",
+    "startup.gone": "This entry no longer exists. Refresh the list.", "startup.registry": "Could not change the registry."
+  }
+}

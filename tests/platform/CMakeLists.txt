@@ -1,0 +1,7 @@
+mt_register_test(platform platform_test.cpp mt_platform)
+add_executable(mt_test_platform_windows window_test.cpp)
+target_link_libraries(mt_test_platform_windows PRIVATE mt_platform mt_text ole32 oleaut32 uiautomationcore)
+add_test(NAME platform_windows COMMAND mt_test_platform_windows)
+set_tests_properties(platform_windows PROPERTIES TIMEOUT 600 SKIP_RETURN_CODE 77)
+add_dependencies(mt_test_suite mt_test_platform_windows)
+

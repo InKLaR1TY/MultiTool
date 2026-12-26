@@ -1,0 +1,22 @@
+{
+  "ru": {
+    "title": "Записи файла hosts", "view": "Вид", "list": "Список", "text": "Текст", "search": "Найти", "empty": "Записей нет",
+    "enabled": "Вкл.", "yes": "Включена", "no": "Выключена", "address": "Адрес", "names": "Имена", "comment": "Заметка",
+    "add": "Добавить", "edit": "Изменить", "remove": "Удалить", "done": "Готово", "add.title": "Новая запись", "edit.title": "Изменить запись",
+    "save": "Сохранить", "drop": "Отменить правки", "unsaved": "Есть несохранённые правки", "saved": "Сохранено", "copies": "Прежние копии",
+    "ask": "Сохранить файл hosts?", "ask.text": "Прежний файл останется в папке {folder}. Windows спросит разрешение администратора.",
+    "wrong.address": "Введите адрес IPv4 или IPv6, например 127.0.0.1.", "wrong.names": "Введите имена через пробел: латинские буквы, цифры, точка, дефис.", "wrong.many": "Windows читает не больше девяти имён в одной строке.",
+    "hosts.line": "Строка не похожа на запись hosts: исправьте её на вкладке «Текст» или начните с #", "hosts.changed": "Файл hosts изменила другая программа. Скопируйте правки, откройте функцию снова и повторите.",
+    "hosts.read_only": "Файл hosts помечен «только для чтения». Снимите отметку в свойствах файла и повторите.", "hosts.write": "Не удалось записать файл hosts. Возможно, его защищает антивирус.", "hosts.copy": "Не удалось сохранить копию файла hosts, поэтому он не изменён."
+  },
+  "en": {
+    "title": "Hosts file entries", "view": "View", "list": "List", "text": "Text", "search": "Find", "empty": "There are no entries",
+    "enabled": "On", "yes": "On", "no": "Off", "address": "Address", "names": "Names", "comment": "Note",
+    "add": "Add", "edit": "Edit", "remove": "Delete", "done": "Done", "add.title": "New entry", "edit.title": "Edit entry",
+    "save": "Save", "drop": "Discard changes", "unsaved": "There are unsaved changes", "saved": "Saved", "copies": "Earlier copies",
+    "ask": "Save the hosts file?", "ask.text": "The previous file stays in {folder}. Windows will ask for administrator permission.",
+    "wrong.address": "Enter an IPv4 or IPv6 address, for example 127.0.0.1.", "wrong.names": "Enter names separated by spaces: Latin letters, digits, dot, hyphen.", "wrong.many": "Windows reads no more than nine names in one line.",
+    "hosts.line": "The line does not look like a hosts entry: fix it in the Text view or start it with #", "hosts.changed": "Another program changed the hosts file. Copy your changes, open the function again and repeat.",
+    "hosts.read_only": "The hosts file is marked read-only. Clear the mark in the file properties and try again.", "hosts.write": "Could not write the hosts file. An antivirus may protect it.", "hosts.copy": "Could not keep a copy of the hosts file, so it was not changed."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "ru": {
+    "title": "Сохранённые сети Wi-Fi", "search": "Найти сеть", "refresh": "Обновить", "empty": "Сохранённых сетей нет", "network": "Сеть", "current": "подключена", "security": "Защита", "hidden": "Скрытая", "yes": "Да",
+    "security.open": "Без пароля", "security.work": "Рабочая учётная запись", "password": "Пароль сети", "show": "Показать пароль", "hide": "Скрыть пароль", "copy": "Копировать пароль", "copied": "Пароль скопирован мимо истории буфера",
+    "qr": "QR-код для телефона", "qr.hide": "Скрыть QR-код", "qr.hint": "Наведите камеру телефона, чтобы подключиться",
+    "hint": "Windows показывает пароль только с разрешения администратора и спросит его. Пароль никуда не записывается, он и QR-код скрываются через минуту.",
+    "wifi.off": "Wi-Fi не найден: на компьютере нет адаптера или служба беспроводной сети выключена.", "wifi.gone": "Этой сети уже нет среди сохранённых. Обновите список.",
+    "wifi.no_key": "У этой сети нет сохранённого пароля.", "wifi.sealed": "Windows не отдала пароль даже администратору."
+  },
+  "en": {
+    "title": "Saved Wi-Fi networks", "search": "Find a network", "refresh": "Refresh", "empty": "There are no saved networks", "network": "Network", "current": "connected", "security": "Security", "hidden": "Hidden", "yes": "Yes",
+    "security.open": "No password", "security.work": "Work account", "password": "Network password", "show": "Show password", "hide": "Hide password", "copy": "Copy password", "copied": "The password was copied past the clipboard history",
+    "qr": "QR code for a phone", "qr.hide": "Hide the QR code", "qr.hint": "Point a phone camera at the code to connect",
+    "hint": "Windows shows the password only with administrator permission and will ask for it. The password is not written anywhere; it and the QR code are hidden after a minute.",
+    "wifi.off": "Wi-Fi was not found: there is no adapter or the wireless service is off.", "wifi.gone": "This network is no longer saved. Refresh the list.",
+    "wifi.no_key": "This network has no saved password.", "wifi.sealed": "Windows did not give the password even to an administrator."
+  }
+}

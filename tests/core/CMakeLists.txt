@@ -1,0 +1,17 @@
+file(GLOB sources CONFIGURE_DEPENDS "*.cpp" "*.h")
+list(APPEND sources "${PROJECT_SOURCE_DIR}/src/core/autolayout.cpp" "${PROJECT_SOURCE_DIR}/src/core/hotkeys.cpp" "${PROJECT_SOURCE_DIR}/src/core/mouse_hook.cpp"
+    "${PROJECT_SOURCE_DIR}/src/core/triggers.cpp" "${PROJECT_SOURCE_DIR}/src/core/watch.cpp")
+mt_register_test(core "${sources}" mt_shared mt_input mt_text mt_automation)
+add_dependencies(mt_test_core mt-core mt-worker mt_test_probe)
+
+add_executable(mt_review_palette WIN32 review/fake_palette.cpp)
+target_link_libraries(mt_review_palette PRIVATE user32 shell32)
+add_executable(mt_review_cursor_lag review/cursor_lag_probe.cpp)
+target_link_libraries(mt_review_cursor_lag PRIVATE user32)
+mt_register_test(review_core "review/hook_tests.cpp;review/process_tests.cpp;review/state_tests.cpp;${PROJECT_SOURCE_DIR}/src/core/system.cpp" mt_shared mt_input advapi32 user32 ole32)
+target_include_directories(mt_test_review_core PRIVATE "${PROJECT_SOURCE_DIR}/src/core")
+add_dependencies(mt_test_review_core mt-core mt_review_palette)
+add_executable(mt_probe_foreground probe/foreground_probe.cpp "${PROJECT_SOURCE_DIR}/src/core/system.cpp")
+target_include_directories(mt_probe_foreground PRIVATE "${PROJECT_SOURCE_DIR}/src/core")
+target_link_libraries(mt_probe_foreground PRIVATE mt_shared advapi32 user32)
+set_tests_properties(review_core PROPERTIES TIMEOUT 60)

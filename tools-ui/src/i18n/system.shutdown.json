@@ -1,0 +1,30 @@
+{
+  "ru": {
+    "locale": "ru", "kind": "Что сделать", "shutdown": "Выключить", "restart": "Перезагрузить", "sleep": "Усыпить", "hibernate": "Гибернация", "logoff": "Выйти из системы", "lock": "Заблокировать",
+    "when": "Когда", "after": "Через", "at": "В заданное время", "minutes": "Минуты", "time": "Часы и минуты", "start": "Запустить", "left": "Осталось",
+    "preset.15": "15 мин", "preset.30": "30 мин", "preset.60": "1 час", "preset.120": "2 часа",
+    "force": "Закрывать программы принудительно", "force.warning": "Несохранённые данные пропадут без вопроса.",
+    "by.system": "Отсчёт ведёт сама Windows: это окно можно закрыть, а отменить можно, открыв его снова. Если программа попросит сохранить данные, Windows покажет это перед выключением.",
+    "by.page": "Отсчёт ведёт это окно: не закрывайте его. Если компьютер проспит нужное время, действие не выполнится.",
+    "planned.shutdown": "Выключение: {time}", "planned.restart": "Перезагрузка: {time}", "planned.sleep": "Сон: {time}", "planned.hibernate": "Гибернация: {time}", "planned.logoff": "Выход из системы: {time}", "planned.lock": "Блокировка: {time}",
+    "cancelled": "Отменено", "nothing": "Назначенного выключения уже нет", "free": "Отменить назначенное выключение",
+    "overdue": "Назначенное время прошло, но Windows могла ещё не закончить отсчёт, например после сна. Отмените выключение, если оно больше не нужно.", "soon": "Выполнить через {n} с?",
+    "wrong.minutes": "От 0,5 до 10080 минут", "wrong.time": "Время в виде 23:30",
+    "shutdown.planned": "Выключение уже назначено, возможно, другой программой. Сначала отмените его.", "shutdown.refused": "Windows не разрешила это действие.", "shutdown.not_cancelled": "Не удалось отменить выключение.",
+    "shutdown.missed": "Компьютер спал в назначенное время, поэтому действие не выполнено."
+  },
+  "en": {
+    "locale": "en", "kind": "Action", "shutdown": "Shut down", "restart": "Restart", "sleep": "Sleep", "hibernate": "Hibernate", "logoff": "Sign out", "lock": "Lock",
+    "when": "When", "after": "After", "at": "At a set time", "minutes": "Minutes", "time": "Hours and minutes", "start": "Start", "left": "Time left",
+    "preset.15": "15 min", "preset.30": "30 min", "preset.60": "1 hour", "preset.120": "2 hours",
+    "force": "Close programs by force", "force.warning": "Unsaved data will be lost without a question.",
+    "by.system": "Windows itself counts the time: you can close this window and cancel later by opening it again. If a program wants to save data, Windows shows that before shutting down.",
+    "by.page": "This window counts the time: do not close it. If the computer sleeps through the moment, the action is not performed.",
+    "planned.shutdown": "Shutdown: {time}", "planned.restart": "Restart: {time}", "planned.sleep": "Sleep: {time}", "planned.hibernate": "Hibernation: {time}", "planned.logoff": "Sign out: {time}", "planned.lock": "Lock: {time}",
+    "cancelled": "Cancelled", "nothing": "There is no planned shutdown any more", "free": "Cancel the planned shutdown",
+    "overdue": "The set time has passed, but Windows may still be counting, for example after sleep. Cancel the shutdown if you no longer need it.", "soon": "Do it in {n} s?",
+    "wrong.minutes": "From 0.5 to 10080 minutes", "wrong.time": "Time as 23:30",
+    "shutdown.planned": "A shutdown is already planned, maybe by another program. Cancel it first.", "shutdown.refused": "Windows did not allow this action.", "shutdown.not_cancelled": "Could not cancel the shutdown.",
+    "shutdown.missed": "The computer was asleep at the set time, so the action was not performed."
+  }
+}

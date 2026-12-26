@@ -1,0 +1,34 @@
+{
+  "ru": {
+    "save": "Сохранить заготовку",
+    "saved": "Заготовка «{name}» сохранена",
+    "another": "Добавить ещё",
+    "name": "Название",
+    "group": "Группа",
+    "group.none": "Без группы",
+    "text": "Текст",
+    "field": "Поле…",
+    "field.name": "Название поля",
+    "marks": "При вставке {date} и {time} заменятся датой и временем, {clipboard} — текстом из буфера обмена, поле программа спросит, а курсор встанет на место {cursor}. Чтобы оставить знак как есть, удвойте скобки: {{date}}.",
+    "missing": "Заполните название и текст.",
+    "gone": "Эту заготовку удалили в другом окне. Сохраните её как новую.",
+    "full": "Заготовок уже 5000. Удалите ненужные.",
+    "damaged": "Файл заготовок был повреждён. Его копия лежит в папке данных: {file}. Начат новый список."
+  },
+  "en": {
+    "save": "Save snippet",
+    "saved": "The snippet “{name}” is saved",
+    "another": "Add another",
+    "name": "Name",
+    "group": "Group",
+    "group.none": "No group",
+    "text": "Text",
+    "field": "Field…",
+    "field.name": "Field name",
+    "marks": "On use, {date} and {time} become the date and time, {clipboard} becomes the clipboard text, a field is asked for, and the cursor stops at {cursor}. To keep a mark as it is, double the braces: {{date}}.",
+    "missing": "Fill in the name and the text.",
+    "gone": "This snippet was deleted in another window. Save it as a new one.",
+    "full": "There are already 5000 snippets. Delete the ones you do not need.",
+    "damaged": "The snippets file was damaged. Its copy is in the data folder: {file}. A new list was started."
+  }
+}

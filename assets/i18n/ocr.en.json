@@ -1,0 +1,19 @@
+{
+  "error.ocr.busy": "Text recognition is busy. Try again when a recognition job finishes.",
+  "error.ocr.cancelled": "Text recognition was cancelled.",
+  "error.ocr.deadline": "Text recognition exceeded its time limit.",
+  "error.ocr.decode_failed": "Windows could not decode the image.",
+  "error.ocr.empty_image": "The image is empty.",
+  "error.ocr.engine_unavailable": "Windows text recognition is unavailable.",
+  "error.ocr.frame_count": "Text recognition requires a single image frame.",
+  "error.ocr.image_limit": "The image exceeds the text recognition size limit.",
+  "error.ocr.invalid_options": "The text recognition options are invalid.",
+  "error.ocr.invalid_word": "A recognized word has invalid text or coordinates.",
+  "error.ocr.language_en": "The English text recognition pack is missing. Install it in Windows language settings.",
+  "error.ocr.language_ru": "The Russian text recognition pack is missing. Install it in Windows language settings.",
+  "error.ocr.layout_failed": "The text layout could not be reconstructed.",
+  "error.ocr.memory": "There is not enough memory for text recognition.",
+  "error.ocr.recognition_failed": "Windows could not recognize text in the image.",
+  "error.ocr.result_limit": "The recognized text exceeds the processing limit.",
+  "error.ocr.unsupported_image": "Text recognition supports PNG, JPEG, BMP, TIFF and GIF images."
+}

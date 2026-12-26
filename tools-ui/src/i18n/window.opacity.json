@@ -1,0 +1,12 @@
+{
+  "ru": {
+    "window": "Окно", "window.none": "Открытых окон нет", "refresh": "Обновить", "opacity": "Непрозрачность", "reset": "Вернуть как было",
+    "hint": "100 % — обычное окно. Прозрачность держится, пока окно не закрыто, даже если закрыть этот инструмент.",
+    "opacity.own_layer": "Это окно само управляет своей прозрачностью, изменить её нельзя."
+  },
+  "en": {
+    "window": "Window", "window.none": "There are no open windows", "refresh": "Refresh", "opacity": "Opacity", "reset": "Restore",
+    "hint": "100% is a normal window. The opacity stays until that window is closed, even if you close this tool.",
+    "opacity.own_layer": "This window controls its own transparency, so it cannot be changed."
+  }
+}

@@ -1,0 +1,222 @@
+[
+ {
+  "id": "pdfium",
+  "version": "chromium/8230",
+  "url": "https://github.com/bblanchon/pdfium-binaries/releases/download/chromium/8230/pdfium-win-x64.tgz",
+  "sha256": "87e9e231c61305fb571cd18e2fa19f9d95a2f3604bd2214a82153da9bfaebdfa",
+  "sizeBytes": 4169186,
+  "license": "BSD-style + third-party notices",
+  "archive": "tgz",
+  "executable": "bin/pdfium.dll"
+ },
+ {
+  "id": "qpdf",
+  "version": "12.4.4",
+  "url": "https://github.com/qpdf/qpdf/releases/download/v12.4.4/qpdf-12.4.4-msvc64.zip",
+  "sha256": "1923ff288877af3ed67dcf3cfa2ef17eebb7e7b230f6775beeb2aa85dbd6cdad",
+  "sizeBytes": 18505209,
+  "license": "Apache-2.0",
+  "archive": "zip",
+  "executable": "qpdf-12.4.4-msvc64/bin/qpdf.exe"
+ },
+ {
+  "id": "pandoc",
+  "version": "3.15",
+  "url": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-windows-x86_64.zip",
+  "sha256": "e2a4ef90759932b574f4e4afcf624b7f8b9b14cbba8744e86266a9096d351247",
+  "sizeBytes": 46261717,
+  "license": "GPL-2.0-or-later",
+  "archive": "zip",
+  "executable": "pandoc-3.15/pandoc.exe"
+ },
+ {
+  "id": "imagemagick",
+  "version": "7.1.2-38",
+  "url": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38-portable-Q16-HDRI-x64.7z",
+  "sha256": "709ceb8d7284812a6f0cf9ab233467271a8e5ed8915cb5383afe91e4fd1da320",
+  "sizeBytes": 12333276,
+  "license": "ImageMagick",
+  "archive": "7z",
+  "executable": "magick.exe"
+ },
+ {
+  "id": "resvg",
+  "version": "0.51.0",
+  "url": "https://github.com/linebender/resvg/releases/download/v0.51.0/resvg-win-x86_64.zip",
+  "sha256": "a8cf69ee6452141d1014db2474de27bdcbcc7c2c3f0985c30006282bce580762",
+  "sizeBytes": 1816302,
+  "license": "Apache-2.0 OR MIT",
+  "archive": "zip",
+  "executable": "resvg.exe"
+ },
+ {
+  "id": "7zr",
+  "version": "26.06",
+  "url": "https://github.com/ip7z/7zip/releases/download/26.06/7zr.exe",
+  "sha256": "e80db2dad715a6c5adabe292d31ed54e11f4e9b99ca349827b50573b175891bc",
+  "sizeBytes": 600064,
+  "license": "LGPL-2.1-or-later",
+  "archive": "none",
+  "executable": "7zr.exe"
+ },
+ {
+  "id": "7zip-extra",
+  "version": "26.06",
+  "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-extra.7z",
+  "sha256": "396c180f12d2247c24b0b1fcd482c6fc2a2700f61211ffede1061dd971f5e104",
+  "sizeBytes": 1758340,
+  "license": "LGPL-2.1-or-later + BSD",
+  "archive": "7z",
+  "executable": "x64/7za.exe"
+ },
+ {
+  "id": "calibre",
+  "version": "9.21.0",
+  "url": "https://github.com/kovidgoyal/calibre/releases/download/v9.21.0/calibre-portable-installer-9.21.0.exe",
+  "sha256": "460a2a71734c3933c033edbec0fe1e164158efe582c79127f4f1a87a452eb6f5",
+  "sizeBytes": 264791304,
+  "license": "GPL-3.0",
+  "archive": "self-extracting exe",
+  "executable": "Calibre Portable/Calibre/ebook-convert.exe"
+ },
+ {
+  "id": "assimp",
+  "version": "6.0.6",
+  "url": "https://github.com/assimp/assimp/releases/download/v6.0.6/windows-x64-v6.0.6.zip",
+  "sha256": "e610390f681f1afd3a8de88dd32162aa8e9be5a468176517db73ab0c42f75bcc",
+  "sizeBytes": 18664122,
+  "license": "BSD-3-Clause",
+  "archive": "zip",
+  "executable": null
+ },
+ {
+  "id": "ffmpeg-lgpl",
+  "version": "n9.1-7-gb19b76de55",
+  "url": "https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-11-30-12-45/ffmpeg-n9.1-7-gb19b76de55-win64-lgpl-shared-9.1.zip",
+  "sha256": "6a8af335105d39a89a4314b03d913e5e2d37a54301ba3c88e9d4a02b04fdced7",
+  "sizeBytes": 82792900,
+  "license": "LGPL-3.0",
+  "archive": "zip",
+  "executable": "ffmpeg-n9.1-7-gb19b76de55-win64-lgpl-shared-9.1/bin/ffmpeg.exe"
+ },
+ {
+  "id": "ffmpeg-gpl-gyan",
+  "version": "9.1",
+  "url": "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip",
+  "sha256": "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd",
+  "sizeBytes": 119467219,
+  "license": "GPL-3.0",
+  "archive": "zip",
+  "executable": "ffmpeg-9.1-essentials_build/bin/ffmpeg.exe"
+ },
+ {
+  "id": "yt-dlp",
+  "version": "2026.12.12",
+  "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_win.zip",
+  "sha256": "838224680e56894d2873fad6441c29a6f52641d96f7ecfd03dd3c799be53a9d7",
+  "sizeBytes": 23971608,
+  "license": "GPL-3.0-or-later (bundle)",
+  "archive": "zip",
+  "executable": "yt-dlp.exe"
+ },
+ {
+  "id": "whisper-cpp",
+  "version": "b5907 (v1.9.6 minus 1 commit)",
+  "url": "https://github.com/ggml-org/whisper.cpp/releases/download/b5907/whisper-bin-x64.zip",
+  "sha256": "ecca07b277d943e9b9f4712856a144b857271a6b333104e511e1988e80db582b",
+  "sizeBytes": 9168428,
+  "license": "MIT",
+  "archive": "zip",
+  "executable": "Release/whisper-cli.exe"
+ },
+ {
+  "id": "whisper-tiny",
+  "version": "5359861c",
+  "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-tiny.bin",
+  "sha256": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+  "sizeBytes": 77691713,
+  "license": "MIT",
+  "archive": "none",
+  "executable": null
+ },
+ {
+  "id": "whisper-base",
+  "version": "5359861c",
+  "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base.bin",
+  "sha256": "60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe",
+  "sizeBytes": 147951465,
+  "license": "MIT",
+  "archive": "none",
+  "executable": null
+ },
+ {
+  "id": "whisper-small",
+  "version": "5359861c",
+  "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-small.bin",
+  "sha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b",
+  "sizeBytes": 487601967,
+  "license": "MIT",
+  "archive": "none",
+  "executable": null
+ },
+ {
+  "id": "whisper-large-v3-turbo",
+  "version": "5359861c",
+  "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-large-v3-turbo.bin",
+  "sha256": "1fc70f774d38eb169993ac391eea357ef47c88757ef72ee5943879b7e8e2bc69",
+  "sizeBytes": 1624555275,
+  "license": "MIT",
+  "archive": "none",
+  "executable": null
+ },
+ {
+  "id": "whisper-large-v3-turbo-q5_0",
+  "version": "5359861c",
+  "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-large-v3-turbo-q5_0.bin",
+  "sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+  "sizeBytes": 574041195,
+  "license": "MIT",
+  "archive": "none",
+  "executable": null
+ },
+ {
+  "id": "onnxruntime",
+  "version": "1.32.0",
+  "url": "https://github.com/microsoft/onnxruntime/releases/download/v1.32.0/onnxruntime-win-x64-1.32.0.zip",
+  "sha256": "aaa1d04fcf86bd31e84b90bc0cbde80e632bd0720dcc5d8ba05c4fe45c09d127",
+  "sizeBytes": 96945131,
+  "license": "MIT",
+  "archive": "zip",
+  "executable": "onnxruntime-win-x64-1.32.0/lib/onnxruntime.dll"
+ },
+ {
+  "id": "birefnet-lite",
+  "version": "de15b22b",
+  "url": "https://huggingface.co/onnx-community/BiRefNet_lite-ONNX/resolve/de15b22ba131738a16dff04aab8bdf8dc32e3ac1/onnx/model.onnx",
+  "sha256": "5600024376f572a557870a5eb0afb1e5961636bef4e1e22132025467d0f03333",
+  "sizeBytes": 224005088,
+  "license": "MIT",
+  "archive": "none",
+  "executable": null
+ },
+ {
+  "id": "u2netp",
+  "version": "rembg v0.0.0",
+  "url": "https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2netp.onnx",
+  "sha256": "309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8",
+  "sizeBytes": 4574861,
+  "license": "Apache-2.0",
+  "archive": "none",
+  "executable": null
+ },
+ {
+  "id": "woff2",
+  "version": "1.0.3",
+  "url": null,
+  "sha256": null,
+  "sizeBytes": null,
+  "license": "MIT",
+  "archive": "source only",
+  "executable": null
+ }
+]

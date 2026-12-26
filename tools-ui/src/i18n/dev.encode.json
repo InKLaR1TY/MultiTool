@@ -1,0 +1,22 @@
+{
+  "ru": {
+    "direction": "Действие", "encode": "Кодировать", "decode": "Декодировать", "kind": "Вид", "kind.auto": "Определить", "kind.base64": "Base64", "kind.base64url": "Base64URL", "kind.url": "Адрес (URL)",
+    "kind.html": "HTML", "kind.hex": "Hex", "kind.unicode": "Юникод \\u", "charset": "Кодировка", "charset.utf-8": "UTF-8", "charset.utf-16le": "UTF-16 LE", "charset.utf-16be": "UTF-16 BE", "charset.windows-1251": "Windows-1251",
+    "all": "Все символы", "all.html": "Все нелатинские", "plus": "Пробел как +", "upper": "Заглавные A–F", "data": "Как data URL", "swap": "Поменять местами",
+    "placeholder": "Вставьте текст или перетащите файл", "detected": "Похоже на: {kind}", "unknown": "Вид не распознан. Выберите его вручную.",
+    "file": "{name}, {size}", "binary": "Это не текст, а данные ({size}{type}). Показаны байты.", "characters": "Знаков: {from} → {to}",
+    "error.absent": "Символа «{found}» нет в Windows-1251.", "error.surrogate": "В тексте половина составного символа, в UTF-8 её не записать.", "error.base64": "Символа «{found}» в Base64 не бывает.",
+    "error.length": "Текст Base64 обрезан: длина не подходит.", "error.hex": "Символ «{found}» не шестнадцатеричный.", "error.hex_length": "Не хватает цифры: на каждый байт нужны две.",
+    "error.percent": "После % должны идти две шестнадцатеричные цифры.", "error.charset": "Байты не подходят к выбранной кодировке."
+  },
+  "en": {
+    "direction": "Action", "encode": "Encode", "decode": "Decode", "kind": "Kind", "kind.auto": "Detect", "kind.base64": "Base64", "kind.base64url": "Base64URL", "kind.url": "Address (URL)",
+    "kind.html": "HTML", "kind.hex": "Hex", "kind.unicode": "Unicode \\u", "charset": "Text encoding", "charset.utf-8": "UTF-8", "charset.utf-16le": "UTF-16 LE", "charset.utf-16be": "UTF-16 BE", "charset.windows-1251": "Windows-1251",
+    "all": "All characters", "all.html": "All non-Latin", "plus": "Space as +", "upper": "Upper case A–F", "data": "As data URL", "swap": "Swap",
+    "placeholder": "Paste text or drop a file", "detected": "Looks like: {kind}", "unknown": "The kind is not recognised. Choose it yourself.",
+    "file": "{name}, {size}", "binary": "This is data, not text ({size}{type}). The bytes are shown.", "characters": "Characters: {from} → {to}",
+    "error.absent": "Windows-1251 has no “{found}”.", "error.surrogate": "The text has half of a paired character, UTF-8 cannot hold it.", "error.base64": "Base64 has no “{found}”.",
+    "error.length": "The Base64 text is cut off: the length does not fit.", "error.hex": "“{found}” is not a hexadecimal digit.", "error.hex_length": "A digit is missing: every byte needs two.",
+    "error.percent": "Two hexadecimal digits must follow %.", "error.charset": "The bytes do not fit the chosen encoding."
+  }
+}

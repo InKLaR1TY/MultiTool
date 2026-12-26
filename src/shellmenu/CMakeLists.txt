@@ -1,0 +1,11 @@
+file(GLOB sources CONFIGURE_DEPENDS "*.cpp" "*.h" "*.rc")
+list(REMOVE_ITEM sources "${CMAKE_CURRENT_SOURCE_DIR}/main.cpp" "${CMAKE_CURRENT_SOURCE_DIR}/shell.rc")
+add_library(mt_shellmenu STATIC ${sources})
+target_include_directories(mt_shellmenu PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}" "${CMAKE_CURRENT_SOURCE_DIR}/..")
+target_link_libraries(mt_shellmenu PUBLIC mt_shared PRIVATE advapi32 kernel32 ole32 shell32 shlwapi urlmon user32 uuid windowsapp)
+target_compile_definitions(mt_shellmenu PRIVATE MT_VERSION="${PROJECT_VERSION}")
+
+add_executable(mt-shell WIN32 main.cpp shell.rc)
+target_include_directories(mt-shell PRIVATE "${PROJECT_SOURCE_DIR}/assets/icons")
+target_link_libraries(mt-shell PRIVATE mt_shellmenu mt_cli mt_convert shell32 user32)
+add_dependencies(mt-shell mt_assets mt-menu)

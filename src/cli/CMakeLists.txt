@@ -1,0 +1,10 @@
+file(GLOB sources CONFIGURE_DEPENDS "*.cpp" "*.h" "*.rc")
+list(REMOVE_ITEM sources "${CMAKE_CURRENT_SOURCE_DIR}/main.cpp")
+add_library(mt_cli STATIC ${sources})
+target_include_directories(mt_cli PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/..")
+target_link_libraries(mt_cli PUBLIC mt_shared PRIVATE ole32)
+
+add_executable(mt main.cpp "${mt_app_resource}")
+target_include_directories(mt PRIVATE "${PROJECT_SOURCE_DIR}/assets/icons")
+target_link_libraries(mt PRIVATE mt_cli mt_automation "$<LINK_LIBRARY:WHOLE_ARCHIVE,mt_text,mt_convert,mt_tool_actions>")
+target_compile_definitions(mt_cli PRIVATE MT_VERSION="${PROJECT_VERSION}")

@@ -1,0 +1,18 @@
+{
+  "error.documents.compound_signature": "This is not an OLE compound file.",
+  "error.documents.compound_invalid": "The OLE compound file has damaged allocation or directory data.",
+  "error.documents.compound_stream": "A required stream is missing from the OLE compound file.",
+  "error.documents.doc_invalid": "This is not a supported Word 97–2003 document, or the file is damaged.",
+  "error.documents.ppt_invalid": "This is not a supported PowerPoint 97–2003 presentation, or the file is damaged.",
+  "error.documents.legacy_limit": "The file exceeds a safety limit for reading old Office documents.",
+  "error.documents.legacy_password": "This Office file is encrypted or requires a password to open.",
+  "notice.documents.doc_layout": "The old Word file was imported with basic formatting. Page layout, styles and advanced formatting can differ. Automatic list numbers and bullets are not carried over.",
+  "notice.documents.doc_stories": "Word headers, footers, comments, endnotes or text boxes were skipped.",
+  "notice.documents.doc_properties": "Some Word formatting properties could not be applied.",
+  "notice.documents.doc_nested_tables": "Nested Word tables were simplified.",
+  "notice.documents.doc_drawings": "Some Word pictures, drawings or embedded objects could not be imported.",
+  "notice.documents.doc_fields": "An incomplete Word field was skipped.",
+  "notice.documents.doc_characters": "Some characters in the Word file were replaced or skipped.",
+  "notice.documents.ppt_layout": "Slide and speaker-note text was imported. Slide layout, graphics and text styling were omitted.",
+  "notice.documents.ppt_characters": "Some characters in the PowerPoint file were replaced."
+}

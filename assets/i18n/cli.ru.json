@@ -1,0 +1,9 @@
+{
+  "cli.usage": "Использование: mt list | mt run <действие> [файлы | --text ТЕКСТ | --stdin] [--param k=v] [--password-stdin] [--json] | mt convert <файлы> --to формат | mt settings | mt status | mt quit | mt --help | mt --version",
+  "cli.error.stdin": "Не удалось прочитать текст UTF-8 из стандартного ввода.",
+  "cli.error.failure": "Не удалось выполнить команду.",
+  "cli.error.job": "Не удалось сохранить список выбранных файлов.",
+  "cli.error.launch": "Не удалось запустить приложение.",
+  "cli.error.core": "Не удалось выполнить команду через приложение в трее.",
+  "cli.error.core_timeout": "Приложение в трее не ответило за 3 секунды."
+}

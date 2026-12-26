@@ -1,0 +1,6 @@
+MT_TOOL(addChains)
+MT_TOOL(addCommands)
+MT_TOOL(addCommandHelp)
+MT_TOOL(addDownload)
+MT_TOOL(addDownloadEngines)
+MT_TOOL(addTriggers)

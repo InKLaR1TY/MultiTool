@@ -1,0 +1,9 @@
+{
+  "cli.usage": "Usage: mt list | mt run <action> [files | --text T | --stdin] [--param k=v] [--password-stdin] [--json] | mt convert <files> --to fmt | mt settings | mt status | mt quit | mt --help | mt --version",
+  "cli.error.stdin": "Could not read UTF-8 text from standard input.",
+  "cli.error.failure": "The command failed.",
+  "cli.error.job": "Could not save the file selection.",
+  "cli.error.launch": "Could not start the application.",
+  "cli.error.core": "Could not complete the command through the tray process.",
+  "cli.error.core_timeout": "The tray process did not respond within 3 seconds."
+}

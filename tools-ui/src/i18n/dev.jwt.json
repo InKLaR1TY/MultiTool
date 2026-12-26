@@ -1,0 +1,24 @@
+{
+  "ru": {
+    "token": "Токен", "placeholder": "Вставьте JWT: три части через точку", "header": "Заголовок", "payload": "Содержимое", "note": "Прочитать токен может кто угодно, это не проверка. Верить содержимому можно только после проверки подписи.",
+    "private": "Токен и ключ не сохраняются и не отправляются.", "check": "Проверка подписи", "secret": "Секрет", "public": "Открытый ключ", "secret.hint": "Секретная строка", "public.hint": "PEM (PUBLIC KEY или CERTIFICATE) либо JWK",
+    "form": "Секрет записан как", "form.text": "Текст", "form.base64": "Base64", "verify": "Проверить", "algorithm": "Алгоритм: {name}", "unsigned": "Токен без подписи: подделать его может любой.",
+    "good": "Подпись верна: {name}", "good.expired": "Подпись верна, но срок действия истёк", "good.early": "Подпись верна, но токен ещё не действует", "bad": "Подпись не подходит к этому ключу",
+    "claim.exp.past": "Истёк", "claim.exp.future": "Истекает", "claim.nbf.past": "Действует с", "claim.nbf.future": "Начнёт действовать", "claim.iat.past": "Выдан", "claim.iat.future": "Выдан будущим временем", "claim.auth_time.past": "Вход выполнен", "claim.auth_time.future": "Вход указан в будущем",
+    "no_end": "Срок действия не указан.",
+    "error.shape": "Это не JWT: нужны три части через точку.", "error.encrypted": "Токен зашифрован (JWE). Без ключа получателя его содержимое не прочитать.", "error.part": "Повреждена часть «{found}»: это не Base64URL.", "error.json": "Часть «{found}» не содержит объект JSON.",
+    "error.unencoded": "Токен с содержимым без Base64 (b64: false) не поддерживается.", "error.none": "В токене указано alg: none, подписи нет.", "error.algorithm": "Алгоритм {found} здесь не проверяется.", "error.secret": "Введите секрет. Для Base64 проверьте, что он записан без ошибок.",
+    "error.mixed": "Для {found} нужен секрет, а вставлен ключ PEM. Проверка с ним была бы ошибкой безопасности.", "error.key": "Не удалось прочитать ключ. Нужен PEM с PUBLIC KEY или CERTIFICATE либо JWK.", "error.private": "Это закрытый ключ. Для проверки нужен открытый, а закрытый никуда не вставляйте.", "error.key_kind": "Ключ не подходит для {found}: проверьте вид ключа и кривую."
+  },
+  "en": {
+    "token": "Token", "placeholder": "Paste a JWT: three parts separated by dots", "header": "Header", "payload": "Payload", "note": "Anyone can read a token, this is not verification. Trust the payload only after the signature is checked.",
+    "private": "The token and the key are not saved or sent.", "check": "Signature check", "secret": "Secret", "public": "Public key", "secret.hint": "The secret string", "public.hint": "PEM (PUBLIC KEY or CERTIFICATE) or JWK",
+    "form": "The secret is written as", "form.text": "Text", "form.base64": "Base64", "verify": "Verify", "algorithm": "Algorithm: {name}", "unsigned": "The token is not signed: anyone can forge it.",
+    "good": "The signature is valid: {name}", "good.expired": "The signature is valid, but the token has expired", "good.early": "The signature is valid, but the token is not active yet", "bad": "The signature does not match this key",
+    "claim.exp.past": "Expired", "claim.exp.future": "Expires", "claim.nbf.past": "Active since", "claim.nbf.future": "Becomes active", "claim.iat.past": "Issued", "claim.iat.future": "Issued in the future", "claim.auth_time.past": "Signed in", "claim.auth_time.future": "Sign-in is in the future",
+    "no_end": "No expiry time is given.",
+    "error.shape": "This is not a JWT: three parts separated by dots are required.", "error.encrypted": "The token is encrypted (JWE). It cannot be read without the recipient's key.", "error.part": "The part “{found}” is damaged: it is not Base64URL.", "error.json": "The part “{found}” has no JSON object.",
+    "error.unencoded": "Tokens with a payload outside Base64 (b64: false) are not supported.", "error.none": "The token says alg: none, there is no signature.", "error.algorithm": "The {found} algorithm cannot be checked here.", "error.secret": "Enter the secret. For Base64 check that it is written correctly.",
+    "error.mixed": "{found} needs a secret, but a PEM key was pasted. Checking with it would be a security mistake.", "error.key": "The key cannot be read. A PEM with PUBLIC KEY or CERTIFICATE, or a JWK is required.", "error.private": "This is a private key. Use the public one, and never paste a private key anywhere.", "error.key_kind": "The key does not fit {found}: check the kind of the key and the curve."
+  }
+}

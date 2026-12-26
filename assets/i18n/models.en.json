@@ -1,0 +1,20 @@
+{
+  "error.models.invalid": "The model data is invalid or incomplete.",
+  "error.models.unsupported": "The model uses a feature the converter cannot process.",
+  "error.models.limit": "The model exceeds a size, depth, or processing limit.",
+  "error.models.io": "The model or its companion file could not be read or written.",
+  "error.models.cancelled": "Model processing was cancelled.",
+  "error.models.reference": "A companion file is missing or its path is outside the permitted local folder.",
+  "error.models.empty": "The model contains no triangles.",
+  "notice.models.groups_lost": "The output format cannot retain the mesh groups.",
+  "notice.models.materials_lost": "Some material properties or assignments could not be retained.",
+  "notice.models.material_missing": "Some material definitions were unavailable.",
+  "notice.models.attributes_lost": "Some mesh attributes could not be retained.",
+  "notice.models.geometry_lost": "Some scene content or mesh features were skipped.",
+  "notice.models.metadata_lost": "The output format cannot retain the units or up axis.",
+  "notice.models.metadata_assumed": "An unspecified unit or up axis was interpreted using glTF defaults.",
+  "notice.models.normals_changed": "Some normals were recalculated, normalized, or omitted.",
+  "notice.models.colors_quantized": "Vertex colors were rounded to eight bits per channel.",
+  "notice.models.names_changed": "Some group or material names were changed for the output format.",
+  "notice.models.precision_lost": "Some mesh values were too small to represent in the output format."
+}

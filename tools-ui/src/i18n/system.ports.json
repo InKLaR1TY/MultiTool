@@ -1,0 +1,16 @@
+{
+  "ru": {
+    "title": "Занятые порты", "port": "Порт", "protocol": "Тип", "process": "Процесс", "local": "Адрес", "remote": "Удалённый адрес", "state": "Состояние", "unknown": "Неизвестно", "empty": "Ничего не найдено",
+    "show": "Показывать", "listen": "Ждут подключений", "all": "Все соединения", "search": "Порт или программа", "close": "Закрыть программу",
+    "hint": "Адреса 0.0.0.0 и :: доступны из сети, 127.0.0.1 и ::1 только с этого компьютера.",
+    "state.closed": "Закрыто", "state.listen": "Ждёт", "state.syn_sent": "Подключается", "state.syn_received": "Принимает", "state.established": "Соединено", "state.fin_wait1": "Закрывается", "state.fin_wait2": "Закрывается",
+    "state.close_wait": "Ждёт закрытия", "state.closing": "Закрывается", "state.last_ack": "Закрывается", "state.time_wait": "Недавно закрыто", "state.delete_tcb": "Закрыто"
+  },
+  "en": {
+    "title": "Ports in use", "port": "Port", "protocol": "Type", "process": "Process", "local": "Address", "remote": "Remote address", "state": "State", "unknown": "Unknown", "empty": "Nothing found",
+    "show": "Show", "listen": "Listening", "all": "All connections", "search": "Port or program", "close": "Close the program",
+    "hint": "0.0.0.0 and :: can be reached from the network, 127.0.0.1 and ::1 only from this computer.",
+    "state.closed": "Closed", "state.listen": "Listening", "state.syn_sent": "Connecting", "state.syn_received": "Accepting", "state.established": "Connected", "state.fin_wait1": "Closing", "state.fin_wait2": "Closing",
+    "state.close_wait": "Waiting to close", "state.closing": "Closing", "state.last_ack": "Closing", "state.time_wait": "Recently closed", "state.delete_tcb": "Closed"
+  }
+}

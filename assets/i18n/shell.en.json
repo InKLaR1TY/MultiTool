@@ -1,0 +1,16 @@
+{
+  "shell.error.clipboard": "Could not copy the file paths.",
+  "shell.error.server": "Could not start the Explorer command.",
+  "shell.state.elsewhere": "The menu item belongs to another copy of MultiTool. Turn it on here to use this copy.",
+  "shell.format.png": "PNG",
+  "shell.format.jpg": "JPG",
+  "shell.format.bmp": "BMP",
+  "shell.format.gif": "GIF",
+  "shell.format.webp": "WEBP",
+  "shell.format.mp4": "MP4",
+  "shell.format.mp3": "MP3",
+  "shell.modern.error.windows": "The first level of the menu exists only in Windows 11.",
+  "shell.modern.error.declined": "The item cannot be added without the administrator's permission.",
+  "shell.modern.error.user": "Another Windows user gave the permission. The account you work in must be an administrator.",
+  "shell.modern.error.system": "Windows did not add or remove the menu item."
+}

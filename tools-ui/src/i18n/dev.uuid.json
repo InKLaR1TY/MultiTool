@@ -1,0 +1,12 @@
+{
+  "ru": {
+    "count": "Количество", "version": "Версия", "v4": "v4, случайный", "v7": "v7, по времени", "upper": "Заглавные буквы",
+    "make": "Создать", "copy_all": "Копировать всё", "value": "Значение", "number": "№", "list": "Созданные UUID",
+    "count.error": "От 1 до 10000"
+  },
+  "en": {
+    "count": "Count", "version": "Version", "v4": "v4, random", "v7": "v7, by time", "upper": "Upper case",
+    "make": "Generate", "copy_all": "Copy all", "value": "Value", "number": "No.", "list": "Generated UUIDs",
+    "count.error": "From 1 to 10000"
+  }
+}

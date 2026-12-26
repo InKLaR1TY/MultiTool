@@ -1,0 +1,5 @@
+file(GLOB sources CONFIGURE_DEPENDS "*.cpp" "*.h")
+add_executable(mt-clip WIN32 ${sources} "${mt_app_resource}")
+target_include_directories(mt-clip PRIVATE "${PROJECT_SOURCE_DIR}/assets/icons" "${CMAKE_CURRENT_SOURCE_DIR}/..")
+target_link_libraries(mt-clip PRIVATE mt_clip mt_surface mt_screen mt_platform mt_text mt_palette_core d2d1 dwrite dwmapi gdi32 ole32 shell32 user32)
+add_dependencies(mt-clip mt_assets)

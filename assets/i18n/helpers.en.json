@@ -1,0 +1,14 @@
+{
+  "help.alarm.message": "%1",
+  "help.alarm.timer": "Timer: %1",
+  "help.alarm.pomodoro": "Pomodoro. %1",
+  "help.alarm.damaged": "The file with timers and reminders was damaged, a new one was started. Copy: %1",
+  "help.alarm.late": "%1 (missed, was due at %2)",
+  "help.alarm.more": "and more: %1",
+  "help.alarm.work": "Back to work, %1 min.",
+  "help.alarm.work.wait": "The break is over. Start working when you are ready.",
+  "help.alarm.short": "Short break, %1 min.",
+  "help.alarm.short.wait": "Work is done, you can start a short break.",
+  "help.alarm.long": "Long break, %1 min.",
+  "help.alarm.long.wait": "Work is done, you can start a long break."
+}

@@ -1,0 +1,18 @@
+{
+  "error.documents.compound_signature": "Это не составной файл OLE.",
+  "error.documents.compound_invalid": "В составном файле OLE повреждены таблицы размещения данных или каталог.",
+  "error.documents.compound_stream": "В составном файле OLE отсутствует обязательный поток.",
+  "error.documents.doc_invalid": "Этот файл повреждён или его формат отличается от поддерживаемого формата Word 97–2003.",
+  "error.documents.ppt_invalid": "Этот файл повреждён или его формат отличается от поддерживаемого формата PowerPoint 97–2003.",
+  "error.documents.legacy_limit": "Файл превышает безопасный предел чтения старых документов Office.",
+  "error.documents.legacy_password": "Файл Office зашифрован или для его открытия нужен пароль.",
+  "notice.documents.doc_layout": "Старый файл Word импортирован с базовым форматированием. Вёрстка, стили и сложное оформление могут отличаться. Номера и маркеры автоматических списков не переносятся.",
+  "notice.documents.doc_stories": "Колонтитулы, комментарии, концевые сноски или текстовые поля Word пропущены.",
+  "notice.documents.doc_properties": "Часть параметров форматирования Word применить не удалось.",
+  "notice.documents.doc_nested_tables": "Вложенные таблицы Word упрощены.",
+  "notice.documents.doc_drawings": "Часть изображений, рисунков или встроенных объектов Word импортировать не удалось.",
+  "notice.documents.doc_fields": "Незавершённое поле Word пропущено.",
+  "notice.documents.doc_characters": "Некоторые символы в файле Word заменены или пропущены.",
+  "notice.documents.ppt_layout": "Импортирован текст слайдов и заметок докладчика. Вёрстка, изображения и оформление текста пропущены.",
+  "notice.documents.ppt_characters": "Некоторые символы в файле PowerPoint заменены."
+}

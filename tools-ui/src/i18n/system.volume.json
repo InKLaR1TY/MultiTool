@@ -1,0 +1,12 @@
+{
+  "ru": {
+    "master": "Общая громкость", "system": "Системные звуки", "mute": "Выключить звук", "unmute": "Включить звук", "empty": "Сейчас ни одна программа не открыла звук.",
+    "hint": "Программа появляется здесь, когда начинает играть звук. Бледным показаны те, что сейчас молчат.",
+    "volume.none": "Нет устройства воспроизведения. Подключите колонки или наушники.", "volume.gone": "Эта программа уже закрыла звук."
+  },
+  "en": {
+    "master": "Main volume", "system": "System sounds", "mute": "Mute", "unmute": "Unmute", "empty": "No program is using sound now.",
+    "hint": "A program appears here when it starts playing sound. Pale ones are silent now.",
+    "volume.none": "There is no playback device. Connect speakers or headphones.", "volume.gone": "This program has already stopped using sound."
+  }
+}

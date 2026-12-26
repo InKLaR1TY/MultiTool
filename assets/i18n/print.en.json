@@ -1,0 +1,7 @@
+{
+  "error.print.start": "Could not prepare printing to PDF.",
+  "error.print.webview": "WebView2, the component that prints to PDF, did not start. It is normally part of Windows 11.",
+  "error.print.page": "Could not open the prepared document for printing.",
+  "error.print.write": "Could not write the PDF. Check the free disk space and the folder permissions.",
+  "error.print.timeout": "Printing to PDF took too long and was stopped."
+}

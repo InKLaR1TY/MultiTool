@@ -1,0 +1,12 @@
+{
+  "ru": {
+    "output": "Воспроизведение", "input": "Микрофон", "none": "Устройств нет", "calls": "для звонков", "for_calls": "Для звонков", "together": "Переключать сразу и для звонков",
+    "hint": "Щёлкните устройство, чтобы сделать его основным. Программы, которым устройство задано отдельно, останутся на своём.",
+    "audio.gone": "Это устройство уже отключено.", "audio.unsupported": "Эта версия Windows не даёт переключить устройство. Откройте параметры звука."
+  },
+  "en": {
+    "output": "Playback", "input": "Microphone", "none": "No devices", "calls": "for calls", "for_calls": "For calls", "together": "Switch for calls as well",
+    "hint": "Click a device to make it the default. Programs with their own device setting keep it.",
+    "audio.gone": "This device is no longer connected.", "audio.unsupported": "This version of Windows does not allow switching the device. Open the sound settings."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "ru": {
+    "view": "Вид", "view.format": "С отступами", "view.minify": "В одну строку", "indent": "Отступ", "indent.2": "2 пробела", "indent.4": "4 пробела", "indent.tab": "Табуляция",
+    "dialect": "База данных", "dialect.standard": "PostgreSQL, SQLite, Oracle", "dialect.mysql": "MySQL, MariaDB", "dialect.tsql": "SQL Server",
+    "letters": "Ключевые слова", "letters.upper": "ЗАГЛАВНЫЕ", "letters.lower": "строчные", "letters.keep": "как есть", "comments": "Комментарии",
+    "source": "SQL", "placeholder": "Вставьте запрос", "show": "Показать место ошибки", "place": "Строка {line}, столбец {column}. {text}",
+    "statements.one": "{n} запрос", "statements.few": "{n} запроса", "statements.many": "{n} запросов", "note": "Строки, комментарии и имена в кавычках не меняются",
+    "note.kept": "Этот запрос оставлен как есть: разметка могла изменить его смысл. Проверьте выбранную базу данных.", "note.minify": "Комментарии -- записываются как /* */",
+    "error.string": "Строка не закрыта апострофом. Проверьте и выбранную базу данных: обратная черта действует не везде.", "error.name": "Имя не закрыто кавычкой.", "error.comment": "Комментарий /* не закрыт.",
+    "error.dollar": "Текст не закрыт меткой {found}.", "error.open": "Эта скобка не закрыта.", "error.close": "Лишняя закрывающая скобка."
+  },
+  "en": {
+    "view": "View", "view.format": "Indented", "view.minify": "One line", "indent": "Indent", "indent.2": "2 spaces", "indent.4": "4 spaces", "indent.tab": "Tab",
+    "dialect": "Database", "dialect.standard": "PostgreSQL, SQLite, Oracle", "dialect.mysql": "MySQL, MariaDB", "dialect.tsql": "SQL Server",
+    "letters": "Keywords", "letters.upper": "UPPER", "letters.lower": "lower", "letters.keep": "as is", "comments": "Comments",
+    "source": "SQL", "placeholder": "Paste a query", "show": "Show the error", "place": "Line {line}, column {column}. {text}",
+    "statements.one": "{n} statement", "statements.few": "{n} statements", "statements.many": "{n} statements", "note": "Strings, comments and quoted names stay as they are",
+    "note.kept": "This query is left as it is: the layout could change its meaning. Check the chosen database.", "note.minify": "Comments written as -- become /* */",
+    "error.string": "The string has no closing apostrophe. Check the chosen database too: the backslash does not work everywhere.", "error.name": "The name has no closing quote.", "error.comment": "The /* comment is not closed.",
+    "error.dollar": "The text is not closed with {found}.", "error.open": "This bracket is not closed.", "error.close": "Extra closing bracket."
+  }
+}

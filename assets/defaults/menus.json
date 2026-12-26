@@ -1,0 +1,1343 @@
+{
+  "none": {
+    "id": "none",
+    "children": [
+      {
+        "id": "palette.input",
+        "titleKey": "action.palette.input",
+        "icon": "palette.input",
+        "action": "palette.input"
+      },
+      {
+        "id": "palette.calc",
+        "titleKey": "action.palette.calc",
+        "icon": "palette.calc",
+        "action": "palette.calc"
+      },
+      {
+        "id": "menu.screen",
+        "titleKey": "menu.screen",
+        "icon": "menu.screen",
+        "children": [
+          {
+            "id": "screen.region",
+            "titleKey": "action.screen.region",
+            "icon": "screen.region",
+            "action": "screen.region"
+          },
+          {
+            "id": "screen.window",
+            "titleKey": "action.screen.window",
+            "icon": "screen.window",
+            "action": "screen.window"
+          },
+          {
+            "id": "screen.text",
+            "titleKey": "action.screen.text",
+            "icon": "screen.text",
+            "action": "screen.text"
+          },
+          {
+            "id": "screen.color",
+            "titleKey": "action.screen.color",
+            "icon": "screen.color",
+            "action": "screen.color"
+          },
+          {
+            "id": "screen.record",
+            "titleKey": "action.screen.record",
+            "icon": "screen.record",
+            "action": "screen.record"
+          },
+          {
+            "id": "screen.code",
+            "titleKey": "action.screen.code",
+            "icon": "screen.code",
+            "action": "screen.code"
+          },
+          {
+            "id": "screen.scroll",
+            "titleKey": "action.screen.scroll",
+            "icon": "screen.scroll",
+            "action": "screen.scroll"
+          },
+          {
+            "id": "screen.full",
+            "titleKey": "action.screen.full",
+            "icon": "screen.full",
+            "action": "screen.full"
+          },
+          {
+            "id": "screen.ruler",
+            "titleKey": "action.screen.ruler",
+            "icon": "screen.ruler",
+            "action": "screen.ruler"
+          },
+          {
+            "id": "screen.lens",
+            "titleKey": "action.screen.lens",
+            "icon": "screen.lens",
+            "action": "screen.lens"
+          },
+          {
+            "id": "screen.pin",
+            "titleKey": "action.screen.pin",
+            "icon": "screen.pin",
+            "action": "screen.pin"
+          }
+        ]
+      },
+      {
+        "id": "clip.history",
+        "titleKey": "action.clip.history",
+        "icon": "clip.history",
+        "action": "clip.history"
+      },
+      {
+        "id": "menu.system",
+        "titleKey": "menu.system",
+        "icon": "menu.system",
+        "children": [
+          {
+            "id": "menu.windows",
+            "titleKey": "menu.windows",
+            "icon": "menu.windows",
+            "children": [
+              {
+                "id": "window.topmost",
+                "titleKey": "action.window.topmost",
+                "icon": "window.topmost",
+                "action": "window.topmost"
+              },
+              {
+                "id": "window.opacity",
+                "titleKey": "action.window.opacity",
+                "icon": "window.opacity",
+                "action": "window.opacity"
+              },
+              {
+                "id": "window.zone",
+                "titleKey": "action.window.zone",
+                "icon": "window.zone",
+                "action": "window.zone"
+              },
+              {
+                "id": "window.monitor",
+                "titleKey": "action.window.monitor",
+                "icon": "window.monitor",
+                "action": "window.monitor"
+              }
+            ]
+          },
+          {
+            "id": "menu.sound",
+            "titleKey": "menu.sound",
+            "icon": "menu.sound",
+            "children": [
+              {
+                "id": "system.audio",
+                "titleKey": "action.system.audio",
+                "icon": "system.audio",
+                "action": "system.audio"
+              },
+              {
+                "id": "system.volume",
+                "titleKey": "action.system.volume",
+                "icon": "system.volume",
+                "action": "system.volume"
+              },
+              {
+                "id": "system.mic_mute",
+                "titleKey": "action.system.mic_mute",
+                "icon": "system.mic_mute",
+                "action": "system.mic_mute"
+              }
+            ]
+          },
+          {
+            "id": "system.awake",
+            "titleKey": "action.system.awake",
+            "icon": "system.awake",
+            "action": "system.awake"
+          },
+          {
+            "id": "system.shutdown",
+            "titleKey": "action.system.shutdown",
+            "icon": "system.shutdown",
+            "action": "system.shutdown"
+          },
+          {
+            "id": "system.processes",
+            "titleKey": "action.system.processes",
+            "icon": "system.processes",
+            "action": "system.processes"
+          },
+          {
+            "id": "menu.network",
+            "titleKey": "menu.network",
+            "icon": "menu.network",
+            "children": [
+              {
+                "id": "system.network",
+                "titleKey": "action.system.network",
+                "icon": "system.network",
+                "action": "system.network"
+              },
+              {
+                "id": "system.wifi",
+                "titleKey": "action.system.wifi",
+                "icon": "system.wifi",
+                "action": "system.wifi"
+              },
+              {
+                "id": "system.ports",
+                "titleKey": "action.system.ports",
+                "icon": "system.ports",
+                "action": "system.ports"
+              }
+            ]
+          },
+          {
+            "id": "menu.setup",
+            "titleKey": "menu.setup",
+            "icon": "menu.setup",
+            "children": [
+              {
+                "id": "system.startup",
+                "titleKey": "action.system.startup",
+                "icon": "system.startup",
+                "action": "system.startup"
+              },
+              {
+                "id": "system.environment",
+                "titleKey": "action.system.environment",
+                "icon": "system.environment",
+                "action": "system.environment"
+              },
+              {
+                "id": "system.hosts",
+                "titleKey": "action.system.hosts",
+                "icon": "system.hosts",
+                "action": "system.hosts"
+              }
+            ]
+          },
+          {
+            "id": "system.info",
+            "titleKey": "action.system.info",
+            "icon": "system.info",
+            "action": "system.info"
+          }
+        ]
+      },
+      {
+        "id": "menu.dev",
+        "titleKey": "menu.dev",
+        "icon": "menu.dev",
+        "children": [
+          {
+            "id": "menu.dev_format",
+            "titleKey": "menu.dev_format",
+            "icon": "menu.dev_format",
+            "children": [
+              {
+                "id": "dev.json",
+                "titleKey": "action.dev.json",
+                "icon": "dev.json",
+                "action": "dev.json"
+              },
+              {
+                "id": "dev.xml",
+                "titleKey": "action.dev.xml",
+                "icon": "dev.xml",
+                "action": "dev.xml"
+              },
+              {
+                "id": "dev.sql",
+                "titleKey": "action.dev.sql",
+                "icon": "dev.sql",
+                "action": "dev.sql"
+              },
+              {
+                "id": "dev.markdown",
+                "titleKey": "action.dev.markdown",
+                "icon": "dev.markdown",
+                "action": "dev.markdown"
+              }
+            ]
+          },
+          {
+            "id": "menu.dev_codes",
+            "titleKey": "menu.dev_codes",
+            "icon": "menu.dev_codes",
+            "children": [
+              {
+                "id": "dev.encode",
+                "titleKey": "action.dev.encode",
+                "icon": "dev.encode",
+                "action": "dev.encode"
+              },
+              {
+                "id": "dev.jwt",
+                "titleKey": "action.dev.jwt",
+                "icon": "dev.jwt",
+                "action": "dev.jwt"
+              },
+              {
+                "id": "dev.hash",
+                "titleKey": "action.dev.hash",
+                "icon": "dev.hash",
+                "action": "dev.hash"
+              },
+              {
+                "id": "dev.radix",
+                "titleKey": "action.dev.radix",
+                "icon": "dev.radix",
+                "action": "dev.radix"
+              }
+            ]
+          },
+          {
+            "id": "dev.uuid",
+            "titleKey": "action.dev.uuid",
+            "icon": "dev.uuid",
+            "action": "dev.uuid"
+          },
+          {
+            "id": "dev.password",
+            "titleKey": "action.dev.password",
+            "icon": "dev.password",
+            "action": "dev.password"
+          },
+          {
+            "id": "dev.time",
+            "titleKey": "action.dev.time",
+            "icon": "dev.time",
+            "action": "dev.time"
+          },
+          {
+            "id": "dev.cron",
+            "titleKey": "action.dev.cron",
+            "icon": "dev.cron",
+            "action": "dev.cron"
+          },
+          {
+            "id": "dev.color",
+            "titleKey": "action.dev.color",
+            "icon": "dev.color",
+            "action": "dev.color"
+          },
+          {
+            "id": "menu.dev_web",
+            "titleKey": "menu.dev_web",
+            "icon": "menu.dev_web",
+            "children": [
+              {
+                "id": "dev.server",
+                "titleKey": "action.dev.server",
+                "icon": "dev.server",
+                "action": "dev.server"
+              },
+              {
+                "id": "dev.http",
+                "titleKey": "action.dev.http",
+                "icon": "dev.http",
+                "action": "dev.http"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "menu.helpers",
+        "titleKey": "menu.helpers",
+        "icon": "menu.helpers",
+        "children": [
+          {
+            "id": "help.calc",
+            "titleKey": "action.help.calc",
+            "icon": "help.calc",
+            "action": "help.calc"
+          },
+          {
+            "id": "help.units",
+            "titleKey": "action.help.units",
+            "icon": "help.units",
+            "action": "help.units"
+          },
+          {
+            "id": "help.currency",
+            "titleKey": "action.help.currency",
+            "icon": "help.currency",
+            "action": "help.currency"
+          },
+          {
+            "id": "help.dates",
+            "titleKey": "action.help.dates",
+            "icon": "help.dates",
+            "action": "help.dates"
+          },
+          {
+            "id": "menu.time",
+            "titleKey": "menu.time",
+            "icon": "menu.time",
+            "children": [
+              {
+                "id": "help.timer",
+                "titleKey": "action.help.timer",
+                "icon": "help.timer",
+                "action": "help.timer"
+              },
+              {
+                "id": "help.stopwatch",
+                "titleKey": "action.help.stopwatch",
+                "icon": "help.stopwatch",
+                "action": "help.stopwatch"
+              },
+              {
+                "id": "help.pomodoro",
+                "titleKey": "action.help.pomodoro",
+                "icon": "help.pomodoro",
+                "action": "help.pomodoro"
+              },
+              {
+                "id": "help.reminders",
+                "titleKey": "action.help.reminders",
+                "icon": "help.reminders",
+                "action": "help.reminders"
+              }
+            ]
+          },
+          {
+            "id": "help.notes",
+            "titleKey": "action.help.notes",
+            "icon": "help.notes",
+            "action": "help.notes"
+          },
+          {
+            "id": "help.qr",
+            "titleKey": "action.help.qr",
+            "icon": "help.qr",
+            "action": "help.qr"
+          },
+          {
+            "id": "help.random",
+            "titleKey": "action.help.random",
+            "icon": "help.random",
+            "action": "help.random"
+          }
+        ]
+      },
+      {
+        "id": "text.snippets",
+        "titleKey": "action.text.snippets",
+        "icon": "text.snippets",
+        "action": "text.snippets"
+      },
+      {
+        "id": "menu.auto",
+        "titleKey": "menu.auto",
+        "icon": "menu.auto",
+        "children": [
+          {
+            "id": "auto.chains",
+            "titleKey": "action.auto.chains",
+            "icon": "auto.chains",
+            "action": "auto.chains"
+          },
+          {
+            "id": "auto.commands",
+            "titleKey": "action.auto.commands",
+            "icon": "auto.commands",
+            "action": "auto.commands"
+          },
+          {
+            "id": "auto.triggers",
+            "titleKey": "action.auto.triggers",
+            "icon": "auto.triggers",
+            "action": "auto.triggers"
+          },
+          {
+            "id": "text.autolayout",
+            "titleKey": "action.text.autolayout",
+            "icon": "text.autolayout",
+            "action": "text.autolayout"
+          }
+        ]
+      },
+      {
+        "id": "menu.user",
+        "titleKey": "menu.user",
+        "icon": "menu.user",
+        "dynamic": "user"
+      },
+      {
+        "id": "media.download",
+        "titleKey": "action.media.download",
+        "icon": "media.download",
+        "action": "media.download"
+      },
+      {
+        "id": "menu.recent",
+        "titleKey": "menu.recent",
+        "icon": "menu.recent",
+        "dynamic": "recent"
+      },
+      {
+        "id": "menu.pinned",
+        "titleKey": "menu.pinned",
+        "icon": "menu.pinned",
+        "dynamic": "pinned"
+      },
+      {
+        "id": "app.settings",
+        "titleKey": "action.app.settings",
+        "icon": "app.settings",
+        "action": "app.settings"
+      }
+    ]
+  },
+  "text": {
+    "id": "text",
+    "children": [
+      {
+        "id": "text.layout",
+        "titleKey": "action.text.layout",
+        "icon": "text.layout",
+        "action": "text.layout"
+      },
+      {
+        "id": "menu.case",
+        "titleKey": "menu.case",
+        "icon": "menu.case",
+        "children": [
+          {
+            "id": "text.upper",
+            "titleKey": "action.text.upper",
+            "icon": "text.upper",
+            "action": "text.upper"
+          },
+          {
+            "id": "text.lower",
+            "titleKey": "action.text.lower",
+            "icon": "text.lower",
+            "action": "text.lower"
+          },
+          {
+            "id": "text.title",
+            "titleKey": "action.text.title",
+            "icon": "text.title",
+            "action": "text.title"
+          },
+          {
+            "id": "text.sentence",
+            "titleKey": "action.text.sentence",
+            "icon": "text.sentence",
+            "action": "text.sentence"
+          },
+          {
+            "id": "text.invert",
+            "titleKey": "action.text.invert",
+            "icon": "text.invert",
+            "action": "text.invert"
+          },
+          {
+            "id": "text.camel",
+            "titleKey": "action.text.camel",
+            "icon": "text.camel",
+            "action": "text.camel"
+          },
+          {
+            "id": "text.snake",
+            "titleKey": "action.text.snake",
+            "icon": "text.snake",
+            "action": "text.snake"
+          },
+          {
+            "id": "text.kebab",
+            "titleKey": "action.text.kebab",
+            "icon": "text.kebab",
+            "action": "text.kebab"
+          }
+        ]
+      },
+      {
+        "id": "menu.clean",
+        "titleKey": "menu.clean",
+        "icon": "menu.clean",
+        "children": [
+          {
+            "id": "text.trim",
+            "titleKey": "action.text.trim",
+            "icon": "text.trim",
+            "action": "text.trim"
+          },
+          {
+            "id": "text.join_lines",
+            "titleKey": "action.text.join_lines",
+            "icon": "text.join_lines",
+            "action": "text.join_lines"
+          },
+          {
+            "id": "text.typography",
+            "titleKey": "action.text.typography",
+            "icon": "text.typography",
+            "action": "text.typography"
+          },
+          {
+            "id": "text.plain_paste",
+            "titleKey": "action.text.plain_paste",
+            "icon": "text.plain_paste",
+            "action": "text.plain_paste"
+          },
+          {
+            "id": "text.translit",
+            "titleKey": "action.text.translit",
+            "icon": "text.translit",
+            "action": "text.translit"
+          },
+          {
+            "id": "text.slug",
+            "titleKey": "action.text.slug",
+            "icon": "text.slug",
+            "action": "text.slug"
+          }
+        ]
+      },
+      {
+        "id": "menu.lines",
+        "titleKey": "menu.lines",
+        "icon": "menu.lines",
+        "children": [
+          {
+            "id": "text.sort",
+            "titleKey": "action.text.sort",
+            "icon": "text.sort",
+            "action": "text.sort"
+          },
+          {
+            "id": "text.unique",
+            "titleKey": "action.text.unique",
+            "icon": "text.unique",
+            "action": "text.unique"
+          },
+          {
+            "id": "text.reverse",
+            "titleKey": "action.text.reverse",
+            "icon": "text.reverse",
+            "action": "text.reverse"
+          },
+          {
+            "id": "text.number",
+            "titleKey": "action.text.number",
+            "icon": "text.number",
+            "action": "text.number"
+          },
+          {
+            "id": "text.count",
+            "titleKey": "action.text.count",
+            "icon": "text.count",
+            "action": "text.count"
+          },
+          {
+            "id": "text.diff",
+            "titleKey": "action.text.diff",
+            "icon": "text.diff",
+            "action": "text.diff"
+          }
+        ]
+      },
+      {
+        "id": "menu.extract",
+        "titleKey": "menu.extract",
+        "icon": "menu.extract",
+        "children": [
+          {
+            "id": "text.extract_urls",
+            "titleKey": "action.text.extract_urls",
+            "icon": "text.extract_urls",
+            "action": "text.extract_urls"
+          },
+          {
+            "id": "text.extract_emails",
+            "titleKey": "action.text.extract_emails",
+            "icon": "text.extract_emails",
+            "action": "text.extract_emails"
+          },
+          {
+            "id": "text.extract_phones",
+            "titleKey": "action.text.extract_phones",
+            "icon": "text.extract_phones",
+            "action": "text.extract_phones"
+          },
+          {
+            "id": "text.extract_numbers",
+            "titleKey": "action.text.extract_numbers",
+            "icon": "text.extract_numbers",
+            "action": "text.extract_numbers"
+          },
+          {
+            "id": "text.regex_test",
+            "titleKey": "action.text.regex_test",
+            "icon": "text.regex_test",
+            "action": "text.regex_test"
+          }
+        ]
+      },
+      {
+        "id": "menu.misc",
+        "titleKey": "menu.misc",
+        "icon": "menu.misc",
+        "children": [
+          {
+            "id": "text.number_words",
+            "titleKey": "action.text.number_words",
+            "icon": "text.number_words",
+            "action": "text.number_words"
+          },
+          {
+            "id": "text.money_words",
+            "titleKey": "action.text.money_words",
+            "icon": "text.money_words",
+            "action": "text.money_words"
+          },
+          {
+            "id": "text.lorem",
+            "titleKey": "action.text.lorem",
+            "icon": "text.lorem",
+            "action": "text.lorem"
+          },
+          {
+            "id": "text.search_web",
+            "titleKey": "action.text.search_web",
+            "icon": "text.search_web",
+            "action": "text.search_web"
+          }
+        ]
+      },
+      {
+        "id": "menu.dev_text",
+        "titleKey": "menu.dev_text",
+        "icon": "menu.dev_text",
+        "children": [
+          {
+            "id": "dev.json",
+            "titleKey": "action.dev.json",
+            "icon": "dev.json",
+            "action": "dev.json"
+          },
+          {
+            "id": "dev.xml",
+            "titleKey": "action.dev.xml",
+            "icon": "dev.xml",
+            "action": "dev.xml"
+          },
+          {
+            "id": "dev.sql",
+            "titleKey": "action.dev.sql",
+            "icon": "dev.sql",
+            "action": "dev.sql"
+          },
+          {
+            "id": "dev.encode",
+            "titleKey": "action.dev.encode",
+            "icon": "dev.encode",
+            "action": "dev.encode"
+          },
+          {
+            "id": "dev.jwt",
+            "titleKey": "action.dev.jwt",
+            "icon": "dev.jwt",
+            "action": "dev.jwt"
+          },
+          {
+            "id": "dev.hash",
+            "titleKey": "action.dev.hash",
+            "icon": "dev.hash",
+            "action": "dev.hash"
+          },
+          {
+            "id": "dev.markdown",
+            "titleKey": "action.dev.markdown",
+            "icon": "dev.markdown",
+            "action": "dev.markdown"
+          }
+        ]
+      },
+      {
+        "id": "help.qr",
+        "titleKey": "action.help.qr",
+        "icon": "help.qr",
+        "action": "help.qr"
+      },
+      {
+        "id": "text.snippet_add",
+        "titleKey": "action.text.snippet_add",
+        "icon": "text.snippet_add",
+        "action": "text.snippet_add"
+      },
+      {
+        "id": "menu.user",
+        "titleKey": "menu.user",
+        "icon": "menu.user",
+        "dynamic": "user"
+      },
+      {
+        "id": "media.download",
+        "titleKey": "action.media.download",
+        "icon": "media.download",
+        "action": "media.download"
+      }
+    ]
+  },
+  "files": {
+    "id": "files",
+    "children": [
+      {
+        "id": "file.convert",
+        "titleKey": "action.file.convert",
+        "icon": "file.convert",
+        "action": "file.convert",
+        "dynamic": "convert.targets"
+      },
+      {
+        "id": "menu.pdf",
+        "titleKey": "menu.pdf",
+        "icon": "menu.pdf",
+        "children": [
+          {
+            "id": "pdf.merge",
+            "titleKey": "action.pdf.merge",
+            "icon": "pdf.merge",
+            "action": "pdf.merge"
+          },
+          {
+            "id": "pdf.extract",
+            "titleKey": "action.pdf.extract",
+            "icon": "pdf.extract",
+            "action": "pdf.extract"
+          },
+          {
+            "id": "pdf.split",
+            "titleKey": "action.pdf.split",
+            "icon": "pdf.split",
+            "action": "pdf.split"
+          },
+          {
+            "id": "pdf.compress",
+            "titleKey": "action.pdf.compress",
+            "icon": "pdf.compress",
+            "action": "pdf.compress"
+          },
+          {
+            "id": "pdf.rotate",
+            "titleKey": "action.pdf.rotate",
+            "icon": "pdf.rotate",
+            "action": "pdf.rotate"
+          },
+          {
+            "id": "pdf.ocr",
+            "titleKey": "action.pdf.ocr",
+            "icon": "pdf.ocr",
+            "action": "pdf.ocr"
+          },
+          {
+            "id": "pdf.protect",
+            "titleKey": "action.pdf.protect",
+            "icon": "pdf.protect",
+            "action": "pdf.protect"
+          },
+          {
+            "id": "pdf.unprotect",
+            "titleKey": "action.pdf.unprotect",
+            "icon": "pdf.unprotect",
+            "action": "pdf.unprotect"
+          },
+          {
+            "id": "pdf.watermark",
+            "titleKey": "action.pdf.watermark",
+            "icon": "pdf.watermark",
+            "action": "pdf.watermark"
+          },
+          {
+            "id": "pdf.number",
+            "titleKey": "action.pdf.number",
+            "icon": "pdf.number",
+            "action": "pdf.number"
+          },
+          {
+            "id": "pdf.images",
+            "titleKey": "action.pdf.images",
+            "icon": "pdf.images",
+            "action": "pdf.images"
+          },
+          {
+            "id": "pdf.repair",
+            "titleKey": "action.pdf.repair",
+            "icon": "pdf.repair",
+            "action": "pdf.repair"
+          }
+        ]
+      },
+      {
+        "id": "menu.image",
+        "titleKey": "menu.image",
+        "icon": "menu.image",
+        "children": [
+          {
+            "id": "image.resize",
+            "titleKey": "action.image.resize",
+            "icon": "image.resize",
+            "action": "image.resize"
+          },
+          {
+            "id": "image.compress",
+            "titleKey": "action.image.compress",
+            "icon": "image.compress",
+            "action": "image.compress"
+          },
+          {
+            "id": "image.rotate",
+            "titleKey": "action.image.rotate",
+            "icon": "image.rotate",
+            "action": "image.rotate"
+          },
+          {
+            "id": "image.crop",
+            "titleKey": "action.image.crop",
+            "icon": "image.crop",
+            "action": "image.crop"
+          },
+          {
+            "id": "image.clean",
+            "titleKey": "action.image.clean",
+            "icon": "image.clean",
+            "action": "image.clean"
+          },
+          {
+            "id": "image.watermark",
+            "titleKey": "action.image.watermark",
+            "icon": "image.watermark",
+            "action": "image.watermark"
+          },
+          {
+            "id": "image.join",
+            "titleKey": "action.image.join",
+            "icon": "image.join",
+            "action": "image.join"
+          },
+          {
+            "id": "image.text",
+            "titleKey": "action.image.text",
+            "icon": "image.text",
+            "action": "image.text"
+          },
+          {
+            "id": "pdf.pictures",
+            "titleKey": "action.pdf.pictures",
+            "icon": "pdf.pictures",
+            "action": "pdf.pictures"
+          },
+          {
+            "id": "image.background",
+            "titleKey": "action.image.background",
+            "icon": "image.background",
+            "action": "image.background"
+          }
+        ]
+      },
+      {
+        "id": "menu.media",
+        "titleKey": "menu.media",
+        "icon": "menu.media",
+        "children": [
+          {
+            "id": "video.compress",
+            "titleKey": "action.video.compress",
+            "icon": "video.compress",
+            "action": "video.compress"
+          },
+          {
+            "id": "video.trim",
+            "titleKey": "action.video.trim",
+            "icon": "video.trim",
+            "action": "video.trim"
+          },
+          {
+            "id": "video.mute",
+            "titleKey": "action.video.mute",
+            "icon": "video.mute",
+            "action": "video.mute"
+          },
+          {
+            "id": "video.speed",
+            "titleKey": "action.video.speed",
+            "icon": "video.speed",
+            "action": "video.speed"
+          },
+          {
+            "id": "video.frames",
+            "titleKey": "action.video.frames",
+            "icon": "video.frames",
+            "action": "video.frames"
+          },
+          {
+            "id": "video.rotate",
+            "titleKey": "action.video.rotate",
+            "icon": "video.rotate",
+            "action": "video.rotate"
+          },
+          {
+            "id": "video.join",
+            "titleKey": "action.video.join",
+            "icon": "video.join",
+            "action": "video.join"
+          },
+          {
+            "id": "video.subtitles",
+            "titleKey": "action.video.subtitles",
+            "icon": "video.subtitles",
+            "action": "video.subtitles"
+          },
+          {
+            "id": "audio.normalize",
+            "titleKey": "action.audio.normalize",
+            "icon": "audio.normalize",
+            "action": "audio.normalize"
+          },
+          {
+            "id": "audio.trim",
+            "titleKey": "action.audio.trim",
+            "icon": "audio.trim",
+            "action": "audio.trim"
+          },
+          {
+            "id": "audio.speed",
+            "titleKey": "action.audio.speed",
+            "icon": "audio.speed",
+            "action": "audio.speed"
+          },
+          {
+            "id": "media.transcribe",
+            "titleKey": "action.media.transcribe",
+            "icon": "media.transcribe",
+            "action": "media.transcribe"
+          }
+        ]
+      },
+      {
+        "id": "menu.archive",
+        "titleKey": "menu.archive",
+        "icon": "menu.archive",
+        "children": [
+          {
+            "id": "archive.extract",
+            "titleKey": "action.archive.extract",
+            "icon": "archive.extract",
+            "action": "archive.extract"
+          },
+          {
+            "id": "archive.create",
+            "titleKey": "action.archive.create",
+            "icon": "archive.create",
+            "action": "archive.create"
+          },
+          {
+            "id": "archive.lock",
+            "titleKey": "action.archive.lock",
+            "icon": "archive.lock",
+            "action": "archive.lock"
+          },
+          {
+            "id": "archive.test",
+            "titleKey": "action.archive.test",
+            "icon": "archive.test",
+            "action": "archive.test"
+          }
+        ]
+      },
+      {
+        "id": "menu.file_tools",
+        "titleKey": "menu.file_tools",
+        "icon": "menu.file_tools",
+        "children": [
+          {
+            "id": "file.rename",
+            "titleKey": "action.file.rename",
+            "icon": "file.rename",
+            "action": "file.rename"
+          },
+          {
+            "id": "file.lockers",
+            "titleKey": "action.file.lockers",
+            "icon": "file.lockers",
+            "action": "file.lockers"
+          },
+          {
+            "id": "file.sort",
+            "titleKey": "action.file.sort",
+            "icon": "file.sort",
+            "action": "file.sort"
+          },
+          {
+            "id": "menu.file_space",
+            "titleKey": "menu.file_space",
+            "icon": "menu.file_space",
+            "children": [
+              {
+                "id": "file.duplicates",
+                "titleKey": "action.file.duplicates",
+                "icon": "file.duplicates",
+                "action": "file.duplicates"
+              },
+              {
+                "id": "file.large",
+                "titleKey": "action.file.large",
+                "icon": "file.large",
+                "action": "file.large"
+              },
+              {
+                "id": "file.empty_folders",
+                "titleKey": "action.file.empty_folders",
+                "icon": "file.empty_folders",
+                "action": "file.empty_folders"
+              },
+              {
+                "id": "file.disk",
+                "titleKey": "action.file.disk",
+                "icon": "file.disk",
+                "action": "file.disk"
+              },
+              {
+                "id": "file.clean_temp",
+                "titleKey": "action.file.clean_temp",
+                "icon": "file.clean_temp",
+                "action": "file.clean_temp"
+              }
+            ]
+          },
+          {
+            "id": "menu.file_check",
+            "titleKey": "menu.file_check",
+            "icon": "menu.file_check",
+            "children": [
+              {
+                "id": "file.verify",
+                "titleKey": "action.file.verify",
+                "icon": "file.verify",
+                "action": "file.verify"
+              },
+              {
+                "id": "file.dates",
+                "titleKey": "action.file.dates",
+                "icon": "file.dates",
+                "action": "file.dates"
+              },
+              {
+                "id": "file.listing",
+                "titleKey": "action.file.listing",
+                "icon": "file.listing",
+                "action": "file.listing"
+              },
+              {
+                "id": "file.paths",
+                "titleKey": "action.file.paths",
+                "icon": "file.paths",
+                "action": "file.paths"
+              }
+            ]
+          },
+          {
+            "id": "menu.file_parts",
+            "titleKey": "menu.file_parts",
+            "icon": "menu.file_parts",
+            "children": [
+              {
+                "id": "file.split",
+                "titleKey": "action.file.split",
+                "icon": "file.split",
+                "action": "file.split"
+              },
+              {
+                "id": "file.join",
+                "titleKey": "action.file.join",
+                "icon": "file.join",
+                "action": "file.join"
+              }
+            ]
+          },
+          {
+            "id": "menu.file_lock",
+            "titleKey": "menu.file_lock",
+            "icon": "menu.file_lock",
+            "children": [
+              {
+                "id": "file.encrypt",
+                "titleKey": "action.file.encrypt",
+                "icon": "file.encrypt",
+                "action": "file.encrypt"
+              },
+              {
+                "id": "file.decrypt",
+                "titleKey": "action.file.decrypt",
+                "icon": "file.decrypt",
+                "action": "file.decrypt"
+              }
+            ]
+          },
+          {
+            "id": "file.rules",
+            "titleKey": "action.file.rules",
+            "icon": "file.rules",
+            "action": "file.rules"
+          }
+        ]
+      },
+      {
+        "id": "file.copy_path",
+        "titleKey": "action.file.copy_path",
+        "icon": "file.copy_path",
+        "action": "file.copy_path"
+      },
+      {
+        "id": "file.copy_name",
+        "titleKey": "action.file.copy_name",
+        "icon": "file.copy_name",
+        "action": "file.copy_name"
+      },
+      {
+        "id": "file.hash",
+        "titleKey": "action.file.hash",
+        "icon": "file.hash",
+        "action": "file.hash"
+      },
+      {
+        "id": "file.open_terminal",
+        "titleKey": "action.file.open_terminal",
+        "icon": "file.open_terminal",
+        "action": "file.open_terminal"
+      },
+      {
+        "id": "menu.user",
+        "titleKey": "menu.user",
+        "icon": "menu.user",
+        "dynamic": "user"
+      }
+    ]
+  },
+  "tray": {
+    "id": "tray",
+    "children": [
+      {
+        "id": "tray.actions",
+        "titleKey": "action.tray.actions",
+        "icon": "tray.actions",
+        "action": "tray.actions"
+      },
+      {
+        "id": "menu.screen",
+        "titleKey": "menu.screen",
+        "icon": "menu.screen",
+        "children": [
+          {
+            "id": "screen.region",
+            "titleKey": "action.screen.region",
+            "icon": "screen.region",
+            "action": "screen.region"
+          },
+          {
+            "id": "screen.window",
+            "titleKey": "action.screen.window",
+            "icon": "screen.window",
+            "action": "screen.window"
+          },
+          {
+            "id": "screen.text",
+            "titleKey": "action.screen.text",
+            "icon": "screen.text",
+            "action": "screen.text"
+          },
+          {
+            "id": "screen.color",
+            "titleKey": "action.screen.color",
+            "icon": "screen.color",
+            "action": "screen.color"
+          },
+          {
+            "id": "screen.record",
+            "titleKey": "action.screen.record",
+            "icon": "screen.record",
+            "action": "screen.record"
+          },
+          {
+            "id": "screen.code",
+            "titleKey": "action.screen.code",
+            "icon": "screen.code",
+            "action": "screen.code"
+          },
+          {
+            "id": "screen.scroll",
+            "titleKey": "action.screen.scroll",
+            "icon": "screen.scroll",
+            "action": "screen.scroll"
+          },
+          {
+            "id": "screen.full",
+            "titleKey": "action.screen.full",
+            "icon": "screen.full",
+            "action": "screen.full"
+          },
+          {
+            "id": "screen.ruler",
+            "titleKey": "action.screen.ruler",
+            "icon": "screen.ruler",
+            "action": "screen.ruler"
+          },
+          {
+            "id": "screen.lens",
+            "titleKey": "action.screen.lens",
+            "icon": "screen.lens",
+            "action": "screen.lens"
+          },
+          {
+            "id": "screen.pin",
+            "titleKey": "action.screen.pin",
+            "icon": "screen.pin",
+            "action": "screen.pin"
+          }
+        ]
+      },
+      {
+        "id": "clip.history",
+        "titleKey": "action.clip.history",
+        "icon": "clip.history",
+        "action": "clip.history"
+      },
+      {
+        "id": "app.pause",
+        "titleKey": "action.app.pause",
+        "icon": "app.pause",
+        "action": "app.pause"
+      },
+      {
+        "id": "app.tasks",
+        "titleKey": "action.app.tasks",
+        "icon": "app.tasks",
+        "action": "app.tasks"
+      },
+      {
+        "id": "app.settings",
+        "titleKey": "action.app.settings",
+        "icon": "app.settings",
+        "action": "app.settings"
+      },
+      {
+        "id": "app.quit",
+        "titleKey": "action.app.quit",
+        "icon": "app.quit",
+        "action": "app.quit"
+      }
+    ]
+  },
+  "overrides": {}
+}

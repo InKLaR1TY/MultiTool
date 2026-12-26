@@ -1,0 +1,15 @@
+{
+  "action.palette.input": "Type text",
+  "action.palette.calc": "Calculate",
+  "menu.recent": "Recent",
+  "menu.pinned": "Pinned",
+  "action.app.settings": "Settings",
+  "menu.clean": "Clean up",
+  "menu.misc": "Other",
+  "action.tray.actions": "Actions",
+  "action.app.pause": "Pause",
+  "action.app.tasks": "Tasks",
+  "action.app.quit": "Quit",
+  "action.app.resume": "Resume",
+  "menu.no_jobs": "No jobs"
+}

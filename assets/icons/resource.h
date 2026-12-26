@@ -1,0 +1,1 @@
+#define IDI_MULTITOOL 101

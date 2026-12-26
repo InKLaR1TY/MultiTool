@@ -1,0 +1,14 @@
+{
+  "ru": {
+    "mode": "Что считать", "mode.text": "Текст", "mode.files": "Файлы", "algorithms": "Алгоритмы", "hmac": "HMAC с ключом", "key": "Ключ", "key.hint": "Ключ не сохраняется", "lines": "Переводы строк CRLF", "upper": "Заглавные",
+    "text": "Текст", "text.hint": "Текст берётся в UTF-8", "compare": "Сравнить с суммой", "compare.hint": "Вставьте хеш или содержимое файла .sha256", "list": "Суммы", "algorithm": "Алгоритм", "value": "Сумма", "file": "Файл",
+    "match": "Совпадает", "mismatch": "Не совпадает", "absent": "Нет суммы нужного вида: включите алгоритм", "unreadable": "В этом тексте нет суммы", "match.some": "Совпало файлов: {n} из {total}",
+    "progress": "{name}: {done} из {total}", "copy": "Копировать всё", "weak": "MD5, SHA-1 и CRC32 находят случайные ошибки, но не защищают от подделки.", "clear": "Убрать файлы", "failed": "Не прочитан: {text}"
+  },
+  "en": {
+    "mode": "Source", "mode.text": "Text", "mode.files": "Files", "algorithms": "Algorithms", "hmac": "HMAC with a key", "key": "Key", "key.hint": "The key is not saved", "lines": "CRLF line breaks", "upper": "Upper case",
+    "text": "Text", "text.hint": "The text is read as UTF-8", "compare": "Compare with a sum", "compare.hint": "Paste a hash or the contents of a .sha256 file", "list": "Sums", "algorithm": "Algorithm", "value": "Sum", "file": "File",
+    "match": "Matches", "mismatch": "Does not match", "absent": "No sum of that kind: turn the algorithm on", "unreadable": "There is no sum in this text", "match.some": "Files matched: {n} of {total}",
+    "progress": "{name}: {done} of {total}", "copy": "Copy all", "weak": "MD5, SHA-1 and CRC32 catch accidental errors but do not protect from forgery.", "clear": "Remove files", "failed": "Not read: {text}"
+  }
+}

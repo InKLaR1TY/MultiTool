@@ -1,0 +1,24 @@
+{
+  "ru": {
+    "length": "Время", "length.hint": "5, 1:30, 1 ч 20 мин", "name": "Название", "name.hint": "Необязательно", "start": "Запустить",
+    "length.error": "Минуты или время: 10, 1:30, 1:30:00, 1 ч 20 мин",
+    "presets": "Готовое время", "preset.add": "Запомнить время", "preset.remove": "Убрать {name}", "preset.reset": "Вернуть обычные",
+    "list": "Таймеры", "none": "Таймеров нет. Выберите время выше.", "pause": "Пауза", "resume": "Продолжить", "restart": "Заново", "more": "+1 мин",
+    "remove": "Удалить", "rename": "Название таймера {name}", "done": "Время вышло в {time}", "until": "Сработает в {time}", "paused": "На паузе", "untitled": "Таймер {time}",
+    "clear": "Убрать завершённые", "note": "Таймеры идут и при закрытом окне. Сигнал покажет MultiTool.",
+    "offline": "MultiTool не запущен: сигнал появится только после его запуска.",
+    "damaged": "Файл с таймерами был повреждён. Его копия лежит в папке данных: {file}. Начат новый список.", "damaged.hide": "Скрыть",
+    "gone": "Этот таймер уже удалён."
+  },
+  "en": {
+    "length": "Time", "length.hint": "5, 1:30, 1 h 20 min", "name": "Name", "name.hint": "Optional", "start": "Start",
+    "length.error": "Minutes or a time: 10, 1:30, 1:30:00, 1 h 20 min",
+    "presets": "Preset times", "preset.add": "Remember this time", "preset.remove": "Remove {name}", "preset.reset": "Restore defaults",
+    "list": "Timers", "none": "No timers. Choose a time above.", "pause": "Pause", "resume": "Resume", "restart": "Restart", "more": "+1 min",
+    "remove": "Delete", "rename": "Name of the timer {name}", "done": "Finished at {time}", "until": "Goes off at {time}", "paused": "Paused", "untitled": "Timer {time}",
+    "clear": "Remove finished", "note": "Timers keep running when this window is closed. MultiTool shows the signal.",
+    "offline": "MultiTool is not running: the signal will appear only after it starts.",
+    "damaged": "The file with timers was damaged. Its copy is in the data folder: {file}. A new list was started.", "damaged.hide": "Hide",
+    "gone": "This timer has already been deleted."
+  }
+}

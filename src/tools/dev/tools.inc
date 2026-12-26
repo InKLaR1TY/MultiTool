@@ -1,0 +1,6 @@
+MT_TOOL(addUuid)
+MT_TOOL(addHash)
+MT_TOOL(addMarkdown)
+MT_TOOL(addDrafts)
+MT_TOOL(addServer)
+MT_TOOL(addHttp)

@@ -1,0 +1,11 @@
+{
+  "version": 1, "language": "system", "autostart": false, "firstRunDone": false,
+  "theme": { "mode": "purple-dark", "accent": "#7C4DFF", "dark": { "background": "#15121C", "surface": "#1F1A2B", "text": "#ECE8F5" }, "light": {}, "radius": 10, "fontSize": 14, "density": 1.0, "animations": true },
+  "menu": { "styleHold": "radial", "styleClick": "radial", "styleTray": "radial", "innerRadius": 36, "ringWidth": 86, "outerRingWidth": 76, "labels": true, "icons": true, "maxPerRing": 8 },
+  "gesture": { "enabled": true, "button": "middle", "holdMs": 180, "moveTolerance": 6, "instantIn": ["explorer.exe"], "exclude": ["blender.exe", "acad.exe", "LTspice.exe", "FreeCAD.exe", "SLDWORKS.exe", "Photoshop.exe"] },
+  "hotkeys": { "menu": "DoubleCtrl", "text.layout": "DoubleShift", "clip.history": "Ctrl+Alt+V", "screen.text": "Ctrl+Alt+T", "text.autolayout": "Ctrl+Alt+A" }, "doubleTapMs": 300,
+  "text": { "exclude": ["WindowsTerminal.exe", "cmd.exe", "powershell.exe", "pwsh.exe", "mstsc.exe"], "autoLayout": false, "autoExclude": ["Code.exe", "devenv.exe", "idea64.exe", "pycharm64.exe", "notepad++.exe", "sublime_text.exe", "KeePass.exe", "KeePassXC.exe", "1Password.exe", "Bitwarden.exe"] },
+  "screen": { "folder": "", "recordFolder": "", "format": "png", "cursor": false, "colorFormat": "hex", "fps": 30, "recordCursor": true },
+  "clipboard": { "enabled": false, "paused": false, "items": 300, "days": 30, "megabytes": 200, "images": true, "files": true, "exclude": ["KeePass.exe", "KeePassXC.exe", "1Password.exe", "Bitwarden.exe"] },
+  "media": { "folder": "" }, "shellMenu": false, "shellMenuModern": false, "disabledActions": [], "engines": { "ffmpeg": "" }
+}

@@ -1,0 +1,20 @@
+{
+  "ru": {
+    "mode": "Вид", "mode.integer": "Целое", "mode.float": "Дробное", "input": "Число", "placeholder": "255, -1, 0xFF, 0b1010", "placeholder.float": "0,1 или 1.5e-3, inf, nan", "base": "Система", "base.auto": "Определить", "base.n": "{n}",
+    "width": "Разрядность", "width.auto": "Авто", "own": "Другая система", "result": "Запись числа", "bits": "Биты", "bit": "Бит {n}: {value}",
+    "signed": "Со знаком", "unsigned": "Без знака", "bin": "Двоичная", "oct": "Восьмеричная", "dec": "Десятичная", "hex": "Шестнадцатеричная", "row.own": "По основанию {n}",
+    "read": "Прочитано по основанию {n}.", "code": "Отрицательные числа показаны в дополнительном коде, {n} бит.", "large": "Число не помещается в 64 бита, поэтому битов нет.", "narrow": "Число не помещается в {n} бит, показаны младшие биты.",
+    "exact": "Хранится точно", "short": "Кратко", "sign": "Знак", "sign.0": "0, плюс", "sign.1": "1, минус", "exponent": "Порядок", "exponent.value": "{raw}, степень двойки {power}", "fraction": "Мантисса", "float.hex": "Биты, hex",
+    "kind.zero": "Ноль", "kind.subnormal": "Денормализованное число: точность ниже обычной", "kind.normal": "Обычное число", "kind.infinity": "Бесконечность", "kind.nan": "Не число (NaN)", "keys": "Биты можно переключать щелчком или стрелками и пробелом.",
+    "error.blank": "Введите число.", "error.digit": "Цифры «{found}» нет в этой системе.", "error.fraction": "Это дробное число. Переключите вид на «Дробное».", "error.long": "Слишком длинное число.", "error.float": "Это не число. Пример: 0,1 или 1.5e-3."
+  },
+  "en": {
+    "mode": "Kind", "mode.integer": "Integer", "mode.float": "Fraction", "input": "Number", "placeholder": "255, -1, 0xFF, 0b1010", "placeholder.float": "0.1 or 1.5e-3, inf, nan", "base": "Base", "base.auto": "Detect", "base.n": "{n}",
+    "width": "Width", "width.auto": "Auto", "own": "Another base", "result": "The number", "bits": "Bits", "bit": "Bit {n}: {value}",
+    "signed": "Signed", "unsigned": "Unsigned", "bin": "Binary", "oct": "Octal", "dec": "Decimal", "hex": "Hexadecimal", "row.own": "Base {n}",
+    "read": "Read in base {n}.", "code": "Negative numbers are shown as two's complement, {n} bits.", "large": "The number does not fit in 64 bits, so there are no bits.", "narrow": "The number does not fit in {n} bits, the low bits are shown.",
+    "exact": "Stored exactly", "short": "Short", "sign": "Sign", "sign.0": "0, plus", "sign.1": "1, minus", "exponent": "Exponent", "exponent.value": "{raw}, power of two {power}", "fraction": "Mantissa", "float.hex": "Bits, hex",
+    "kind.zero": "Zero", "kind.subnormal": "Subnormal number: less precise than usual", "kind.normal": "Normal number", "kind.infinity": "Infinity", "kind.nan": "Not a number (NaN)", "keys": "Click a bit to flip it, or use the arrows and Space.",
+    "error.blank": "Enter a number.", "error.digit": "There is no digit “{found}” in this base.", "error.fraction": "This is a fraction. Switch the kind to “Fraction”.", "error.long": "The number is too long.", "error.float": "This is not a number. Example: 0.1 or 1.5e-3."
+  }
+}

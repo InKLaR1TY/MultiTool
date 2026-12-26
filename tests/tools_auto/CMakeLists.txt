@@ -1,0 +1,6 @@
+file(GLOB sources CONFIGURE_DEPENDS "*.cpp" "*.h")
+add_executable(mt_fake_ytdlp fakes/yt_dlp.cpp)
+mt_register_test(tools_auto "${sources}" mt_tools_automation)
+target_compile_definitions(mt_test_tools_auto PRIVATE DOWNLOAD_FAKE=L"$<TARGET_FILE_NAME:mt_fake_ytdlp>")
+add_dependencies(mt_test_tools_auto mt_fake_ytdlp mt_assets)
+set_tests_properties(tools_auto PROPERTIES ENVIRONMENT "MULTITOOL_DATA_DIR=${CMAKE_CURRENT_BINARY_DIR}/isolated-data")

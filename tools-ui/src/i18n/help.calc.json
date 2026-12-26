@@ -1,0 +1,36 @@
+{
+  "ru": {
+    "expression": "Выражение", "placeholder": "Например: 200+10%, 2^10, sin(30), 0xFF", "history": "История вычислений", "none": "Введите выражение и нажмите Enter",
+    "count": "Посчитать", "clear": "Очистить историю", "clear.ask": "Удалить всю историю и переменные?", "clear.yes": "Очистить",
+    "degrees": "Градусы", "radians": "Радианы", "angle": "Углы", "copy": "Копировать результат", "help": "Что умеет",
+    "insert.expression": "Вставить выражение", "insert.result": "Вставить результат",
+    "help.title": "Что умеет калькулятор", "help.close": "Закрыть",
+    "help.1": "Действия", "help.1.text": "+  −  *  /  ^  %  !  mod  ( )", "help.2": "Проценты", "help.2.text": "200+10% = 220, 10% = 0,1; 10 % 3 — остаток",
+    "help.3": "Функции", "help.4": "Числа", "help.4.text": "0,5 или 0.5; 1 000 000; 1.5e3; 0xFF, 0b101, 0o17", "help.5": "Биты", "help.5.text": "and  or  xor  not  <<  >>",
+    "help.6": "Имена", "help.6.text": "цена = 1200, потом цена*2; ans — прошлый результат; pi, e, phi",
+    "help.7": "Несколько значений", "help.7.text": "max(1; 2,5) или max(1, 2.5). Если в дробях запятая, разделяйте значения точкой с запятой.",
+    "help.8": "Клавиши", "help.8.text": "Enter — посчитать, Shift+Enter — новая строка, ↑ и ↓ — прошлые выражения",
+    "error.at": "{text} Место: {at}.", "error.line": "Строка {line}. {text}",
+    "empty": "Введите выражение.", "end": "Выражение не закончено.", "unclosed": "Не закрыта скобка.", "extra": "Лишняя закрывающая скобка.", "operator": "Между числами нет действия.",
+    "operand": "Здесь ожидалось число, а стоит «{detail}».", "sign": "Непонятный знак «{detail}».", "name": "Неизвестное имя «{detail}».", "ans": "Прошлого результата ещё нет.",
+    "divide": "На ноль делить нельзя.", "domain": "Для такого числа результата нет.", "integer": "Здесь нужно целое число.", "large": "Число слишком большое.", "small": "Число слишком близко к нулю: меньше 1e-12000.",
+    "deep": "Слишком много вложенных скобок.", "arguments": "У «{detail}» должно быть другое число значений в скобках.", "reserved": "Имя «{detail}» занято, выберите другое."
+  },
+  "en": {
+    "expression": "Expression", "placeholder": "For example: 200+10%, 2^10, sin(30), 0xFF", "history": "Calculation history", "none": "Type an expression and press Enter",
+    "count": "Calculate", "clear": "Clear history", "clear.ask": "Delete the whole history and variables?", "clear.yes": "Clear",
+    "degrees": "Degrees", "radians": "Radians", "angle": "Angles", "copy": "Copy result", "help": "What it can do",
+    "insert.expression": "Insert the expression", "insert.result": "Insert the result",
+    "help.title": "What the calculator can do", "help.close": "Close",
+    "help.1": "Operations", "help.1.text": "+  −  *  /  ^  %  !  mod  ( )", "help.2": "Percent", "help.2.text": "200+10% = 220, 10% = 0.1; 10 % 3 is the remainder",
+    "help.3": "Functions", "help.4": "Numbers", "help.4.text": "0.5 or 0,5; 1 000 000; 1.5e3; 0xFF, 0b101, 0o17", "help.5": "Bits", "help.5.text": "and  or  xor  not  <<  >>",
+    "help.6": "Names", "help.6.text": "price = 1200, then price*2; ans is the last result; pi, e, phi",
+    "help.7": "Several values", "help.7.text": "max(1, 2.5) or max(1; 2,5). With a comma in fractions, separate values with a semicolon.",
+    "help.8": "Keys", "help.8.text": "Enter calculates, Shift+Enter adds a line, ↑ and ↓ bring back earlier expressions",
+    "error.at": "{text} Position: {at}.", "error.line": "Line {line}. {text}",
+    "empty": "Type an expression.", "end": "The expression is not finished.", "unclosed": "A bracket is not closed.", "extra": "There is an extra closing bracket.", "operator": "There is no operation between the numbers.",
+    "operand": "A number was expected here, not “{detail}”.", "sign": "Unknown sign “{detail}”.", "name": "Unknown name “{detail}”.", "ans": "There is no previous result yet.",
+    "divide": "Division by zero is not possible.", "domain": "There is no result for this number.", "integer": "A whole number is needed here.", "large": "The number is too large.", "small": "The number is too close to zero: less than 1e-12000.",
+    "deep": "Too many nested brackets.", "arguments": "“{detail}” needs a different number of values in brackets.", "reserved": "The name “{detail}” is taken, choose another."
+  }
+}

@@ -1,0 +1,1 @@
+WIFI:T:WPA;S:Home;P:12345678;;
